@@ -1,42 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d">
-  <title id="t">4개의 오픈소스를 이 조합으로 결정하기까지</title>
-  <desc id="d">DataHub(카탈로그), Vanna(NL2SQL), ApeRAG(문서 RAG), DozerDB(그래프 DB) 4개 오픈소스 스택 선정 구성을 나타낸 커버</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Four interconnected open-source stack nodes: DataHub, Vanna, ApeRAG, and DozerDB">
   <rect width="1200" height="630" fill="#1c1917"/>
-  <rect x="0" y="0" width="12" height="630" fill="#4fc3f7"/>
-  <g font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif">
-    <text x="72" y="76" font-size="23" fill="#4fc3f7" font-weight="700">DataNexus 구축기 / 002</text>
-    <text x="72" y="152" font-size="54" fill="#faf6f1" font-weight="700">4개의 오픈소스를</text>
-    <text x="72" y="218" font-size="54" fill="#faf6f1" font-weight="700">이 조합으로 결정하기까지</text>
-    <text x="72" y="270" font-size="26" fill="#4fc3f7" font-weight="700">DataHub · Vanna · ApeRAG · DozerDB 선정 과정</text>
-    <rect x="72" y="340" width="246" height="206" rx="12" fill="#2a2522" stroke="#4fc3f7" stroke-width="2"/>
-    <rect x="92" y="360" width="124" height="28" rx="6" fill="#192f3b"/>
-    <text x="154" y="379" font-size="13" fill="#4fc3f7" text-anchor="middle" font-weight="700">01 CATALOG</text>
-    <text x="92" y="436" font-size="30" fill="#faf6f1" font-weight="700">DataHub</text>
-    <text x="92" y="476" font-size="16" fill="#bae6fd">메타데이터 · Glossary</text>
-    <line x1="92" y1="498" x2="298" y2="498" stroke="#4a433d" stroke-width="1.5"/>
-    <text x="92" y="524" font-size="14" fill="#a89f96">vs Amundsen · Atlas</text>
-    <rect x="342" y="340" width="246" height="206" rx="12" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
-    <rect x="362" y="360" width="124" height="28" rx="6" fill="#192f3b"/>
-    <text x="424" y="379" font-size="13" fill="#4fc3f7" text-anchor="middle" font-weight="700">02 NL2SQL</text>
-    <text x="362" y="436" font-size="30" fill="#faf6f1" font-weight="700">Vanna</text>
-    <text x="362" y="476" font-size="16" fill="#bae6fd">RAG 기반 SQL 엔진</text>
-    <line x1="362" y1="498" x2="568" y2="498" stroke="#4a433d" stroke-width="1.5"/>
-    <text x="362" y="524" font-size="14" fill="#a89f96">자가 학습 루프</text>
-    <rect x="612" y="340" width="246" height="206" rx="12" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
-    <rect x="632" y="360" width="124" height="28" rx="6" fill="#192f3b"/>
-    <text x="694" y="379" font-size="13" fill="#4fc3f7" text-anchor="middle" font-weight="700">03 DOC RAG</text>
-    <text x="632" y="436" font-size="30" fill="#faf6f1" font-weight="700">ApeRAG</text>
-    <text x="632" y="476" font-size="16" fill="#bae6fd">문서 지식 · 하이브리드</text>
-    <line x1="632" y1="498" x2="838" y2="498" stroke="#4a433d" stroke-width="1.5"/>
-    <text x="632" y="524" font-size="14" fill="#a89f96">비정형 근거 검색</text>
-    <rect x="882" y="340" width="246" height="206" rx="12" fill="#2a2522" stroke="#4fc3f7" stroke-width="2"/>
-    <rect x="902" y="360" width="124" height="28" rx="6" fill="#192f3b"/>
-    <text x="964" y="379" font-size="13" fill="#4fc3f7" text-anchor="middle" font-weight="700">04 GRAPH DB</text>
-    <text x="902" y="436" font-size="30" fill="#faf6f1" font-weight="700">DozerDB</text>
-    <text x="902" y="476" font-size="16" fill="#bae6fd">온톨로지 관계 그래프</text>
-    <line x1="902" y1="498" x2="1108" y2="498" stroke="#4a433d" stroke-width="1.5"/>
-    <text x="902" y="524" font-size="14" fill="#a89f96">Neo4j 호환 · Multi-DB</text>
-    <text x="72" y="602" font-size="18" fill="#a89f96">메타데이터 · NL2SQL · 문서 지식 · 그래프 DB 비교</text>
-    <text x="1128" y="602" font-size="18" fill="#a89f96" text-anchor="end">Architecture Decisions</text>
+  <g stroke="#4fc3f7" fill="#4fc3f7" opacity="0.14">
+    <path d="M72 110L168 70 M168 70L205 195 M72 110L96 285 M205 195L96 285 M96 285L175 420 M175 420L88 520 M175 420L210 565 M88 520L210 565 M168 70L360 58 M1120 95L1025 145 M1120 95L1105 250 M1025 145L1105 250 M1025 145L1010 365 M1105 250L1128 455 M1010 365L1128 455 M1010 365L1035 555 M1128 455L1035 555 M1035 555L955 585 M1025 145L850 56 M210 565L390 592 M955 585L810 596" fill="none" stroke-width="1.6"/>
+    <circle cx="72" cy="110" r="4"/><circle cx="168" cy="70" r="4"/><circle cx="205" cy="195" r="4"/><circle cx="96" cy="285" r="4"/><circle cx="175" cy="420" r="4"/><circle cx="88" cy="520" r="4"/><circle cx="210" cy="565" r="4"/><circle cx="1120" cy="95" r="4"/><circle cx="1025" cy="145" r="4"/><circle cx="1105" cy="250" r="4"/><circle cx="1010" cy="365" r="4"/><circle cx="1128" cy="455" r="4"/><circle cx="1035" cy="555" r="4"/><circle cx="955" cy="585" r="4"/><circle cx="360" cy="58" r="4"/><circle cx="850" cy="56" r="4"/><circle cx="390" cy="592" r="4"/><circle cx="810" cy="596" r="4"/>
+  </g>
+  <text x="236" y="88" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="25" font-weight="600" fill="#4fc3f7" letter-spacing="3">DATANEXUS · 002</text>
+  <g>
+    <line x1="416" y1="256" x2="784" y2="256" stroke="#4fc3f7" stroke-width="4" opacity="0.65"/>
+    <line x1="416" y1="444" x2="784" y2="444" stroke="#4fc3f7" stroke-width="4" opacity="0.65"/>
+    <line x1="416" y1="256" x2="416" y2="444" stroke="#4fc3f7" stroke-width="4" opacity="0.65"/>
+    <line x1="784" y1="256" x2="784" y2="444" stroke="#4fc3f7" stroke-width="4" opacity="0.65"/>
+    <line x1="416" y1="256" x2="784" y2="444" stroke="#4fc3f7" stroke-width="2.5" stroke-dasharray="8 8" opacity="0.45"/>
+    <line x1="784" y1="256" x2="416" y2="444" stroke="#4fc3f7" stroke-width="2.5" stroke-dasharray="8 8" opacity="0.45"/>
+
+    <rect x="276" y="192" width="280" height="124" rx="18" fill="#262220" stroke="#4fc3f7" stroke-width="4"/>
+    <text x="416" y="254" font-family="system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="36" font-weight="800" fill="#f5efe8" text-anchor="middle">DataHub</text>
+    <text x="416" y="292" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="20" fill="#4fc3f7" text-anchor="middle">CATALOG</text>
+
+    <rect x="644" y="192" width="280" height="124" rx="18" fill="#262220" stroke="#4fc3f7" stroke-width="4"/>
+    <text x="784" y="254" font-family="system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="36" font-weight="800" fill="#f5efe8" text-anchor="middle">Vanna</text>
+    <text x="784" y="292" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="20" fill="#4fc3f7" text-anchor="middle">NL2SQL</text>
+
+    <rect x="276" y="382" width="280" height="124" rx="18" fill="#262220" stroke="#4fc3f7" stroke-width="4"/>
+    <text x="416" y="444" font-family="system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="36" font-weight="800" fill="#f5efe8" text-anchor="middle">ApeRAG</text>
+    <text x="416" y="482" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="20" fill="#4fc3f7" text-anchor="middle">DOC RAG</text>
+
+    <rect x="644" y="382" width="280" height="124" rx="18" fill="#4fc3f7"/>
+    <text x="784" y="444" font-family="system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="36" font-weight="800" fill="#1c1917" text-anchor="middle">DozerDB</text>
+    <text x="784" y="482" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="20" font-weight="700" fill="#1c1917" text-anchor="middle">GRAPH DB</text>
   </g>
 </svg>

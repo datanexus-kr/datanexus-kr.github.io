@@ -1,32 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d">
-  <title id="t">GEO란 무엇인가: SEO 너머의 AI 인용 전략</title>
-  <desc id="d">구글 상위 10위 중 AI 인용 비율이 9%에 불과함을 강조하고 GEO 3대 원칙(Identity, Context, Citability)을 정리한 커버</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Large 9% Top-10 SEO citation gap alongside +40% citation, +30% statistics, and -10% keyword stuffing visibility bars">
   <rect width="1200" height="630" fill="#1c1917"/>
-  <rect x="0" y="0" width="12" height="630" fill="#f472b6"/>
-  <g font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif">
-    <text x="72" y="76" font-size="23" fill="#f472b6" font-weight="700">GEO 최적화 Guide / 001</text>
-    <text x="72" y="152" font-size="54" fill="#faf6f1" font-weight="700">GEO란 무엇인가:</text>
-    <text x="72" y="218" font-size="54" fill="#faf6f1" font-weight="700">SEO 너머의 AI 인용 전략</text>
-    <text x="72" y="270" font-size="26" fill="#f472b6" font-weight="700">구글 상위 10위 중 AI가 인용하는 비율은 9%</text>
-    <rect x="72" y="336" width="400" height="216" rx="12" fill="#382030" stroke="#f472b6" stroke-width="2"/>
-    <text x="102" y="374" font-size="16" fill="#fbcfe8" font-weight="700">구글 상위 10위 → AI 인용 비중</text>
-    <text x="102" y="458" font-size="82" fill="#f472b6" font-weight="700">9%</text>
-    <rect x="102" y="484" width="340" height="18" rx="9" fill="#231f1c"/>
-    <rect x="102" y="484" width="36" height="18" rx="9" fill="#f472b6"/>
-    <text x="102" y="530" font-size="15" fill="#e8e0d8">SEO 순위 ≠ AI 인용 · 구조화가 기준</text>
-    <rect x="508" y="336" width="620" height="64" rx="10" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
-    <text x="534" y="376" font-size="20" fill="#f472b6" font-weight="700">01</text>
-    <text x="582" y="376" font-size="22" fill="#faf6f1" font-weight="700">Identity</text>
-    <text x="720" y="375" font-size="16" fill="#a89f96">식별 가능성 · GTIN / 명확한 엔티티</text>
-    <rect x="508" y="412" width="620" height="64" rx="10" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
-    <text x="534" y="452" font-size="20" fill="#f472b6" font-weight="700">02</text>
-    <text x="582" y="452" font-size="22" fill="#faf6f1" font-weight="700">Context</text>
-    <text x="720" y="451" font-size="16" fill="#a89f96">맥락 연결성 · Schema.org 관계 구조</text>
-    <rect x="508" y="488" width="620" height="64" rx="10" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
-    <text x="534" y="528" font-size="20" fill="#f472b6" font-weight="700">03</text>
-    <text x="582" y="528" font-size="22" fill="#faf6f1" font-weight="700">Citability</text>
-    <text x="720" y="527" font-size="16" fill="#a89f96">인용 가능성 · 근거 수치 · FAQ 구조화</text>
-    <text x="72" y="602" font-size="18" fill="#a89f96">검색 클릭(SEO)에서 AI 답변 인용(GEO)으로</text>
-    <text x="1128" y="602" font-size="18" fill="#a89f96" text-anchor="end">GEO Foundations</text>
+  <g fill="none" stroke="#f472b6">
+    <circle cx="600" cy="340" r="170" stroke-width="1.5" opacity="0.09"/><circle cx="600" cy="340" r="270" stroke-width="1.5" opacity="0.09"/><circle cx="600" cy="340" r="370" stroke-width="1.5" opacity="0.09"/><circle cx="600" cy="340" r="470" stroke-width="1.5" opacity="0.09"/><circle cx="600" cy="340" r="570" stroke-width="1.5" opacity="0.09"/>
+  </g>
+  <text x="236" y="88" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="25" font-weight="600" fill="#f472b6" letter-spacing="3">GEO · 001</text>
+  <g>
+    <text x="238" y="384" font-family="system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="198" font-weight="800" fill="#f5efe8">9%</text>
+    <text x="246" y="442" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="25" fill="#f472b6">Top-10 SEO cited</text>
+
+    <line x1="686" y1="186" x2="686" y2="482" stroke="#57534e" stroke-width="3"/>
+
+    <rect x="686" y="214" width="246" height="44" rx="8" fill="#f472b6"/>
+    <text x="702" y="245" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="24" font-weight="800" fill="#1c1917">+40% CITE</text>
+
+    <rect x="686" y="302" width="196" height="44" rx="8" fill="#f472b6" opacity="0.72"/>
+    <text x="702" y="333" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="24" font-weight="800" fill="#1c1917">+30% STATS</text>
+
+    <rect x="614" y="390" width="72" height="44" rx="8" fill="#2e2a27" stroke="#57534e" stroke-width="2.5"/>
+    <text x="704" y="421" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="24" fill="#a8a29e">-10% STUFF</text>
   </g>
 </svg>

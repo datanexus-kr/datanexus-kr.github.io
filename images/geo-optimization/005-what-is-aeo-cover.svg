@@ -1,37 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d">
-  <title id="t">AEO: 코딩 에이전트가 읽는 문서는 왜 다른가</title>
-  <desc id="d">소비자 AI 대상 GEO와 코딩 에이전트 대상 AEO를 대비하고 llms.txt, skill.md, AGENTS.md, 짧은 Markdown 네 가지 핵심 파일을 정리한 커버</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Two-by-two grid of the four agent-readable files: llms.txt, skill.md, AGENTS.md, and under-20K token Markdown">
   <rect width="1200" height="630" fill="#1c1917"/>
-  <rect x="0" y="0" width="12" height="630" fill="#f472b6"/>
-  <g font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif">
-    <text x="72" y="76" font-size="23" fill="#f472b6" font-weight="700">GEO 최적화 Guide / 005</text>
-    <text x="72" y="152" font-size="54" fill="#faf6f1" font-weight="700">AEO: 코딩 에이전트가 읽는</text>
-    <text x="72" y="218" font-size="54" fill="#faf6f1" font-weight="700">문서는 왜 다른가</text>
-    <text x="72" y="270" font-size="26" fill="#f472b6" font-weight="700">소비자 AI(GEO)에서 코딩 에이전트(AEO) 최적화로</text>
-    <rect x="72" y="336" width="374" height="214" rx="12" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
-    <rect x="96" y="358" width="326" height="74" rx="8" fill="#231f1c" stroke="#4a433d" stroke-width="1.5"/>
-    <text x="116" y="388" font-size="18" fill="#a89f96" font-weight="700">GEO</text>
-    <text x="176" y="388" font-size="17" fill="#e8e0d8">소비자 AI · 인용률</text>
-    <text x="116" y="416" font-size="14" fill="#a89f96">JSON-LD · Schema.org · FAQ</text>
-    <rect x="96" y="452" width="326" height="78" rx="8" fill="#382030" stroke="#f472b6" stroke-width="2"/>
-    <text x="116" y="484" font-size="18" fill="#f472b6" font-weight="700">AEO</text>
-    <text x="176" y="484" font-size="17" fill="#faf6f1" font-weight="700">코딩 에이전트 · 파싱률</text>
-    <text x="116" y="512" font-size="14" fill="#fbcfe8">Markdown · Token Efficiency</text>
-    <line x1="456" y1="443" x2="491" y2="443" stroke="#f472b6" stroke-width="3"/>
-    <polygon points="491,436 502,443 491,450" fill="#f472b6"/>
-    <rect x="512" y="336" width="298" height="98" rx="10" fill="#2a2522" stroke="#f472b6" stroke-width="2"/>
-    <text x="534" y="378" font-size="22" fill="#f472b6" font-weight="700">llms.txt</text>
-    <text x="534" y="410" font-size="15" fill="#a89f96">문서 전체 지도 · 인덱스</text>
-    <rect x="830" y="336" width="298" height="98" rx="10" fill="#2a2522" stroke="#f472b6" stroke-width="2"/>
-    <text x="852" y="378" font-size="22" fill="#f472b6" font-weight="700">skill.md</text>
-    <text x="852" y="410" font-size="15" fill="#a89f96">에이전트 실행 절차·규칙</text>
-    <rect x="512" y="452" width="298" height="98" rx="10" fill="#2a2522" stroke="#f472b6" stroke-width="2"/>
-    <text x="534" y="494" font-size="22" fill="#f472b6" font-weight="700">AGENTS.md</text>
-    <text x="534" y="526" font-size="15" fill="#a89f96">저장소 규칙 · 작업 컨텍스트</text>
-    <rect x="830" y="452" width="298" height="98" rx="10" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
-    <text x="852" y="494" font-size="22" fill="#faf6f1" font-weight="700">Short MD</text>
-    <text x="852" y="526" font-size="15" fill="#a89f96">짧은 분할 문서 · 저토큰</text>
-    <text x="72" y="602" font-size="18" fill="#a89f96">Claude Code · Cursor · Cline의 문서 크롤링과 파일 설계</text>
-    <text x="1128" y="602" font-size="18" fill="#a89f96" text-anchor="end">Agent Engine Optimization</text>
+  <g fill="none" stroke="#f472b6">
+    <circle cx="600" cy="340" r="170" stroke-width="1.5" opacity="0.09"/><circle cx="600" cy="340" r="270" stroke-width="1.5" opacity="0.09"/><circle cx="600" cy="340" r="370" stroke-width="1.5" opacity="0.09"/><circle cx="600" cy="340" r="470" stroke-width="1.5" opacity="0.09"/><circle cx="600" cy="340" r="570" stroke-width="1.5" opacity="0.09"/>
+  </g>
+  <text x="236" y="88" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="25" font-weight="600" fill="#f472b6" letter-spacing="3">GEO · 005</text>
+  <g>
+    <rect x="264" y="166" width="318" height="164" rx="16" fill="#f472b6" stroke="#f472b6" stroke-width="3.5"/><text x="296" y="244" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="38" font-weight="800" fill="#1c1917">llms.txt</text><text x="296" y="292" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="22" font-weight="600" fill="#1c1917" opacity="0.88">INDEX</text>
+    <rect x="618" y="166" width="318" height="164" rx="16" fill="#262220" stroke="#f472b6" stroke-width="3.5"/><text x="650" y="244" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="38" font-weight="800" fill="#f5efe8">skill.md</text><text x="650" y="292" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="22" font-weight="600" fill="#f472b6" opacity="0.88">WORKFLOW</text>
+    <rect x="264" y="366" width="318" height="164" rx="16" fill="#262220" stroke="#f472b6" stroke-width="3.5"/><text x="296" y="444" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="38" font-weight="800" fill="#f5efe8">AGENTS.md</text><text x="296" y="492" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="22" font-weight="600" fill="#f472b6" opacity="0.88">RULES</text>
+    <rect x="618" y="366" width="318" height="164" rx="16" fill="#262220" stroke="#f472b6" stroke-width="3.5"/><text x="650" y="444" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="38" font-weight="800" fill="#f5efe8">&lt; 20K MD</text><text x="650" y="492" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="22" font-weight="600" fill="#f472b6" opacity="0.88">CLEAN DOC</text>
   </g>
 </svg>

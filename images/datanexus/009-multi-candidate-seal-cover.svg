@@ -1,36 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d">
-  <title id="t">BIRD 56%, 9번 실험하고 접은 것들</title>
-  <desc id="d">자체 30문항 80%에서 BIRD 50문항 56%로 하락한 비교 막대와 힌트 추가·후보 선택·강제 다양화 세 방향의 9번 실험 폐기 결과를 정리한 커버</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Accuracy dropping from 80% to 56% on the 50-question BIRD benchmark alongside nine abandoned multi-candidate experiments where 92% produced identical results">
   <rect width="1200" height="630" fill="#1c1917"/>
-  <rect x="0" y="0" width="12" height="630" fill="#4fc3f7"/>
-  <g font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif">
-    <text x="72" y="76" font-size="23" fill="#4fc3f7" font-weight="700">DataNexus 구축기 / 009</text>
-    <text x="72" y="152" font-size="54" fill="#faf6f1" font-weight="700">BIRD 56%,</text>
-    <text x="72" y="218" font-size="54" fill="#faf6f1" font-weight="700">9번 실험하고 접은 것들</text>
-    <text x="72" y="270" font-size="26" fill="#4fc3f7" font-weight="700">자체 30문항 80% → 공개 벤치마크 56%, 다중 후보 가설 폐기</text>
-    <line x1="72" y1="524" x2="480" y2="524" stroke="#6b625a" stroke-width="2"/>
-    <rect x="116" y="368" width="110" height="156" rx="6" fill="#57534e"/>
-    <text x="171" y="356" font-size="24" fill="#faf6f1" text-anchor="middle" font-weight="700">80%</text>
-    <text x="171" y="552" font-size="16" fill="#a89f96" text-anchor="middle">자체 30문항</text>
-    <line x1="242" y1="402" x2="312" y2="428" stroke="#f87171" stroke-width="3"/>
-    <polygon points="304,418 316,429 300,432" fill="#f87171"/>
-    <text x="278" y="398" font-size="15" fill="#f87171" text-anchor="middle" font-weight="700">-24%p</text>
-    <rect x="326" y="415" width="110" height="109" rx="6" fill="#4fc3f7"/>
-    <text x="381" y="403" font-size="24" fill="#4fc3f7" text-anchor="middle" font-weight="700">56%</text>
-    <text x="381" y="552" font-size="16" fill="#bae6fd" text-anchor="middle" font-weight="700">BIRD (50)</text>
-    <rect x="526" y="342" width="602" height="56" rx="10" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
-    <text x="550" y="377" font-size="18" fill="#f87171" font-weight="700">× 가설 1</text>
-    <text x="668" y="377" font-size="18" fill="#faf6f1" font-weight="700">힌트 기반 보정</text>
-    <text x="1104" y="377" font-size="15" fill="#a89f96" text-anchor="end">BIRD 변화 없음</text>
-    <rect x="526" y="412" width="602" height="56" rx="10" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
-    <text x="550" y="447" font-size="18" fill="#f87171" font-weight="700">× 가설 2</text>
-    <text x="668" y="447" font-size="18" fill="#faf6f1" font-weight="700">k=3 후보 선택</text>
-    <text x="1104" y="447" font-size="15" fill="#a89f96" text-anchor="end">92% 동일 결과 · 56% 정체</text>
-    <rect x="526" y="482" width="602" height="56" rx="10" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
-    <text x="550" y="517" font-size="18" fill="#f87171" font-weight="700">× 가설 3</text>
-    <text x="668" y="517" font-size="18" fill="#faf6f1" font-weight="700">강제 다양화</text>
-    <text x="1104" y="517" font-size="15" fill="#a89f96" text-anchor="end">후보 수보다 스키마 이해가 본질</text>
-    <text x="72" y="602" font-size="18" fill="#a89f96">시도 횟수가 아니라 처음부터 맞추는 스키마 이해가 본질</text>
-    <text x="1128" y="602" font-size="18" fill="#a89f96" text-anchor="end">BIRD 56% · Multi-Candidate</text>
+  <g stroke="#4fc3f7" fill="#4fc3f7" opacity="0.14">
+    <path d="M72 110L168 70 M168 70L205 195 M72 110L96 285 M205 195L96 285 M96 285L175 420 M175 420L88 520 M175 420L210 565 M88 520L210 565 M168 70L360 58 M1120 95L1025 145 M1120 95L1105 250 M1025 145L1105 250 M1025 145L1010 365 M1105 250L1128 455 M1010 365L1128 455 M1010 365L1035 555 M1128 455L1035 555 M1035 555L955 585 M1025 145L850 56 M210 565L390 592 M955 585L810 596" fill="none" stroke-width="1.6"/>
+    <circle cx="72" cy="110" r="4"/><circle cx="168" cy="70" r="4"/><circle cx="205" cy="195" r="4"/><circle cx="96" cy="285" r="4"/><circle cx="175" cy="420" r="4"/><circle cx="88" cy="520" r="4"/><circle cx="210" cy="565" r="4"/><circle cx="1120" cy="95" r="4"/><circle cx="1025" cy="145" r="4"/><circle cx="1105" cy="250" r="4"/><circle cx="1010" cy="365" r="4"/><circle cx="1128" cy="455" r="4"/><circle cx="1035" cy="555" r="4"/><circle cx="955" cy="585" r="4"/><circle cx="360" cy="58" r="4"/><circle cx="850" cy="56" r="4"/><circle cx="390" cy="592" r="4"/><circle cx="810" cy="596" r="4"/>
+  </g>
+  <text x="236" y="88" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="25" font-weight="600" fill="#4fc3f7" letter-spacing="3">DATANEXUS · 009</text>
+  <g>
+    <text x="242" y="254" font-family="system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="94" font-weight="800" fill="#78716c">80%</text>
+    <path d="M454 224 L538 308 M538 276 L538 310 L506 306" fill="none" stroke="#4fc3f7" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="958" y="384" font-family="system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="158" font-weight="800" fill="#f5efe8" text-anchor="end">56%</text>
+    <text x="954" y="436" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="26" fill="#4fc3f7" text-anchor="end">BIRD 50Q · -24%p</text>
+
+    <g font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="21">
+      <rect x="242" y="348" width="248" height="54" rx="10" fill="#262220" stroke="#57534e" stroke-width="2.5"/>
+      <text x="366" y="382" fill="#78716c" text-anchor="middle">✕ 9 EXPERIMENTS</text>
+      <rect x="242" y="420" width="248" height="54" rx="10" fill="#262220" stroke="#57534e" stroke-width="2.5"/>
+      <text x="366" y="454" fill="#78716c" text-anchor="middle">92% IDENTICAL</text>
+    </g>
   </g>
 </svg>

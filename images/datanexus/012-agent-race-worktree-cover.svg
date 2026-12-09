@@ -1,40 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d">
-  <title id="t">세 코딩 에이전트로 후보 비교를 다시 시도했다</title>
-  <desc id="d">동일 프롬프트를 세 개의 격리된 git worktree에서 Claude Code, Codex, Cursor CLI로 병렬 실행하고 Orca에서 diff를 비교해 최종안을 채택하는 레이스 흐름 커버</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Three parallel git worktree branches for Claude, Codex, and Cursor racing from main into a single Diff comparison node">
   <rect width="1200" height="630" fill="#1c1917"/>
-  <rect x="0" y="0" width="12" height="630" fill="#4fc3f7"/>
-  <g font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif">
-    <text x="72" y="76" font-size="23" fill="#4fc3f7" font-weight="700">DataNexus 구축기 / 012</text>
-    <text x="72" y="152" font-size="54" fill="#faf6f1" font-weight="700">세 코딩 에이전트로</text>
-    <text x="72" y="218" font-size="54" fill="#faf6f1" font-weight="700">후보 비교를 다시 시도했다</text>
-    <text x="72" y="270" font-size="26" fill="#4fc3f7" font-weight="700">git worktree + Orca로 Claude Code · Codex · Cursor CLI 레이스</text>
-    <rect x="72" y="388" width="190" height="104" rx="12" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
-    <text x="167" y="432" font-size="20" fill="#faf6f1" text-anchor="middle" font-weight="700">동일 프롬프트</text>
-    <text x="167" y="460" font-size="14" fill="#a89f96" text-anchor="middle">설계안 경쟁 태스크</text>
-    <path d="M 262 440 C 302 440, 302 368, 340 368" fill="none" stroke="#4fc3f7" stroke-width="2"/>
-    <rect x="342" y="342" width="394" height="52" rx="8" fill="#192f3b" stroke="#4fc3f7" stroke-width="2"/>
-    <text x="364" y="374" font-size="15" fill="#4fc3f7" font-weight="700">worktree #1</text>
-    <text x="506" y="375" font-size="19" fill="#faf6f1" font-weight="700">Claude Code</text>
-    <text x="718" y="373" font-size="13" fill="#bae6fd" text-anchor="end">격리 실행</text>
-    <path d="M 736 368 C 774 368, 774 440, 814 440" fill="none" stroke="#4fc3f7" stroke-width="2.5"/>
-    <path d="M 262 440 C 302 440, 302 440, 340 440" fill="none" stroke="#4fc3f7" stroke-width="2"/>
-    <rect x="342" y="414" width="394" height="52" rx="8" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
-    <text x="364" y="446" font-size="15" fill="#4fc3f7" font-weight="700">worktree #2</text>
-    <text x="506" y="447" font-size="19" fill="#faf6f1" font-weight="700">Codex</text>
-    <text x="718" y="445" font-size="13" fill="#a89f96" text-anchor="end">격리 실행</text>
-    <path d="M 736 440 C 774 440, 774 440, 814 440" fill="none" stroke="#6b625a" stroke-width="2.5"/>
-    <path d="M 262 440 C 302 440, 302 512, 340 512" fill="none" stroke="#4fc3f7" stroke-width="2"/>
-    <rect x="342" y="486" width="394" height="52" rx="8" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
-    <text x="364" y="518" font-size="15" fill="#4fc3f7" font-weight="700">worktree #3</text>
-    <text x="506" y="519" font-size="19" fill="#faf6f1" font-weight="700">Cursor CLI</text>
-    <text x="718" y="517" font-size="13" fill="#a89f96" text-anchor="end">격리 실행</text>
-    <path d="M 736 512 C 774 512, 774 440, 814 440" fill="none" stroke="#6b625a" stroke-width="2.5"/>
-    <rect x="818" y="342" width="310" height="196" rx="12" fill="#4fc3f7" stroke="#4fc3f7" stroke-width="2"/>
-    <text x="973" y="388" font-size="15" fill="#1c1917" text-anchor="middle" font-weight="700">ORCA RACE</text>
-    <text x="973" y="434" font-size="26" fill="#1c1917" text-anchor="middle" font-weight="700">Diff 비교 · 채택</text>
-    <text x="973" y="474" font-size="16" fill="#1c1917" text-anchor="middle">줄 단위 코멘트로 수정 요청</text>
-    <text x="973" y="502" font-size="15" fill="#1c1917" text-anchor="middle">미채택 worktree는 즉시 삭제</text>
-    <text x="72" y="602" font-size="18" fill="#a89f96">태스크 1 = git worktree 1 = 터미널 1 = 브라우저 탭 1</text>
-    <text x="1128" y="602" font-size="18" fill="#a89f96" text-anchor="end">Agent Race &amp; Worktrees</text>
+  <g stroke="#4fc3f7" fill="#4fc3f7" opacity="0.14">
+    <path d="M72 110L168 70 M168 70L205 195 M72 110L96 285 M205 195L96 285 M96 285L175 420 M175 420L88 520 M175 420L210 565 M88 520L210 565 M168 70L360 58 M1120 95L1025 145 M1120 95L1105 250 M1025 145L1105 250 M1025 145L1010 365 M1105 250L1128 455 M1010 365L1128 455 M1010 365L1035 555 M1128 455L1035 555 M1035 555L955 585 M1025 145L850 56 M210 565L390 592 M955 585L810 596" fill="none" stroke-width="1.6"/>
+    <circle cx="72" cy="110" r="4"/><circle cx="168" cy="70" r="4"/><circle cx="205" cy="195" r="4"/><circle cx="96" cy="285" r="4"/><circle cx="175" cy="420" r="4"/><circle cx="88" cy="520" r="4"/><circle cx="210" cy="565" r="4"/><circle cx="1120" cy="95" r="4"/><circle cx="1025" cy="145" r="4"/><circle cx="1105" cy="250" r="4"/><circle cx="1010" cy="365" r="4"/><circle cx="1128" cy="455" r="4"/><circle cx="1035" cy="555" r="4"/><circle cx="955" cy="585" r="4"/><circle cx="360" cy="58" r="4"/><circle cx="850" cy="56" r="4"/><circle cx="390" cy="592" r="4"/><circle cx="810" cy="596" r="4"/>
+  </g>
+  <text x="236" y="88" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="25" font-weight="600" fill="#4fc3f7" letter-spacing="3">DATANEXUS · 012</text>
+  <g>
+    <circle cx="278" cy="340" r="24" fill="#f5efe8"/>
+    <text x="278" y="402" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="22" fill="#a8a29e" text-anchor="middle">main</text>
+
+    <path d="M302 340 C360 340, 360 206, 420 206 H750 C810 206, 810 340, 868 340" fill="none" stroke="#4fc3f7" stroke-width="6"/>
+    <path d="M302 340 H868" fill="none" stroke="#a8a29e" stroke-width="4.5" opacity="0.8"/>
+    <path d="M302 340 C360 340, 360 474, 420 474 H750 C810 474, 810 340, 868 340" fill="none" stroke="#78716c" stroke-width="4.5" opacity="0.7"/>
+
+    <rect x="468" y="172" width="234" height="68" rx="14" fill="#4fc3f7"/>
+    <text x="585" y="216" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="28" font-weight="800" fill="#1c1917" text-anchor="middle">CLAUDE</text>
+
+    <rect x="468" y="306" width="234" height="68" rx="14" fill="#262220" stroke="#a8a29e" stroke-width="3.5"/>
+    <text x="585" y="350" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="28" font-weight="700" fill="#f5efe8" text-anchor="middle">CODEX</text>
+
+    <rect x="468" y="440" width="234" height="68" rx="14" fill="#262220" stroke="#78716c" stroke-width="3.5"/>
+    <text x="585" y="484" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="28" font-weight="700" fill="#a8a29e" text-anchor="middle">CURSOR</text>
+
+    <circle cx="912" cy="340" r="40" fill="#262220" stroke="#4fc3f7" stroke-width="5"/>
+    <text x="912" y="350" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="24" font-weight="800" fill="#4fc3f7" text-anchor="middle">DIFF</text>
   </g>
 </svg>

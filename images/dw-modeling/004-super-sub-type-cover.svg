@@ -1,44 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d">
-  <title id="t">수퍼-서브 타입</title>
-  <desc id="d">고객 수퍼타입이 개인·법인 서브타입으로 나뉘는 논리 모델과 One Table, Plus Type, Individual 세 가지 물리 전환 선택지를 그린 커버</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Supertype entity branching through an exclusive X symbol into Sub A and Sub B entities">
   <rect width="1200" height="630" fill="#1c1917"/>
-  <rect x="0" y="0" width="12" height="630" fill="#c084fc"/>
-  <g font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif">
-    <text x="72" y="76" font-size="23" fill="#c084fc" font-weight="700">DW 모델링 / 004</text>
-    <text x="72" y="160" font-size="58" fill="#faf6f1" font-weight="700">수퍼-서브 타입</text>
-    <text x="72" y="216" font-size="26" fill="#c084fc" font-weight="700">고객이 개인이면서 법인일 수 있는가</text>
-    <rect x="72" y="276" width="440" height="276" rx="12" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
-    <text x="292" y="308" font-size="16" fill="#a89f96" text-anchor="middle" font-weight="700">논리 모델 · Super-Sub Type</text>
-    <rect x="192" y="328" width="200" height="54" rx="8" fill="#2e2238" stroke="#c084fc" stroke-width="2"/>
-    <text x="292" y="352" font-size="19" fill="#faf6f1" text-anchor="middle" font-weight="700">고객 (Super)</text>
-    <text x="292" y="372" font-size="13" fill="#e9d5ff" text-anchor="middle">공통: 고객ID · 이름 · 가입일</text>
-    <line x1="292" y1="382" x2="292" y2="424" stroke="#c084fc" stroke-width="2"/>
-    <circle cx="292" cy="424" r="18" fill="#1c1917" stroke="#c084fc" stroke-width="2"/>
-    <text x="292" y="429" font-size="12" fill="#c084fc" text-anchor="middle" font-weight="700">X/O</text>
-    <line x1="274" y1="424" x2="184" y2="458" stroke="#c084fc" stroke-width="2"/>
-    <line x1="310" y1="424" x2="400" y2="458" stroke="#c084fc" stroke-width="2"/>
-    <rect x="96" y="458" width="176" height="72" rx="8" fill="#231f1c" stroke="#6b625a" stroke-width="1.5"/>
-    <text x="184" y="488" font-size="18" fill="#e8e0d8" text-anchor="middle" font-weight="700">개인 고객</text>
-    <text x="184" y="512" font-size="14" fill="#a89f96" text-anchor="middle">생년월일 · 성별</text>
-    <rect x="312" y="458" width="176" height="72" rx="8" fill="#231f1c" stroke="#6b625a" stroke-width="1.5"/>
-    <text x="400" y="488" font-size="18" fill="#e8e0d8" text-anchor="middle" font-weight="700">법인 고객</text>
-    <text x="400" y="512" font-size="14" fill="#a89f96" text-anchor="middle">사업자번호 · 대표자</text>
-    <line x1="524" y1="414" x2="577" y2="414" stroke="#c084fc" stroke-width="3.5"/>
-    <polygon points="577,407 588,414 577,421" fill="#c084fc"/>
-    <text x="556" y="396" font-size="14" fill="#a89f96" text-anchor="middle">물리 전환</text>
-    <rect x="600" y="276" width="528" height="80" rx="10" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
-    <text x="630" y="324" font-size="22" fill="#c084fc" font-weight="700">01</text>
-    <text x="680" y="312" font-size="21" fill="#e8e0d8" font-weight="700">One Table (단일 통합)</text>
-    <text x="680" y="338" font-size="15" fill="#a89f96">조인 없음 · NULL 컬럼 다수</text>
-    <rect x="600" y="374" width="528" height="80" rx="10" fill="#2e2238" stroke="#c084fc" stroke-width="2"/>
-    <text x="630" y="422" font-size="22" fill="#c084fc" font-weight="700">02</text>
-    <text x="680" y="410" font-size="21" fill="#faf6f1" font-weight="700">Plus Type (수퍼 + 서브)</text>
-    <text x="680" y="436" font-size="15" fill="#e9d5ff">공통·고유 분리 · 조인 필요</text>
-    <rect x="600" y="472" width="528" height="80" rx="10" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
-    <text x="630" y="520" font-size="22" fill="#c084fc" font-weight="700">03</text>
-    <text x="680" y="508" font-size="21" fill="#e8e0d8" font-weight="700">Individual (서브별 분리)</text>
-    <text x="680" y="534" font-size="15" fill="#a89f96">독립 테이블 · 통합 조회 복잡</text>
-    <text x="72" y="602" font-size="18" fill="#a89f96">논리 모델 분류에서 물리 테이블 3가지 선택지까지</text>
-    <text x="1128" y="602" font-size="18" fill="#a89f96" text-anchor="end">Super-Sub Type Modeling</text>
+  <g stroke="#c084fc" fill="none">
+    <path d="M0 90H1200 M0 180H1200 M0 270H1200 M0 360H1200 M0 450H1200 M0 540H1200 M120 0V630 M240 0V630 M360 0V630 M480 0V630 M600 0V630 M720 0V630 M840 0V630 M960 0V630 M1080 0V630" stroke-width="1" opacity="0.09"/>
+    <path d="M114 90H126M120 84V96 M234 90H246M240 84V96 M354 90H366M360 84V96 M474 90H486M480 84V96 M594 90H606M600 84V96 M714 90H726M720 84V96 M834 90H846M840 84V96 M954 90H966M960 84V96 M1074 90H1086M1080 84V96 M114 180H126M120 174V186 M234 180H246M240 174V186 M354 180H366M360 174V186 M474 180H486M480 174V186 M594 180H606M600 174V186 M714 180H726M720 174V186 M834 180H846M840 174V186 M954 180H966M960 174V186 M1074 180H1086M1080 174V186 M114 270H126M120 264V276 M234 270H246M240 264V276 M354 270H366M360 264V276 M474 270H486M480 264V276 M594 270H606M600 264V276 M714 270H726M720 264V276 M834 270H846M840 264V276 M954 270H966M960 264V276 M1074 270H1086M1080 264V276 M114 360H126M120 354V366 M234 360H246M240 354V366 M354 360H366M360 354V366 M474 360H486M480 354V366 M594 360H606M600 354V366 M714 360H726M720 354V366 M834 360H846M840 354V366 M954 360H966M960 354V366 M1074 360H1086M1080 354V366 M114 450H126M120 444V456 M234 450H246M240 444V456 M354 450H366M360 444V456 M474 450H486M480 444V456 M594 450H606M600 444V456 M714 450H726M720 444V456 M834 450H846M840 444V456 M954 450H966M960 444V456 M1074 450H1086M1080 444V456 M114 540H126M120 534V546 M234 540H246M240 534V546 M354 540H366M360 534V546 M474 540H486M480 534V546 M594 540H606M600 534V546 M714 540H726M720 534V546 M834 540H846M840 534V546 M954 540H966M960 534V546 M1074 540H1086M1080 534V546" stroke-width="1.5" opacity="0.14"/>
+  </g>
+  <text x="236" y="88" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="25" font-weight="600" fill="#c084fc" letter-spacing="3">DW MODELING · 004</text>
+  <g>
+    <rect x="444" y="152" width="312" height="92" rx="14" fill="#c084fc"/>
+    <text x="600" y="209" font-family="system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="38" font-weight="800" fill="#1c1917" text-anchor="middle">SUPER</text>
+
+    <line x1="600" y1="244" x2="600" y2="294" stroke="#c084fc" stroke-width="5"/>
+    <circle cx="600" cy="318" r="26" fill="#1c1917" stroke="#c084fc" stroke-width="4.5"/>
+    <text x="600" y="328" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="28" font-weight="800" fill="#c084fc" text-anchor="middle">X</text>
+
+    <path d="M578 334 L412 396 M622 334 L788 396" fill="none" stroke="#c084fc" stroke-width="4.5"/>
+
+    <rect x="272" y="396" width="280" height="92" rx="14" fill="#262220" stroke="#c084fc" stroke-width="3.5"/>
+    <text x="412" y="454" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="30" font-weight="700" fill="#f5efe8" text-anchor="middle">SUB A</text>
+
+    <rect x="648" y="396" width="280" height="92" rx="14" fill="#262220" stroke="#c084fc" stroke-width="3.5"/>
+    <text x="788" y="454" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="30" font-weight="700" fill="#f5efe8" text-anchor="middle">SUB B</text>
+
+    <text x="600" y="544" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="23" fill="#a8a29e" text-anchor="middle">ONE TABLE · PLUS · INDIVIDUAL</text>
   </g>
 </svg>

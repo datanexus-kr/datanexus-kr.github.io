@@ -1,29 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d">
-  <title id="t">왜 DataNexus를 만드는가</title>
-  <desc id="d">DDL만 전달한 NL2SQL의 팀별 지표 충돌 문제와 온톨로지 용어·산식 그래프를 결합한 DataNexus 접근을 대비한 커버</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Two conflicting metric definitions passing through a central Ontology diamond lens and converging into one verified answer">
   <rect width="1200" height="630" fill="#1c1917"/>
-  <rect x="0" y="0" width="12" height="630" fill="#4fc3f7"/>
-  <g font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif">
-    <text x="72" y="76" font-size="23" fill="#4fc3f7" font-weight="700">DataNexus 구축기 / 001</text>
-    <text x="72" y="160" font-size="56" fill="#faf6f1" font-weight="700">왜 DataNexus를 만드는가</text>
-    <text x="72" y="216" font-size="26" fill="#4fc3f7" font-weight="700">DDL만으로는 &#x27;VIP 고객&#x27;과 &#x27;순매출&#x27;을 알 수 없다</text>
-    <rect x="72" y="278" width="476" height="272" rx="12" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
-    <text x="100" y="318" font-size="20" fill="#a89f96" font-weight="700">DDL만 전달한 NL2SQL</text>
-    <rect x="100" y="340" width="420" height="44" rx="8" fill="#231f1c"/>
-    <text x="118" y="368" font-size="17" fill="#e8e0d8">&quot;지난달 VIP 고객 순매출 알려줘&quot;</text>
-    <text x="100" y="422" font-size="17" fill="#f87171" font-weight="600">×  마케팅 VIP 기준 ≠ CRM VIP 기준</text>
-    <text x="100" y="458" font-size="17" fill="#f87171" font-weight="600">×  총매출 vs 순매출: 수억 원 차이</text>
-    <text x="100" y="494" font-size="17" fill="#f87171" font-weight="600">×  T_CUST_MST 약어 의미 추론 실패</text>
-    <line x1="562" y1="414.0" x2="627" y2="414.0" stroke="#4fc3f7" stroke-width="3.5"/>
-    <polygon points="627,407.0 638,414.0 627,421.0" fill="#4fc3f7"/>
-    <rect x="652" y="278" width="476" height="272" rx="12" fill="#192f3b" stroke="#4fc3f7" stroke-width="2"/>
-    <text x="680" y="318" font-size="20" fill="#4fc3f7" font-weight="700">온톨로지 기반 DataNexus</text>
-    <rect x="680" y="340" width="420" height="44" rx="8" fill="#231f1c" stroke="#4fc3f7" stroke-opacity="0.5" stroke-width="1.5"/>
-    <text x="698" y="368" font-size="17" fill="#bae6fd" font-weight="600">비즈니스 용어 + 산식 + 테이블 관계 그래프</text>
-    <text x="680" y="422" font-size="17" fill="#faf6f1" font-weight="600">✓  조직 합의된 단일 지표 정의 참조</text>
-    <text x="680" y="458" font-size="17" fill="#faf6f1" font-weight="600">✓  용어 → 컬럼/조인 경로 명시적 바인딩</text>
-    <text x="680" y="494" font-size="17" fill="#faf6f1" font-weight="600">✓  검증 가능한 근거와 SQL 동시 제시</text>
-    <text x="72" y="602" font-size="18" fill="#a89f96">NL2SQL의 한계에서 온톨로지 기반 접근으로</text>
-    <text x="1128" y="602" font-size="18" fill="#a89f96" text-anchor="end">Why DataNexus</text>
+  <g stroke="#4fc3f7" fill="#4fc3f7" opacity="0.14">
+    <path d="M72 110L168 70 M168 70L205 195 M72 110L96 285 M205 195L96 285 M96 285L175 420 M175 420L88 520 M175 420L210 565 M88 520L210 565 M168 70L360 58 M1120 95L1025 145 M1120 95L1105 250 M1025 145L1105 250 M1025 145L1010 365 M1105 250L1128 455 M1010 365L1128 455 M1010 365L1035 555 M1128 455L1035 555 M1035 555L955 585 M1025 145L850 56 M210 565L390 592 M955 585L810 596" fill="none" stroke-width="1.6"/>
+    <circle cx="72" cy="110" r="4"/><circle cx="168" cy="70" r="4"/><circle cx="205" cy="195" r="4"/><circle cx="96" cy="285" r="4"/><circle cx="175" cy="420" r="4"/><circle cx="88" cy="520" r="4"/><circle cx="210" cy="565" r="4"/><circle cx="1120" cy="95" r="4"/><circle cx="1025" cy="145" r="4"/><circle cx="1105" cy="250" r="4"/><circle cx="1010" cy="365" r="4"/><circle cx="1128" cy="455" r="4"/><circle cx="1035" cy="555" r="4"/><circle cx="955" cy="585" r="4"/><circle cx="360" cy="58" r="4"/><circle cx="850" cy="56" r="4"/><circle cx="390" cy="592" r="4"/><circle cx="810" cy="596" r="4"/>
+  </g>
+  <text x="236" y="88" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="25" font-weight="600" fill="#4fc3f7" letter-spacing="3">DATANEXUS · 001</text>
+  <g>
+    <path d="M250 226 C370 226, 440 340, 520 340" fill="none" stroke="#78716c" stroke-width="6"/>
+    <path d="M250 454 C370 454, 440 340, 520 340" fill="none" stroke="#78716c" stroke-width="6"/>
+    <text x="254" y="204" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="26" fill="#a8a29e">KPI A ?</text>
+    <text x="254" y="496" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="26" fill="#a8a29e">KPI B ?</text>
+
+    <polygon points="600,214 708,340 600,466 492,340" fill="#4fc3f7" opacity="0.22" stroke="#4fc3f7" stroke-width="5"/>
+    <text x="600" y="350" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="26" font-weight="800" fill="#f5efe8" text-anchor="middle">ONTOLOGY</text>
+
+    <line x1="708" y1="340" x2="870" y2="340" stroke="#4fc3f7" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="908" cy="340" r="38" fill="#4fc3f7"/>
+    <text x="908" y="354" font-family="system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="44" font-weight="800" fill="#1c1917" text-anchor="middle">✓</text>
   </g>
 </svg>

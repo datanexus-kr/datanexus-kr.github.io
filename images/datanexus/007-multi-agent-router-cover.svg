@@ -1,47 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d">
-  <title id="t">질문이 들어오면, 라우팅은 누가 결정하나</title>
-  <desc id="d">사용자 질문이 term_type 메타데이터에 따라 NL2SQL, Graph DBA, Vector RAG로 분기되고 Supervisor가 HoT 우선순위로 충돌을 조정하는 라우터 흐름 커버</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Query entering a router diamond and splitting into NL2SQL, Graph, and Vector agents before converging at a Supervisor">
   <rect width="1200" height="630" fill="#1c1917"/>
-  <rect x="0" y="0" width="12" height="630" fill="#4fc3f7"/>
-  <g font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif">
-    <text x="72" y="76" font-size="23" fill="#4fc3f7" font-weight="700">DataNexus 구축기 / 007</text>
-    <text x="72" y="152" font-size="54" fill="#faf6f1" font-weight="700">질문이 들어오면,</text>
-    <text x="72" y="218" font-size="54" fill="#faf6f1" font-weight="700">라우팅은 누가 결정하나</text>
-    <text x="72" y="270" font-size="26" fill="#4fc3f7" font-weight="700">term_type 분기와 Supervisor 충돌 조정(HoT)</text>
-    <rect x="72" y="392" width="144" height="96" rx="12" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
-    <text x="144" y="434" font-size="19" fill="#faf6f1" text-anchor="middle" font-weight="700">사용자 질문</text>
-    <text x="144" y="462" font-size="14" fill="#a89f96" text-anchor="middle">자연어 입력</text>
-    <line x1="220" y1="440" x2="253" y2="440" stroke="#4fc3f7" stroke-width="2.5"/>
-    <polygon points="253,433 264,440 253,447" fill="#4fc3f7"/>
-    <rect x="268" y="382" width="178" height="116" rx="12" fill="#192f3b" stroke="#4fc3f7" stroke-width="2"/>
-    <text x="357" y="422" font-size="21" fill="#4fc3f7" text-anchor="middle" font-weight="700">Router</text>
-    <text x="357" y="452" font-size="15" fill="#faf6f1" text-anchor="middle">term_type</text>
-    <text x="357" y="476" font-size="14" fill="#bae6fd" text-anchor="middle">메타데이터 분기</text>
-    <path d="M 446 440 C 475 440, 475 370, 502 370" fill="none" stroke="#4fc3f7" stroke-width="2"/>
-    <rect x="504" y="344" width="278" height="52" rx="8" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
-    <text x="520" y="376" font-size="14" fill="#4fc3f7" font-weight="700">metric</text>
-    <text x="766" y="376" font-size="17" fill="#faf6f1" text-anchor="end" font-weight="700">NL2SQL (DW)</text>
-    <path d="M 782 370 C 812 370, 812 440, 838 440" fill="none" stroke="#4fc3f7" stroke-width="2"/>
-    <path d="M 446 440 C 475 440, 475 440, 502 440" fill="none" stroke="#4fc3f7" stroke-width="2"/>
-    <rect x="504" y="414" width="278" height="52" rx="8" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
-    <text x="520" y="446" font-size="14" fill="#4fc3f7" font-weight="700">concept</text>
-    <text x="766" y="446" font-size="17" fill="#faf6f1" text-anchor="end" font-weight="700">Graph DBA (Cypher)</text>
-    <path d="M 782 440 C 812 440, 812 440, 838 440" fill="none" stroke="#4fc3f7" stroke-width="2"/>
-    <path d="M 446 440 C 475 440, 475 510, 502 510" fill="none" stroke="#4fc3f7" stroke-width="2"/>
-    <rect x="504" y="484" width="278" height="52" rx="8" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
-    <text x="520" y="516" font-size="14" fill="#4fc3f7" font-weight="700">비정형</text>
-    <text x="766" y="516" font-size="17" fill="#faf6f1" text-anchor="end" font-weight="700">Vector RAG</text>
-    <path d="M 782 510 C 812 510, 812 440, 838 440" fill="none" stroke="#4fc3f7" stroke-width="2"/>
-    <rect x="842" y="344" width="286" height="192" rx="12" fill="#192f3b" stroke="#4fc3f7" stroke-width="2.5"/>
-    <text x="866" y="382" font-size="19" fill="#4fc3f7" font-weight="700">Supervisor · HoT</text>
-    <text x="866" y="408" font-size="14" fill="#a89f96">충돌 시 진실 우선순위</text>
-    <text x="868" y="442" font-size="16" fill="#4fc3f7" font-weight="700">1.</text>
-    <text x="894" y="442" font-size="16" fill="#faf6f1" font-weight="700">용어 표준 정의</text>
-    <text x="868" y="476" font-size="16" fill="#4fc3f7" font-weight="700">2.</text>
-    <text x="894" y="476" font-size="16" fill="#e8e0d8" font-weight="500">SQL 실행 결과</text>
-    <text x="868" y="510" font-size="16" fill="#4fc3f7" font-weight="700">3.</text>
-    <text x="894" y="510" font-size="16" fill="#e8e0d8" font-weight="500">Vector 검색</text>
-    <text x="72" y="602" font-size="18" fill="#a89f96">NL2SQL · Graph DBA · Vector RAG 다중 소스 분기 설계</text>
-    <text x="1128" y="602" font-size="18" fill="#a89f96" text-anchor="end">Multi-Agent Router</text>
+  <g stroke="#4fc3f7" fill="#4fc3f7" opacity="0.14">
+    <path d="M72 110L168 70 M168 70L205 195 M72 110L96 285 M205 195L96 285 M96 285L175 420 M175 420L88 520 M175 420L210 565 M88 520L210 565 M168 70L360 58 M1120 95L1025 145 M1120 95L1105 250 M1025 145L1105 250 M1025 145L1010 365 M1105 250L1128 455 M1010 365L1128 455 M1010 365L1035 555 M1128 455L1035 555 M1035 555L955 585 M1025 145L850 56 M210 565L390 592 M955 585L810 596" fill="none" stroke-width="1.6"/>
+    <circle cx="72" cy="110" r="4"/><circle cx="168" cy="70" r="4"/><circle cx="205" cy="195" r="4"/><circle cx="96" cy="285" r="4"/><circle cx="175" cy="420" r="4"/><circle cx="88" cy="520" r="4"/><circle cx="210" cy="565" r="4"/><circle cx="1120" cy="95" r="4"/><circle cx="1025" cy="145" r="4"/><circle cx="1105" cy="250" r="4"/><circle cx="1010" cy="365" r="4"/><circle cx="1128" cy="455" r="4"/><circle cx="1035" cy="555" r="4"/><circle cx="955" cy="585" r="4"/><circle cx="360" cy="58" r="4"/><circle cx="850" cy="56" r="4"/><circle cx="390" cy="592" r="4"/><circle cx="810" cy="596" r="4"/>
+  </g>
+  <text x="236" y="88" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="25" font-weight="600" fill="#4fc3f7" letter-spacing="3">DATANEXUS · 007</text>
+  <g>
+    <circle cx="282" cy="340" r="36" fill="#262220" stroke="#f5efe8" stroke-width="3.5"/>
+    <text x="282" y="352" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="36" font-weight="800" fill="#f5efe8" text-anchor="middle">Q</text>
+
+    <line x1="318" y1="340" x2="394" y2="340" stroke="#4fc3f7" stroke-width="5"/>
+    <polygon points="452,278 514,340 452,402 390,340" fill="#4fc3f7"/>
+    <text x="452" y="349" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="22" font-weight="800" fill="#1c1917" text-anchor="middle">RTR</text>
+
+    <path d="M514 340 C562 340, 562 210, 616 210" fill="none" stroke="#4fc3f7" stroke-width="4.5"/>
+    <path d="M514 340 H616" fill="none" stroke="#4fc3f7" stroke-width="4.5"/>
+    <path d="M514 340 C562 340, 562 470, 616 470" fill="none" stroke="#4fc3f7" stroke-width="4.5"/>
+
+    <rect x="616" y="172" width="186" height="76" rx="12" fill="#262220" stroke="#4fc3f7" stroke-width="3.5"/>
+    <text x="709" y="220" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="26" font-weight="700" fill="#f5efe8" text-anchor="middle">NL2SQL</text>
+
+    <rect x="616" y="302" width="186" height="76" rx="12" fill="#262220" stroke="#4fc3f7" stroke-width="3.5"/>
+    <text x="709" y="350" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="26" font-weight="700" fill="#4fc3f7" text-anchor="middle">GRAPH</text>
+
+    <rect x="616" y="432" width="186" height="76" rx="12" fill="#262220" stroke="#4fc3f7" stroke-width="3.5"/>
+    <text x="709" y="480" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="26" font-weight="700" fill="#f5efe8" text-anchor="middle">VECTOR</text>
+
+    <path d="M802 210 C848 210, 848 340, 886 340 M802 340 H886 M802 470 C848 470, 848 340, 886 340" fill="none" stroke="#57534e" stroke-width="3.5"/>
+    <circle cx="922" cy="340" r="36" fill="#262220" stroke="#4fc3f7" stroke-width="4"/>
+    <text x="922" y="350" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="24" font-weight="800" fill="#4fc3f7" text-anchor="middle">HoT</text>
   </g>
 </svg>

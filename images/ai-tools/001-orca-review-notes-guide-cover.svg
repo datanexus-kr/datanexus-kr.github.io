@@ -1,37 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d">
-  <title id="t">채팅 대신 문서로 피드백하기</title>
-  <desc id="d">에이전트 출력을 Markdown 문서로 받아 Orca 리뷰 메모를 달고 에이전트에 전송한 뒤 Claude Code UserPromptSubmit 훅으로 문서 하단에 이력을 자동 기록하는 4단계 흐름 커버</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Document sheet with two highlighted lines linked by curves to floating review note cards">
   <rect width="1200" height="630" fill="#1c1917"/>
-  <rect x="0" y="0" width="12" height="630" fill="#f59e0b"/>
-  <g font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif">
-    <text x="72" y="76" font-size="23" fill="#f59e0b" font-weight="700">AI 도구 활용 / 001</text>
-    <text x="72" y="160" font-size="56" fill="#faf6f1" font-weight="700">채팅 대신 문서로 피드백하기</text>
-    <text x="72" y="216" font-size="26" fill="#f59e0b" font-weight="700">Orca 리뷰 메모와 Claude Code 훅으로 리뷰 흐름 정리</text>
-    <rect x="72" y="310" width="230" height="140" rx="12" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
-    <text x="187.0" y="346" font-size="16" fill="#f59e0b" text-anchor="middle" font-weight="700">01</text>
-    <text x="187.0" y="388" font-size="24" fill="#e8e0d8" text-anchor="middle" font-weight="700">Markdown 문서</text>
-    <text x="187.0" y="422" font-size="15" fill="#a89f96" text-anchor="middle">중간 결과를 파일로 저장</text>
-    <line x1="308" y1="380.0" x2="330" y2="380.0" stroke="#f59e0b" stroke-width="3"/>
-    <polygon points="330,373.0 341,380.0 330,387.0" fill="#f59e0b"/>
-    <rect x="347" y="310" width="230" height="140" rx="12" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
-    <text x="462.0" y="346" font-size="16" fill="#f59e0b" text-anchor="middle" font-weight="700">02</text>
-    <text x="462.0" y="388" font-size="24" fill="#e8e0d8" text-anchor="middle" font-weight="700">Orca 리뷰 메모</text>
-    <text x="462.0" y="422" font-size="15" fill="#a89f96" text-anchor="middle">문장 드래그 후 메모 작성</text>
-    <line x1="583" y1="380.0" x2="605" y2="380.0" stroke="#f59e0b" stroke-width="3"/>
-    <polygon points="605,373.0 616,380.0 605,387.0" fill="#f59e0b"/>
-    <rect x="622" y="310" width="230" height="140" rx="12" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
-    <text x="737.0" y="346" font-size="16" fill="#f59e0b" text-anchor="middle" font-weight="700">03</text>
-    <text x="737.0" y="388" font-size="24" fill="#e8e0d8" text-anchor="middle" font-weight="700">에이전트 전송</text>
-    <text x="737.0" y="422" font-size="15" fill="#a89f96" text-anchor="middle">파일·줄·코멘트 일괄 전달</text>
-    <line x1="858" y1="380.0" x2="880" y2="380.0" stroke="#f59e0b" stroke-width="3"/>
-    <polygon points="880,373.0 891,380.0 880,387.0" fill="#f59e0b"/>
-    <rect x="897" y="310" width="230" height="140" rx="12" fill="#f59e0b" stroke="#f59e0b" stroke-width="2"/>
-    <text x="1012.0" y="346" font-size="16" fill="#1c1917" text-anchor="middle" font-weight="700">04</text>
-    <text x="1012.0" y="388" font-size="24" fill="#1c1917" text-anchor="middle" font-weight="700">자동 이력 훅</text>
-    <text x="1012.0" y="422" font-size="15" fill="#1c1917" text-anchor="middle">문서 끝에 피드백 누적</text>
-    <rect x="72" y="488" width="1056" height="50" rx="10" fill="none" stroke="#f59e0b" stroke-width="2" stroke-dasharray="6 5"/>
-    <text x="600.0" y="519.6" font-size="19" fill="#fcd34d" text-anchor="middle" font-weight="600">터미널 자동 스크롤 지옥 탈출 · UserPromptSubmit 훅으로 문서 하단에 리뷰 이력 보존</text>
-    <text x="72" y="602" font-size="18" fill="#a89f96">Markdown 문서 리뷰 · UserPromptSubmit 훅 자동 기록</text>
-    <text x="1128" y="602" font-size="18" fill="#a89f96" text-anchor="end">Orca Review Notes Guide</text>
+  <g stroke="#f59e0b" fill="none">
+    <path d="M0 72H1200 M0 120H1200 M0 168H1200 M0 216H1200 M0 264H1200 M0 312H1200 M0 360H1200 M0 408H1200 M0 456H1200 M0 504H1200 M0 552H1200 M0 600H1200" stroke-width="1" opacity="0.08"/>
+    <line x1="168" y1="0" x2="168" y2="630" stroke-width="1.5" opacity="0.16"/>
+    <line x1="176" y1="0" x2="176" y2="630" stroke-width="1" opacity="0.10"/>
+    <line x1="1032" y1="0" x2="1032" y2="630" stroke-width="1" opacity="0.09"/>
+  </g>
+  <text x="236" y="88" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="25" font-weight="600" fill="#f59e0b" letter-spacing="3">AI TOOLS · 001</text>
+  <g>
+    <rect x="278" y="142" width="386" height="432" rx="12" fill="#efe9e1"/>
+    <g fill="#c9c1b7">
+      <rect x="318" y="190" width="240" height="16" rx="8"/>
+      <rect x="318" y="236" width="306" height="12" rx="6"/>
+      <rect x="318" y="266" width="280" height="12" rx="6"/>
+      <rect x="318" y="356" width="306" height="12" rx="6"/>
+      <rect x="318" y="386" width="250" height="12" rx="6"/>
+      <rect x="318" y="476" width="290" height="12" rx="6"/>
+      <rect x="318" y="506" width="220" height="12" rx="6"/>
+    </g>
+    <rect x="312" y="290" width="312" height="30" rx="5" fill="#f59e0b" opacity="0.58"/>
+    <rect x="312" y="410" width="242" height="30" rx="5" fill="#f59e0b" opacity="0.58"/>
+
+    <path d="M624 305 C690 305, 710 252, 756 252" fill="none" stroke="#f59e0b" stroke-width="4"/>
+    <path d="M554 425 C680 425, 710 402, 756 402" fill="none" stroke="#f59e0b" stroke-width="4"/>
+
+    <rect x="756" y="206" width="198" height="92" rx="14" fill="#262220" stroke="#f59e0b" stroke-width="3.5"/>
+    <rect x="782" y="236" width="132" height="11" rx="5" fill="#f59e0b" opacity="0.88"/>
+    <rect x="782" y="260" width="96" height="11" rx="5" fill="#f59e0b" opacity="0.52"/>
+
+    <rect x="756" y="356" width="198" height="92" rx="14" fill="#262220" stroke="#f59e0b" stroke-width="3.5"/>
+    <rect x="782" y="386" width="142" height="11" rx="5" fill="#f59e0b" opacity="0.88"/>
+    <rect x="782" y="410" width="84" height="11" rx="5" fill="#f59e0b" opacity="0.52"/>
   </g>
 </svg>

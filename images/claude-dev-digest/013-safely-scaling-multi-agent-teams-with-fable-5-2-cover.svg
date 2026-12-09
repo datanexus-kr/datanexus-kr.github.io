@@ -1,72 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d">
-  <title id="t">에이전트 1,000개와 공유 DB 하나</title>
-  <desc id="d">리드 1개와 헬퍼 999개가 Announce, Assign, Notes, Subtasks, Landed 테이블로 협업하고, 샌드박스, 실시간 분류기, 오프라인 모니터가 세 겹으로 감싸는 구조</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="One lead agent fanning out to 999 helper agents across five shared database tables in 28.7 hours">
   <rect width="1200" height="630" fill="#1c1917"/>
-  <rect x="0" y="0" width="12" height="630" fill="#d97757"/>
-  <g font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif">
-    <text x="72" y="78" font-size="24" fill="#d97757" font-weight="700">Claude Dev 노트 / 013</text>
-    <text x="72" y="162" font-size="52" fill="#faf6f1" font-weight="700">에이전트 1,000개, 공유 DB 하나로</text>
-    <text x="72" y="230" font-size="52" fill="#faf6f1" font-weight="700">페르마의 마지막 정리를 다시 증명</text>
-    <text x="72" y="288" font-size="27" fill="#d97757" font-weight="700">리드가 만든 테이블 다섯 개, 그 둘레의 세 겹 안전 장치</text>
+  <defs>
+    <pattern id="cdd-dots" width="56" height="56" patternUnits="userSpaceOnUse">
+      <circle cx="28" cy="28" r="2.6" fill="#d97757" opacity="0.11"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#cdd-dots)"/>
+  <text x="236" y="88" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="25" font-weight="600" fill="#d97757" letter-spacing="3">CLAUDE DEV · 013</text>
+  <g>
+    <path d="M388 336L488.0 336.0 M388 336L474.6 386.0 M388 336L438.0 422.6 M388 336L388.0 436.0 M388 336L338.0 422.6 M388 336L301.4 386.0 M388 336L288.0 336.0 M388 336L301.4 286.0 M388 336L338.0 249.4 M388 336L388.0 236.0 M388 336L438.0 249.4 M388 336L474.6 286.0" stroke="#d97757" stroke-width="2" opacity="0.35"/>
+    <circle cx="488.0" cy="336.0" r="6" fill="#d97757" opacity="0.85"/><circle cx="520.0" cy="336.0" r="4.2" fill="#a8a29e" opacity="0.55"/><circle cx="484.6" cy="361.9" r="6" fill="#d97757" opacity="0.85"/><circle cx="515.5" cy="370.2" r="4.2" fill="#a8a29e" opacity="0.55"/><circle cx="474.6" cy="386.0" r="6" fill="#d97757" opacity="0.85"/><circle cx="502.3" cy="402.0" r="4.2" fill="#a8a29e" opacity="0.55"/><circle cx="458.7" cy="406.7" r="6" fill="#d97757" opacity="0.85"/><circle cx="481.3" cy="429.3" r="4.2" fill="#a8a29e" opacity="0.55"/><circle cx="438.0" cy="422.6" r="6" fill="#d97757" opacity="0.85"/><circle cx="454.0" cy="450.3" r="4.2" fill="#a8a29e" opacity="0.55"/><circle cx="413.9" cy="432.6" r="6" fill="#d97757" opacity="0.85"/><circle cx="422.2" cy="463.5" r="4.2" fill="#a8a29e" opacity="0.55"/><circle cx="388.0" cy="436.0" r="6" fill="#d97757" opacity="0.85"/><circle cx="388.0" cy="468.0" r="4.2" fill="#a8a29e" opacity="0.55"/><circle cx="362.1" cy="432.6" r="6" fill="#d97757" opacity="0.85"/><circle cx="353.8" cy="463.5" r="4.2" fill="#a8a29e" opacity="0.55"/><circle cx="338.0" cy="422.6" r="6" fill="#d97757" opacity="0.85"/><circle cx="322.0" cy="450.3" r="4.2" fill="#a8a29e" opacity="0.55"/><circle cx="317.3" cy="406.7" r="6" fill="#d97757" opacity="0.85"/><circle cx="294.7" cy="429.3" r="4.2" fill="#a8a29e" opacity="0.55"/><circle cx="301.4" cy="386.0" r="6" fill="#d97757" opacity="0.85"/><circle cx="273.7" cy="402.0" r="4.2" fill="#a8a29e" opacity="0.55"/><circle cx="291.4" cy="361.9" r="6" fill="#d97757" opacity="0.85"/><circle cx="260.5" cy="370.2" r="4.2" fill="#a8a29e" opacity="0.55"/><circle cx="288.0" cy="336.0" r="6" fill="#d97757" opacity="0.85"/><circle cx="256.0" cy="336.0" r="4.2" fill="#a8a29e" opacity="0.55"/><circle cx="291.4" cy="310.1" r="6" fill="#d97757" opacity="0.85"/><circle cx="260.5" cy="301.8" r="4.2" fill="#a8a29e" opacity="0.55"/><circle cx="301.4" cy="286.0" r="6" fill="#d97757" opacity="0.85"/><circle cx="273.7" cy="270.0" r="4.2" fill="#a8a29e" opacity="0.55"/><circle cx="317.3" cy="265.3" r="6" fill="#d97757" opacity="0.85"/><circle cx="294.7" cy="242.7" r="4.2" fill="#a8a29e" opacity="0.55"/><circle cx="338.0" cy="249.4" r="6" fill="#d97757" opacity="0.85"/><circle cx="322.0" cy="221.7" r="4.2" fill="#a8a29e" opacity="0.55"/><circle cx="362.1" cy="239.4" r="6" fill="#d97757" opacity="0.85"/><circle cx="353.8" cy="208.5" r="4.2" fill="#a8a29e" opacity="0.55"/><circle cx="388.0" cy="236.0" r="6" fill="#d97757" opacity="0.85"/><circle cx="388.0" cy="204.0" r="4.2" fill="#a8a29e" opacity="0.55"/><circle cx="413.9" cy="239.4" r="6" fill="#d97757" opacity="0.85"/><circle cx="422.2" cy="208.5" r="4.2" fill="#a8a29e" opacity="0.55"/><circle cx="438.0" cy="249.4" r="6" fill="#d97757" opacity="0.85"/><circle cx="454.0" cy="221.7" r="4.2" fill="#a8a29e" opacity="0.55"/><circle cx="458.7" cy="265.3" r="6" fill="#d97757" opacity="0.85"/><circle cx="481.3" cy="242.7" r="4.2" fill="#a8a29e" opacity="0.55"/><circle cx="474.6" cy="286.0" r="6" fill="#d97757" opacity="0.85"/><circle cx="502.3" cy="270.0" r="4.2" fill="#a8a29e" opacity="0.55"/><circle cx="484.6" cy="310.1" r="6" fill="#d97757" opacity="0.85"/><circle cx="515.5" cy="301.8" r="4.2" fill="#a8a29e" opacity="0.55"/>
+    <circle cx="388" cy="336" r="33" fill="#d97757"/>
+    <text x="388" y="346" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="28" font-weight="800" fill="#1c1917" text-anchor="middle">1</text>
 
-    <!-- team: lead / five tables / helpers (x 72..760) -->
-    <g text-anchor="middle">
-      <rect x="72" y="326" width="688" height="38" rx="10" fill="#2a2522" stroke="#8a7f9e" stroke-width="2"/>
-      <text x="416" y="352" font-size="18" fill="#e8e0d8" font-weight="700">리드 1개</text>
-
-      <!-- cards: width 128, gap 12 -->
-      <line x1="136" y1="364" x2="136" y2="378" stroke="#6b625a" stroke-width="2"/>
-      <line x1="276" y1="364" x2="276" y2="378" stroke="#6b625a" stroke-width="2"/>
-      <line x1="416" y1="364" x2="416" y2="378" stroke="#6b625a" stroke-width="2"/>
-      <line x1="556" y1="364" x2="556" y2="378" stroke="#6b625a" stroke-width="2"/>
-      <line x1="696" y1="364" x2="696" y2="378" stroke="#6b625a" stroke-width="2"/>
-
-      <rect x="72" y="378" width="128" height="98" rx="12" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
-      <text x="136" y="418" font-size="18" fill="#faf6f1" font-weight="700">Announce</text>
-      <text x="136" y="448" font-size="14" fill="#b8afa6">팀 전체 지시</text>
-
-      <rect x="212" y="378" width="128" height="98" rx="12" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
-      <text x="276" y="418" font-size="18" fill="#faf6f1" font-weight="700">Assign</text>
-      <text x="276" y="448" font-size="14" fill="#b8afa6">누가 무엇을</text>
-
-      <rect x="352" y="378" width="128" height="98" rx="12" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
-      <text x="416" y="418" font-size="18" fill="#faf6f1" font-weight="700">Notes</text>
-      <text x="416" y="448" font-size="14" fill="#b8afa6">열린 게시판</text>
-
-      <rect x="492" y="378" width="128" height="98" rx="12" fill="#d97757" stroke="#d97757" stroke-width="2"/>
-      <text x="556" y="418" font-size="18" fill="#1c1917" font-weight="700">Subtasks</text>
-      <text x="556" y="448" font-size="14" fill="#1c1917">할 일 목록</text>
-
-      <rect x="632" y="378" width="128" height="98" rx="12" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
-      <text x="696" y="418" font-size="18" fill="#faf6f1" font-weight="700">Landed</text>
-      <text x="696" y="448" font-size="14" fill="#b8afa6">끝난 작업 기록</text>
-
-      <line x1="136" y1="476" x2="136" y2="490" stroke="#6b625a" stroke-width="2"/>
-      <line x1="276" y1="476" x2="276" y2="490" stroke="#6b625a" stroke-width="2"/>
-      <line x1="416" y1="476" x2="416" y2="490" stroke="#6b625a" stroke-width="2"/>
-      <line x1="556" y1="476" x2="556" y2="490" stroke="#6b625a" stroke-width="2"/>
-      <line x1="696" y1="476" x2="696" y2="490" stroke="#6b625a" stroke-width="2"/>
-
-      <rect x="72" y="490" width="688" height="38" rx="10" fill="#2a2522" stroke="#8a7f9e" stroke-width="2"/>
-      <text x="416" y="516" font-size="18" fill="#e8e0d8" font-weight="700">헬퍼 999개</text>
-    </g>
-
-    <!-- safety layers (x 792..1128) -->
-    <g>
-      <rect x="792" y="326" width="336" height="60" rx="10" fill="none" stroke="#d97757" stroke-width="2" stroke-dasharray="6 5"/>
-      <text x="812" y="352" font-size="19" fill="#faf6f1" font-weight="700">① 샌드박스</text>
-      <text x="812" y="375" font-size="14" fill="#b8afa6">네트워크 없음, 게이트웨이 파이프만</text>
-
-      <rect x="792" y="397" width="336" height="60" rx="10" fill="none" stroke="#d97757" stroke-width="2" stroke-dasharray="6 5"/>
-      <text x="812" y="423" font-size="19" fill="#faf6f1" font-weight="700">② 실시간 분류기</text>
-      <text x="812" y="446" font-size="14" fill="#b8afa6">도구 호출마다 실행 전에 차단 가능</text>
-
-      <rect x="792" y="468" width="336" height="60" rx="10" fill="none" stroke="#d97757" stroke-width="2" stroke-dasharray="6 5"/>
-      <text x="812" y="494" font-size="19" fill="#faf6f1" font-weight="700">③ 오프라인 모니터</text>
-      <text x="812" y="517" font-size="14" fill="#b8afa6">다른 에이전트 행동까지 찾아 분석</text>
-    </g>
-
-    <text x="72" y="600" font-size="18" fill="#a89f96">28.7시간 만에 최종 정리까지 증명</text>
-    <text x="1128" y="600" font-size="18" fill="#a89f96" text-anchor="end">Safely scaling multi-agent teams with Claude Fable 5.2</text>
+    <text x="962" y="328" font-family="system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="126" font-weight="800" fill="#f5efe8" text-anchor="end">1,000</text>
+    <text x="960" y="382" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="26" fill="#d97757" text-anchor="end">1 lead + 999 helpers</text>
+    <text x="960" y="426" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="24" fill="#a8a29e" text-anchor="end">28.7h · 5 DB tables</text>
   </g>
 </svg>

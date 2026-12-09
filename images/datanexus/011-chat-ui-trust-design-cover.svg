@@ -1,33 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d">
-  <title id="t">틀릴 수 있는 AI 답변, 화면에서는 어떻게 보여야 할까</title>
-  <desc id="d">AI 수치 답변 아래 해석 조건표, 지식 그래프 출처, Runtime Trace 세 가지 검증 근거를 함께 보여주는 채팅 UI 신뢰 설계 커버</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Chat UI answer card displaying 12,486 with a PASS badge above three collapsible evidence drawers: Interpretation, Knowledge Graph, and Runtime Trace">
   <rect width="1200" height="630" fill="#1c1917"/>
-  <rect x="0" y="0" width="12" height="630" fill="#4fc3f7"/>
-  <g font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif">
-    <text x="72" y="76" font-size="23" fill="#4fc3f7" font-weight="700">DataNexus 구축기 / 011</text>
-    <text x="72" y="152" font-size="52" fill="#faf6f1" font-weight="700">틀릴 수 있는 AI 답변,</text>
-    <text x="72" y="216" font-size="52" fill="#faf6f1" font-weight="700">화면에서는 어떻게 보여야 할까</text>
-    <text x="72" y="268" font-size="26" fill="#4fc3f7" font-weight="700">숫자 하나가 아니라 근거·해석·경로를 함께 보여주는 신뢰 UI</text>
-    <rect x="72" y="334" width="1056" height="60" rx="10" fill="#192f3b" stroke="#4fc3f7" stroke-width="2"/>
-    <text x="98" y="371" font-size="16" fill="#4fc3f7" font-weight="700">AI 답변</text>
-    <text x="206" y="372" font-size="21" fill="#faf6f1" font-weight="700">2024년 총 주문 건수는 12,486건입니다.</text>
-    <text x="1102" y="370" font-size="15" fill="#bae6fd" text-anchor="end">수치만 주면 검증할 수 없다 ↓</text>
-    <rect x="72" y="414" width="332" height="140" rx="12" fill="#2a2522" stroke="#4fc3f7" stroke-width="2"/>
-    <text x="96" y="448" font-size="15" fill="#4fc3f7" font-weight="700">01</text>
-    <text x="96" y="482" font-size="22" fill="#faf6f1" font-weight="700">해석 조건표</text>
-    <text x="96" y="512" font-size="15" fill="#bae6fd">기간 · 지표 · 계산식 · 권한</text>
-    <text x="96" y="536" font-size="14" fill="#a89f96">암묵적 가정의 명시화</text>
-    <rect x="434" y="414" width="332" height="140" rx="12" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
-    <text x="458" y="448" font-size="15" fill="#4fc3f7" font-weight="700">02</text>
-    <text x="458" y="482" font-size="22" fill="#faf6f1" font-weight="700">지식 그래프 출처</text>
-    <text x="458" y="512" font-size="15" fill="#bae6fd">용어 정의 · 테이블 계보</text>
-    <text x="458" y="536" font-size="14" fill="#a89f96">근거 문서 · 정의 추적</text>
-    <rect x="796" y="414" width="332" height="140" rx="12" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
-    <text x="820" y="448" font-size="15" fill="#4fc3f7" font-weight="700">03</text>
-    <text x="820" y="482" font-size="22" fill="#faf6f1" font-weight="700">Runtime Trace</text>
-    <text x="820" y="512" font-size="15" fill="#bae6fd">실행 Route · SQL · EXPLAIN</text>
-    <text x="820" y="536" font-size="14" fill="#a89f96">처리 경로 투명 공개</text>
-    <text x="72" y="602" font-size="18" fill="#a89f96">BI Agent 채팅 UI 신뢰 설계 · 모호성 사전 해소</text>
-    <text x="1128" y="602" font-size="18" fill="#a89f96" text-anchor="end">Chat UI Trust Design</text>
+  <g stroke="#4fc3f7" fill="#4fc3f7" opacity="0.14">
+    <path d="M72 110L168 70 M168 70L205 195 M72 110L96 285 M205 195L96 285 M96 285L175 420 M175 420L88 520 M175 420L210 565 M88 520L210 565 M168 70L360 58 M1120 95L1025 145 M1120 95L1105 250 M1025 145L1105 250 M1025 145L1010 365 M1105 250L1128 455 M1010 365L1128 455 M1010 365L1035 555 M1128 455L1035 555 M1035 555L955 585 M1025 145L850 56 M210 565L390 592 M955 585L810 596" fill="none" stroke-width="1.6"/>
+    <circle cx="72" cy="110" r="4"/><circle cx="168" cy="70" r="4"/><circle cx="205" cy="195" r="4"/><circle cx="96" cy="285" r="4"/><circle cx="175" cy="420" r="4"/><circle cx="88" cy="520" r="4"/><circle cx="210" cy="565" r="4"/><circle cx="1120" cy="95" r="4"/><circle cx="1025" cy="145" r="4"/><circle cx="1105" cy="250" r="4"/><circle cx="1010" cy="365" r="4"/><circle cx="1128" cy="455" r="4"/><circle cx="1035" cy="555" r="4"/><circle cx="955" cy="585" r="4"/><circle cx="360" cy="58" r="4"/><circle cx="850" cy="56" r="4"/><circle cx="390" cy="592" r="4"/><circle cx="810" cy="596" r="4"/>
+  </g>
+  <text x="236" y="88" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="25" font-weight="600" fill="#4fc3f7" letter-spacing="3">DATANEXUS · 011</text>
+  <g>
+    <rect x="282" y="144" width="636" height="148" rx="18" fill="#262220" stroke="#4fc3f7" stroke-width="4"/>
+    <text x="328" y="242" font-family="system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="84" font-weight="800" fill="#f5efe8">12,486</text>
+    <rect x="744" y="188" width="136" height="54" rx="27" fill="#4fc3f7"/>
+    <text x="812" y="224" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="26" font-weight="800" fill="#1c1917" text-anchor="middle">PASS</text>
+
+    <rect x="308" y="316" width="584" height="64" rx="12" fill="#262220" stroke="#57534e" stroke-width="2.5"/>
+    <text x="346" y="357" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="25" fill="#f5efe8">▸  INTERPRETATION</text>
+
+    <rect x="308" y="396" width="584" height="64" rx="12" fill="#262220" stroke="#57534e" stroke-width="2.5"/>
+    <text x="346" y="437" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="25" fill="#4fc3f7">▸  KNOWLEDGE GRAPH</text>
+
+    <rect x="308" y="476" width="584" height="64" rx="12" fill="#262220" stroke="#57534e" stroke-width="2.5"/>
+    <text x="346" y="517" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="25" fill="#a8a29e">▸  RUNTIME TRACE</text>
   </g>
 </svg>

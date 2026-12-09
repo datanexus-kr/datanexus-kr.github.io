@@ -1,38 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif">
-  <title id="t">Claude Code effort, 언제 높이면 좋을까?</title>
-  <desc id="d">같은 운동 기록 앱 요청을 effort low, medium, high, max로 돌렸을 때 걸린 시간이 1.5분, 4분, 11분, 67분으로 늘어나는 막대 그래프</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Four-level effort staircase from Low to Max showing runtime scaling from 1.5m to 67m and security pass rate rising from 64% to 87%">
   <rect width="1200" height="630" fill="#1c1917"/>
-  <rect x="0" y="0" width="12" height="630" fill="#d97757"/>
+  <defs>
+    <pattern id="cdd-dots" width="56" height="56" patternUnits="userSpaceOnUse">
+      <circle cx="28" cy="28" r="2.6" fill="#d97757" opacity="0.11"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#cdd-dots)"/>
+  <text x="236" y="88" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="25" font-weight="600" fill="#d97757" letter-spacing="3">CLAUDE DEV · 003</text>
+  <g>
+    <line x1="242" y1="490" x2="958" y2="490" stroke="#57534e" stroke-width="3"/>
+    <rect x="258" y="436" width="144" height="54" rx="8" fill="#262220" stroke="#d97757" stroke-width="3" opacity="0.65"/>
+    <text x="330" y="472" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="24" font-weight="700" fill="#a8a29e" text-anchor="middle">LOW</text>
+    <text x="330" y="418" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="24" fill="#a8a29e" text-anchor="middle">1.5m</text>
 
-  <!-- 왼쪽 텍스트 -->
-  <text x="70" y="96" font-size="26" font-weight="700" fill="#d97757">claude.dev 다이제스트 · 003</text>
-  <text x="70" y="226" font-size="50" font-weight="700" fill="#fafaf9">Claude Code effort</text>
-  <text x="70" y="298" font-size="50" font-weight="700" fill="#d97757">언제 높이면 좋을까?</text>
-  <text x="70" y="372" font-size="26" fill="#d6d3d1">작업에 맞는 설정 고르는 법</text>
-  <line x1="70" y1="414" x2="150" y2="414" stroke="#d97757" stroke-width="4"/>
-  <text x="70" y="462" font-size="26" fill="#a8a29e">Using Claude Code:</text>
-  <text x="70" y="498" font-size="26" fill="#a8a29e">Spending your effort</text>
-  <text x="70" y="580" font-size="22" fill="#78716c">Thariq Shihipar · 2026-09-25</text>
+    <rect x="430" y="376" width="144" height="114" rx="8" fill="#262220" stroke="#d97757" stroke-width="3" opacity="0.8"/>
+    <text x="502" y="444" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="24" font-weight="700" fill="#f5efe8" text-anchor="middle">MED</text>
+    <text x="502" y="358" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="24" fill="#a8a29e" text-anchor="middle">4m</text>
 
-  <!-- 오른쪽 막대: 같은 요청에 걸린 시간 (분), 67분 = 340px -->
-  <text x="720" y="96" font-size="24" font-weight="700" fill="#fafaf9">같은 요청, effort 설정별 걸린 시간</text>
-  <line x1="700" y1="520" x2="1140" y2="520" stroke="#57534e" stroke-width="2"/>
+    <rect x="602" y="286" width="144" height="204" rx="8" fill="#2e2a27" stroke="#d97757" stroke-width="3.5"/>
+    <text x="674" y="398" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="26" font-weight="700" fill="#f5efe8" text-anchor="middle">HIGH</text>
+    <text x="674" y="268" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="24" fill="#d97757" text-anchor="middle">11m</text>
 
-  <rect x="710" y="512.4" width="76" height="7.6" fill="#78716c"/>
-  <text x="748" y="500" font-size="26" font-weight="700" fill="#d6d3d1" text-anchor="middle">1.5분</text>
-  <text x="748" y="552" font-size="22" fill="#d6d3d1" text-anchor="middle">low</text>
+    <rect x="774" y="176" width="166" height="314" rx="10" fill="#d97757"/>
+    <text x="857" y="348" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="30" font-weight="800" fill="#1c1917" text-anchor="middle">MAX</text>
+    <text x="857" y="158" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="26" font-weight="700" fill="#f5efe8" text-anchor="middle">67m</text>
 
-  <rect x="808" y="499.7" width="76" height="20.3" fill="#a8a29e"/>
-  <text x="846" y="487" font-size="26" font-weight="700" fill="#d6d3d1" text-anchor="middle">4분</text>
-  <text x="846" y="552" font-size="22" fill="#d6d3d1" text-anchor="middle">medium</text>
-
-  <rect x="906" y="464.2" width="76" height="55.8" fill="#e8a58b"/>
-  <text x="944" y="451" font-size="26" font-weight="700" fill="#d6d3d1" text-anchor="middle">11분</text>
-  <text x="944" y="552" font-size="22" fill="#d6d3d1" text-anchor="middle">high</text>
-
-  <rect x="1004" y="180" width="76" height="340" fill="#d97757"/>
-  <text x="1042" y="166" font-size="26" font-weight="700" fill="#fafaf9" text-anchor="middle">67분</text>
-  <text x="1042" y="552" font-size="22" fill="#d6d3d1" text-anchor="middle">max</text>
-
-  <text x="720" y="590" font-size="20" fill="#78716c">운동 기록 앱을 만들어 달라는 요청, Opus 5.5</text>
+    <text x="258" y="218" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="24" fill="#a8a29e">SECURITY PASS</text>
+    <text x="258" y="282" font-family="system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="64" font-weight="800" fill="#f5efe8">64% → <tspan fill="#d97757">87%</tspan></text>
+  </g>
 </svg>

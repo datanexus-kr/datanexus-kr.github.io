@@ -1,39 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d">
-  <title id="t">OLTP vs DW 모델</title>
-  <desc id="d">트랜잭션 정합성을 지키는 OLTP 모델과 분석 접근 경로, 시점 데이터, Unknown 레코드를 설계하는 DW 모델을 나란히 비교한 커버</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Normalized OLTP mesh of seven linked tables transforming into a star schema centered on one fact table">
   <rect width="1200" height="630" fill="#1c1917"/>
-  <rect x="0" y="0" width="12" height="630" fill="#c084fc"/>
-  <g font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif">
-    <text x="72" y="76" font-size="23" fill="#c084fc" font-weight="700">DW 모델링 / 002</text>
-    <text x="72" y="160" font-size="58" fill="#faf6f1" font-weight="700">OLTP vs DW 모델</text>
-    <text x="72" y="216" font-size="26" fill="#c084fc" font-weight="700">목적이 다르면 설계 철학도 완전히 다르다</text>
-    <rect x="72" y="278" width="488" height="274" rx="12" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
-    <text x="102" y="320" font-size="22" fill="#e8e0d8" font-weight="700">OLTP · 기간계 모델</text>
-    <line x1="102" y1="338" x2="530" y2="338" stroke="#4a433d" stroke-width="1.5"/>
-    <rect x="102" y="350" width="84" height="34" rx="6" fill="#231f1c"/>
-    <text x="144" y="372" font-size="15" fill="#a89f96" text-anchor="middle" font-weight="700">목적</text>
-    <text x="202" y="373" font-size="19" fill="#e8e0d8">트랜잭션 정합성 보장</text>
-    <rect x="102" y="412" width="84" height="34" rx="6" fill="#231f1c"/>
-    <text x="144" y="434" font-size="15" fill="#a89f96" text-anchor="middle" font-weight="700">구조</text>
-    <text x="202" y="435" font-size="19" fill="#e8e0d8">3NF 정규화 · 현재 상태 중심</text>
-    <rect x="102" y="474" width="84" height="34" rx="6" fill="#231f1c"/>
-    <text x="144" y="496" font-size="15" fill="#a89f96" text-anchor="middle" font-weight="700">키/결측</text>
-    <text x="202" y="497" font-size="19" fill="#e8e0d8">자연키 · NULL 허용 · FK 엄격</text>
-    <circle cx="600" cy="415.0" r="26" fill="#1c1917" stroke="#c084fc" stroke-width="2.5"/>
-    <text x="600" y="422.0" font-size="18" fill="#c084fc" text-anchor="middle" font-weight="700">VS</text>
-    <rect x="640" y="278" width="488" height="274" rx="12" fill="#2e2238" stroke="#c084fc" stroke-width="2"/>
-    <text x="670" y="320" font-size="22" fill="#e9d5ff" font-weight="700">DW · 분석계 모델</text>
-    <line x1="670" y1="338" x2="1098" y2="338" stroke="#c084fc" stroke-opacity="0.4" stroke-width="1.5"/>
-    <rect x="670" y="350" width="84" height="34" rx="6" fill="#231f1c"/>
-    <text x="712" y="372" font-size="15" fill="#c084fc" text-anchor="middle" font-weight="700">목적</text>
-    <text x="770" y="373" font-size="19" fill="#faf6f1" font-weight="600">분석 접근 경로·집계 최적화</text>
-    <rect x="670" y="412" width="84" height="34" rx="6" fill="#231f1c"/>
-    <text x="712" y="434" font-size="15" fill="#c084fc" text-anchor="middle" font-weight="700">구조</text>
-    <text x="770" y="435" font-size="19" fill="#faf6f1" font-weight="600">시점 데이터 · 이력 스냅샷</text>
-    <rect x="670" y="474" width="84" height="34" rx="6" fill="#231f1c"/>
-    <text x="712" y="496" font-size="15" fill="#c084fc" text-anchor="middle" font-weight="700">키/결측</text>
-    <text x="770" y="497" font-size="19" fill="#faf6f1" font-weight="600">대리키 · Unknown(-1) 레코드</text>
-    <text x="72" y="602" font-size="18" fill="#a89f96">시점 데이터와 Unknown(-1) 레코드가 존재하는 이유</text>
-    <text x="1128" y="602" font-size="18" fill="#a89f96" text-anchor="end">OLTP vs DW Design</text>
+  <g stroke="#c084fc" fill="none">
+    <path d="M0 90H1200 M0 180H1200 M0 270H1200 M0 360H1200 M0 450H1200 M0 540H1200 M120 0V630 M240 0V630 M360 0V630 M480 0V630 M600 0V630 M720 0V630 M840 0V630 M960 0V630 M1080 0V630" stroke-width="1" opacity="0.09"/>
+    <path d="M114 90H126M120 84V96 M234 90H246M240 84V96 M354 90H366M360 84V96 M474 90H486M480 84V96 M594 90H606M600 84V96 M714 90H726M720 84V96 M834 90H846M840 84V96 M954 90H966M960 84V96 M1074 90H1086M1080 84V96 M114 180H126M120 174V186 M234 180H246M240 174V186 M354 180H366M360 174V186 M474 180H486M480 174V186 M594 180H606M600 174V186 M714 180H726M720 174V186 M834 180H846M840 174V186 M954 180H966M960 174V186 M1074 180H1086M1080 174V186 M114 270H126M120 264V276 M234 270H246M240 264V276 M354 270H366M360 264V276 M474 270H486M480 264V276 M594 270H606M600 264V276 M714 270H726M720 264V276 M834 270H846M840 264V276 M954 270H966M960 264V276 M1074 270H1086M1080 264V276 M114 360H126M120 354V366 M234 360H246M240 354V366 M354 360H366M360 354V366 M474 360H486M480 354V366 M594 360H606M600 354V366 M714 360H726M720 354V366 M834 360H846M840 354V366 M954 360H966M960 354V366 M1074 360H1086M1080 354V366 M114 450H126M120 444V456 M234 450H246M240 444V456 M354 450H366M360 444V456 M474 450H486M480 444V456 M594 450H606M600 444V456 M714 450H726M720 444V456 M834 450H846M840 444V456 M954 450H966M960 444V456 M1074 450H1086M1080 444V456 M114 540H126M120 534V546 M234 540H246M240 534V546 M354 540H366M360 534V546 M474 540H486M480 534V546 M594 540H606M600 534V546 M714 540H726M720 534V546 M834 540H846M840 534V546 M954 540H966M960 534V546 M1074 540H1086M1080 534V546" stroke-width="1.5" opacity="0.14"/>
+  </g>
+  <text x="236" y="88" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="25" font-weight="600" fill="#c084fc" letter-spacing="3">DW MODELING · 002</text>
+  <g>
+    <g stroke="#78716c" stroke-width="3" fill="none">
+      <path d="M294 218 L394 298 L314 398 L424 468 M394 298 L494 218 M394 298 L514 378 L424 468 M314 398 L254 476"/>
+    </g>
+    <g fill="#262220" stroke="#a8a29e" stroke-width="3">
+      <rect x="264" y="198" width="60" height="40" rx="6"/>
+      <rect x="364" y="278" width="60" height="40" rx="6"/>
+      <rect x="464" y="198" width="60" height="40" rx="6"/>
+      <rect x="284" y="378" width="60" height="40" rx="6"/>
+      <rect x="484" y="358" width="60" height="40" rx="6"/>
+      <rect x="394" y="448" width="60" height="40" rx="6"/>
+      <rect x="234" y="456" width="60" height="40" rx="6"/>
+    </g>
+    <text x="390" y="544" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="24" fill="#78716c" text-anchor="middle">OLTP · 3NF</text>
+
+    <path d="M566 340 H626 M612 326 L628 340 L612 354" fill="none" stroke="#a8a29e" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <g stroke="#c084fc" stroke-width="4.5">
+      <path d="M810 340 L810 192 M810 340 L936 270 M810 340 L936 420 M810 340 L810 486 M810 340 L684 270"/>
+    </g>
+    <rect x="752" y="300" width="116" height="80" rx="10" fill="#c084fc"/>
+    <g fill="#1c1917" stroke="#c084fc" stroke-width="4">
+      <rect x="775" y="162" width="70" height="46" rx="7"/>
+      <rect x="900" y="247" width="70" height="46" rx="7"/>
+      <rect x="900" y="397" width="70" height="46" rx="7"/>
+      <rect x="775" y="468" width="70" height="46" rx="7"/>
+      <rect x="650" y="247" width="70" height="46" rx="7"/>
+    </g>
+    <text x="810" y="548" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="24" font-weight="700" fill="#c084fc" text-anchor="middle">DW · STAR</text>
   </g>
 </svg>

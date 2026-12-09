@@ -1,38 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d">
-  <title id="t">Off-Site GEO: 공식 사이트를 안 보는 AI에게 선택받는 법</title>
-  <desc id="d">ChatGPT(디렉토리 49%), Perplexity(Reddit 31%), Google AIO(YouTube 1위)의 외부 인용 채널 전략과 robots.txt AI 크롤러 점검 항목을 정리한 커버</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Horizontal bars showing top AI citation sources: Gemini 52% official sites, ChatGPT 49% directories, Perplexity 31% Reddit, and Google AIO 23% YouTube">
   <rect width="1200" height="630" fill="#1c1917"/>
-  <rect x="0" y="0" width="12" height="630" fill="#f472b6"/>
-  <g font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif">
-    <text x="72" y="76" font-size="23" fill="#f472b6" font-weight="700">GEO 최적화 Guide / 004</text>
-    <text x="72" y="152" font-size="52" fill="#faf6f1" font-weight="700">Off-Site GEO: 공식 사이트를</text>
-    <text x="72" y="216" font-size="52" fill="#faf6f1" font-weight="700">안 보는 AI에게 선택받는 법</text>
-    <text x="72" y="268" font-size="26" fill="#f472b6" font-weight="700">외부 채널 전략과 robots.txt AI 봇 진단</text>
-    <rect x="72" y="336" width="618" height="62" rx="10" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
-    <text x="96" y="374" font-size="20" fill="#faf6f1" font-weight="700">ChatGPT</text>
-    <text x="232" y="375" font-size="22" fill="#f472b6" font-weight="700">49%</text>
-    <text x="314" y="374" font-size="16" fill="#a89f96">디렉토리 · 리스팅 (Yelp, G2 등)</text>
-    <rect x="72" y="410" width="618" height="62" rx="10" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
-    <text x="96" y="448" font-size="20" fill="#faf6f1" font-weight="700">Perplexity</text>
-    <text x="232" y="449" font-size="22" fill="#f472b6" font-weight="700">31%</text>
-    <text x="314" y="448" font-size="16" fill="#a89f96">Reddit · 실사용자 커뮤니티 스레드</text>
-    <rect x="72" y="484" width="618" height="62" rx="10" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
-    <text x="96" y="522" font-size="20" fill="#faf6f1" font-weight="700">Google AIO</text>
-    <text x="232" y="523" font-size="22" fill="#f472b6" font-weight="700">1위</text>
-    <text x="314" y="522" font-size="16" fill="#a89f96">YouTube 영상 · 외부 도메인 급부상</text>
-    <rect x="720" y="336" width="408" height="210" rx="12" fill="#231f1c" stroke="#f472b6" stroke-width="2"/>
-    <path d="M 732 337 H 1116 A 11 11 0 0 1 1127 348 V 376 H 721 V 348 A 11 11 0 0 1 732 337 Z" fill="#382030"/>
-    <line x1="720" y1="376" x2="1128" y2="376" stroke="#f472b6" stroke-opacity="0.45" stroke-width="1.5"/>
-    <text x="744" y="362" font-size="16" fill="#fbcfe8" font-weight="700">robots.txt · AI Bot Check</text>
-    <text x="744" y="406" font-size="16" fill="#e8e0d8" font-weight="600">GPTBot</text>
-    <text x="1104" y="406" font-size="15" fill="#f472b6" text-anchor="end" font-weight="700">Allow: /</text>
-    <text x="744" y="440" font-size="16" fill="#e8e0d8" font-weight="600">PerplexityBot</text>
-    <text x="1104" y="440" font-size="15" fill="#f472b6" text-anchor="end" font-weight="700">Allow: /</text>
-    <text x="744" y="474" font-size="16" fill="#e8e0d8" font-weight="600">ClaudeBot</text>
-    <text x="1104" y="474" font-size="15" fill="#f472b6" text-anchor="end" font-weight="700">Allow: /</text>
-    <text x="744" y="508" font-size="16" fill="#e8e0d8" font-weight="600">Google-Extended</text>
-    <text x="1104" y="508" font-size="15" fill="#a89f96" text-anchor="end" font-weight="700">Check policy</text>
-    <text x="72" y="602" font-size="18" fill="#a89f96">On-Site만으로는 절반 · 외부 인용 생태계 설계</text>
-    <text x="1128" y="602" font-size="18" fill="#a89f96" text-anchor="end">Off-Site GEO Strategy</text>
+  <g fill="none" stroke="#f472b6">
+    <circle cx="600" cy="340" r="170" stroke-width="1.5" opacity="0.09"/><circle cx="600" cy="340" r="270" stroke-width="1.5" opacity="0.09"/><circle cx="600" cy="340" r="370" stroke-width="1.5" opacity="0.09"/><circle cx="600" cy="340" r="470" stroke-width="1.5" opacity="0.09"/><circle cx="600" cy="340" r="570" stroke-width="1.5" opacity="0.09"/>
+  </g>
+  <text x="236" y="88" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="25" font-weight="600" fill="#f472b6" letter-spacing="3">GEO · 004</text>
+  <g>
+    <text x="242" y="212" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="24" font-weight="700" fill="#f5efe8">GEMINI</text><rect x="438" y="178" width="430" height="48" rx="10" fill="#262220"/><rect x="438" y="178" width="374" height="48" rx="10" fill="#f472b6" opacity="1.0"/><text x="456" y="210" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="21" font-weight="800" fill="#1c1917">OFFICIAL</text><text x="954" y="212" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="28" font-weight="800" fill="#f5efe8" text-anchor="end">52%</text>
+    <text x="242" y="306" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="24" font-weight="700" fill="#f5efe8">CHATGPT</text><rect x="438" y="272" width="430" height="48" rx="10" fill="#262220"/><rect x="438" y="272" width="352" height="48" rx="10" fill="#f472b6" opacity="0.84"/><text x="456" y="304" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="21" font-weight="800" fill="#1c1917">DIRECTORY</text><text x="954" y="306" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="28" font-weight="800" fill="#f5efe8" text-anchor="end">49%</text>
+    <text x="242" y="400" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="24" font-weight="700" fill="#f5efe8">PERPLEXITY</text><rect x="438" y="366" width="430" height="48" rx="10" fill="#262220"/><rect x="438" y="366" width="223" height="48" rx="10" fill="#f472b6" opacity="0.66"/><text x="456" y="398" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="21" font-weight="800" fill="#1c1917">REDDIT</text><text x="954" y="400" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="28" font-weight="800" fill="#f5efe8" text-anchor="end">31%</text>
+    <text x="242" y="494" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="24" font-weight="700" fill="#f5efe8">GOOGLE AIO</text><rect x="438" y="460" width="430" height="48" rx="10" fill="#262220"/><rect x="438" y="460" width="165" height="48" rx="10" fill="#f472b6" opacity="0.50"/><text x="456" y="492" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="21" font-weight="800" fill="#1c1917">YOUTUBE</text><text x="954" y="494" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="28" font-weight="800" fill="#f5efe8" text-anchor="end">23%</text>
   </g>
 </svg>

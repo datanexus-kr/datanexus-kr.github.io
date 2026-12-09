@@ -1,49 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d">
-  <title id="t">Silver 레이어: 분석 가능한 상태로 올린다</title>
-  <desc id="d">Bronze 원본 데이터가 dbt Staging의 타입 변환, 이름 표준화, 중복 제거, 테스트를 거쳐 Silver 표준 모델로 정제되는 흐름 커버</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Scattered raw records passing through a Cast and Dedup filter funnel into clean uniform Silver layer rows">
   <rect width="1200" height="630" fill="#1c1917"/>
-  <rect x="0" y="0" width="12" height="630" fill="#4ade80"/>
-  <g font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif">
-    <text x="72" y="76" font-size="23" fill="#4ade80" font-weight="700">ETL 설계 / 003</text>
-    <text x="72" y="152" font-size="54" fill="#faf6f1" font-weight="700">Silver 레이어:</text>
-    <text x="72" y="218" font-size="54" fill="#faf6f1" font-weight="700">분석 가능한 상태로 올린다</text>
-    <text x="72" y="270" font-size="26" fill="#4ade80" font-weight="700">타입 통일 · 컬럼 표준화 · 중복 제거를 dbt 모델로</text>
-    <rect x="72" y="336" width="300" height="214" rx="12" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
-    <text x="98" y="374" font-size="18" fill="#cd7f32" font-weight="700">Bronze Raw</text>
-    <rect x="96" y="392" width="252" height="28" rx="5" fill="#231f1c"/>
-    <text x="110" y="411" font-size="14" fill="#a89f96">order_dt: &quot;2026/01/03&quot;</text>
-    <rect x="96" y="428" width="252" height="28" rx="5" fill="#231f1c"/>
-    <text x="110" y="447" font-size="14" fill="#a89f96">amount: &quot;12,500원&quot;</text>
-    <rect x="96" y="464" width="252" height="28" rx="5" fill="#231f1c"/>
-    <text x="110" y="483" font-size="14" fill="#a89f96">status: &quot;COMPLETED &quot;</text>
-    <rect x="96" y="500" width="252" height="28" rx="5" fill="#231f1c"/>
-    <text x="110" y="519" font-size="14" fill="#a89f96">중복 행 · NULL 혼재</text>
-    <line x1="382" y1="443.0" x2="423" y2="443.0" stroke="#4ade80" stroke-width="3"/>
-    <polygon points="423,436.0 434,443.0 423,450.0" fill="#4ade80"/>
-    <rect x="442" y="336" width="276" height="214" rx="12" fill="#1c3326" stroke="#4ade80" stroke-width="2"/>
-    <text x="580" y="374" font-size="20" fill="#4ade80" text-anchor="middle" font-weight="700">dbt Staging</text>
-    <text x="466" y="408" font-size="16" fill="#4ade80" font-weight="700">Cast</text>
-    <text x="544" y="408" font-size="16" fill="#faf6f1">데이터 타입 통일</text>
-    <text x="466" y="444" font-size="16" fill="#4ade80" font-weight="700">Rename</text>
-    <text x="544" y="444" font-size="16" fill="#faf6f1">컬럼명 표준화</text>
-    <text x="466" y="480" font-size="16" fill="#4ade80" font-weight="700">Dedup</text>
-    <text x="544" y="480" font-size="16" fill="#faf6f1">중복 레코드 제거</text>
-    <text x="466" y="516" font-size="16" fill="#4ade80" font-weight="700">Test</text>
-    <text x="544" y="516" font-size="16" fill="#faf6f1">not_null · unique</text>
-    <line x1="728" y1="443.0" x2="769" y2="443.0" stroke="#4ade80" stroke-width="3"/>
-    <polygon points="769,436.0 780,443.0 769,450.0" fill="#4ade80"/>
-    <rect x="788" y="336" width="340" height="214" rx="12" fill="#2a2522" stroke="#4ade80" stroke-width="2"/>
-    <text x="814" y="374" font-size="18" fill="#86efac" font-weight="700">Silver Models</text>
-    <rect x="812" y="392" width="292" height="40" rx="7" fill="#231f1c" stroke="#4ade80" stroke-opacity="0.6" stroke-width="1.5"/>
-    <text x="828" y="417" font-size="16" fill="#4ade80" font-weight="700">✓ stg_orders</text>
-    <text x="1090" y="417" font-size="14" fill="#a89f96" text-anchor="end">주문 표준 모델</text>
-    <rect x="812" y="442" width="292" height="40" rx="7" fill="#231f1c" stroke="#4ade80" stroke-opacity="0.6" stroke-width="1.5"/>
-    <text x="828" y="467" font-size="16" fill="#4ade80" font-weight="700">✓ stg_customers</text>
-    <text x="1090" y="467" font-size="14" fill="#a89f96" text-anchor="end">고객 표준 모델</text>
-    <rect x="812" y="492" width="292" height="40" rx="7" fill="#231f1c" stroke="#4ade80" stroke-opacity="0.6" stroke-width="1.5"/>
-    <text x="828" y="517" font-size="16" fill="#4ade80" font-weight="700">✓ stg_payments</text>
-    <text x="1090" y="517" font-size="14" fill="#a89f96" text-anchor="end">결제 표준 모델</text>
-    <text x="72" y="602" font-size="18" fill="#a89f96">jaffle_shop + DuckDB + dbt 실습</text>
-    <text x="1128" y="602" font-size="18" fill="#a89f96" text-anchor="end">Silver Layer &amp; dbt</text>
+  <g stroke="#4ade80" fill="none">
+    <path d="M0 60H1200 M0 96H1200 M0 132H1200 M0 168H1200 M0 204H1200 M0 240H1200 M0 276H1200 M0 312H1200 M0 348H1200 M0 384H1200 M0 420H1200 M0 456H1200 M0 492H1200 M0 528H1200 M0 564H1200 M0 600H1200" stroke-width="1.4" opacity="0.08"/>
+    <path d="M0 204H1200 M0 384H1200 M0 528H1200" stroke-width="2" opacity="0.13"/>
+  </g>
+  <text x="236" y="88" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="25" font-weight="600" fill="#4ade80" letter-spacing="3">ETL DESIGN · 003</text>
+  <g>
+    <g fill="#78716c" opacity="0.85">
+      <rect x="254" y="206" width="84" height="22" rx="4" transform="rotate(-14 296 217)"/>
+      <circle cx="356" cy="264" r="18"/>
+      <polygon points="274,344 314,310 330,362"/>
+      <rect x="336" y="380" width="96" height="20" rx="4" transform="rotate(12 384 390)"/>
+      <rect x="262" y="440" width="68" height="24" rx="12" transform="rotate(-8 296 452)"/>
+    </g>
+    <text x="334" y="528" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="24" fill="#78716c" text-anchor="middle">RAW</text>
+
+    <polygon points="502,210 662,270 662,410 502,470" fill="#4ade80" opacity="0.2" stroke="#4ade80" stroke-width="4"/>
+    <text x="582" y="330" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="24" font-weight="800" fill="#4ade80" text-anchor="middle">CAST</text>
+    <text x="582" y="366" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="24" font-weight="800" fill="#4ade80" text-anchor="middle">DEDUP</text>
+
+    <g fill="#4ade80">
+      <rect x="726" y="216" width="224" height="32" rx="7"/>
+      <rect x="726" y="274" width="224" height="32" rx="7" opacity="0.85"/>
+      <rect x="726" y="332" width="224" height="32" rx="7" opacity="0.72"/>
+      <rect x="726" y="390" width="224" height="32" rx="7" opacity="0.60"/>
+      <rect x="726" y="448" width="224" height="32" rx="7" opacity="0.48"/>
+    </g>
+    <text x="838" y="528" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="24" font-weight="700" fill="#4ade80" text-anchor="middle">SILVER</text>
   </g>
 </svg>

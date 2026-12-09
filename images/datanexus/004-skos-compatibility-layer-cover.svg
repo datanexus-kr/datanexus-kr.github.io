@@ -1,34 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d">
-  <title id="t">SKOS 호환 레이어를 왜 넣었는가</title>
-  <desc id="d">내부 DozerDB(LPG)와 외부 W3C RDF 표준 사이를 SKOS 호환 레이어가 양방향 Import/Export로 연결하는 구조 커버</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Bidirectional SKOS compatibility hexagon bridging internal LPG graph storage and external W3C RDF standards">
   <rect width="1200" height="630" fill="#1c1917"/>
-  <rect x="0" y="0" width="12" height="630" fill="#4fc3f7"/>
-  <g font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif">
-    <text x="72" y="76" font-size="23" fill="#4fc3f7" font-weight="700">DataNexus 구축기 / 004</text>
-    <text x="72" y="152" font-size="54" fill="#faf6f1" font-weight="700">SKOS 호환 레이어를</text>
-    <text x="72" y="218" font-size="54" fill="#faf6f1" font-weight="700">왜 넣었는가</text>
-    <text x="72" y="270" font-size="26" fill="#4fc3f7" font-weight="700">LPG(DozerDB)와 W3C RDF 표준을 잇는 다리</text>
-    <rect x="72" y="336" width="300" height="146" rx="12" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
-    <text x="222" y="372" font-size="15" fill="#a89f96" text-anchor="middle" font-weight="700">내부 엔진 · LPG</text>
-    <text x="222" y="414" font-size="28" fill="#faf6f1" text-anchor="middle" font-weight="700">DozerDB</text>
-    <text x="222" y="450" font-size="15" fill="#a89f96" text-anchor="middle">Cypher · 속성 그래프 탐색</text>
-    <line x1="391" y1="409.0" x2="423" y2="409.0" stroke="#4fc3f7" stroke-width="3"/>
-    <polygon points="391,402.0 380,409.0 391,416.0" fill="#4fc3f7"/>
-    <polygon points="423,402.0 434,409.0 423,416.0" fill="#4fc3f7"/>
-    <rect x="442" y="336" width="316" height="146" rx="12" fill="#192f3b" stroke="#4fc3f7" stroke-width="2.5"/>
-    <text x="600" y="372" font-size="15" fill="#4fc3f7" text-anchor="middle" font-weight="700">호환 레이어 · Import / Export</text>
-    <text x="600" y="414" font-size="30" fill="#faf6f1" text-anchor="middle" font-weight="700">SKOS Layer</text>
-    <text x="600" y="450" font-size="15" fill="#bae6fd" text-anchor="middle">broader · narrower · altLabel</text>
-    <line x1="777" y1="409.0" x2="809" y2="409.0" stroke="#4fc3f7" stroke-width="3"/>
-    <polygon points="777,402.0 766,409.0 777,416.0" fill="#4fc3f7"/>
-    <polygon points="809,402.0 820,409.0 809,416.0" fill="#4fc3f7"/>
-    <rect x="828" y="336" width="300" height="146" rx="12" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
-    <text x="978" y="372" font-size="15" fill="#a89f96" text-anchor="middle" font-weight="700">외부 표준 · RDF</text>
-    <text x="978" y="414" font-size="28" fill="#faf6f1" text-anchor="middle" font-weight="700">W3C RDF</text>
-    <text x="978" y="450" font-size="15" fill="#a89f96" text-anchor="middle">Turtle · JSON-LD · URI</text>
-    <rect x="72" y="506" width="1056" height="48" rx="10" fill="none" stroke="#4fc3f7" stroke-width="2" stroke-dasharray="6 5"/>
-    <text x="600.0" y="536.3" font-size="18" fill="#bae6fd" text-anchor="middle" font-weight="600">OWL은 과하고 RDFS는 부족하다, SKOS 매핑으로 내부 속도와 외부 연동을 동시에 확보</text>
-    <text x="72" y="602" font-size="18" fill="#a89f96">내부 그래프 성능과 외부 온톨로지 호환성의 균형</text>
-    <text x="1128" y="602" font-size="18" fill="#a89f96" text-anchor="end">SKOS Compatibility Layer</text>
+  <g stroke="#4fc3f7" fill="#4fc3f7" opacity="0.14">
+    <path d="M72 110L168 70 M168 70L205 195 M72 110L96 285 M205 195L96 285 M96 285L175 420 M175 420L88 520 M175 420L210 565 M88 520L210 565 M168 70L360 58 M1120 95L1025 145 M1120 95L1105 250 M1025 145L1105 250 M1025 145L1010 365 M1105 250L1128 455 M1010 365L1128 455 M1010 365L1035 555 M1128 455L1035 555 M1035 555L955 585 M1025 145L850 56 M210 565L390 592 M955 585L810 596" fill="none" stroke-width="1.6"/>
+    <circle cx="72" cy="110" r="4"/><circle cx="168" cy="70" r="4"/><circle cx="205" cy="195" r="4"/><circle cx="96" cy="285" r="4"/><circle cx="175" cy="420" r="4"/><circle cx="88" cy="520" r="4"/><circle cx="210" cy="565" r="4"/><circle cx="1120" cy="95" r="4"/><circle cx="1025" cy="145" r="4"/><circle cx="1105" cy="250" r="4"/><circle cx="1010" cy="365" r="4"/><circle cx="1128" cy="455" r="4"/><circle cx="1035" cy="555" r="4"/><circle cx="955" cy="585" r="4"/><circle cx="360" cy="58" r="4"/><circle cx="850" cy="56" r="4"/><circle cx="390" cy="592" r="4"/><circle cx="810" cy="596" r="4"/>
+  </g>
+  <text x="236" y="88" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="25" font-weight="600" fill="#4fc3f7" letter-spacing="3">DATANEXUS · 004</text>
+  <g>
+    <rect x="244" y="258" width="180" height="164" rx="18" fill="#262220" stroke="#a8a29e" stroke-width="3.5"/>
+    <text x="334" y="336" font-family="system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="44" font-weight="800" fill="#f5efe8" text-anchor="middle">LPG</text>
+    <text x="334" y="380" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="20" fill="#a8a29e" text-anchor="middle">DozerDB</text>
+
+    <polygon points="534,248 666,248 708,340 666,432 534,432 492,340" fill="#4fc3f7"/>
+    <text x="600" y="352" font-family="system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="46" font-weight="800" fill="#1c1917" text-anchor="middle">SKOS</text>
+
+    <rect x="776" y="258" width="180" height="164" rx="18" fill="#262220" stroke="#4fc3f7" stroke-width="3.5"/>
+    <text x="866" y="336" font-family="system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="44" font-weight="800" fill="#4fc3f7" text-anchor="middle">RDF</text>
+    <text x="866" y="380" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="20" fill="#a8a29e" text-anchor="middle">W3C STD</text>
+
+    <text x="458" y="354" font-family="system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="44" font-weight="700" fill="#4fc3f7" text-anchor="middle">⇄</text>
+    <text x="742" y="354" font-family="system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="44" font-weight="700" fill="#4fc3f7" text-anchor="middle">⇄</text>
+
+    <text x="600" y="514" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="24" fill="#a8a29e" text-anchor="middle">IMPORT / EXPORT COMPATIBILITY</text>
   </g>
 </svg>

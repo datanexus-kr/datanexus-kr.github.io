@@ -1,37 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d">
-  <title id="t">DataNexus 아키텍처</title>
-  <desc id="d">Knowledge, Routing, Execution, Verification 4개 레이어와 Pull 질의 응답 및 Push Dashboard Promotion 두 가지 워크플로우를 그린 DataNexus 아키텍처 커버</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Four stacked DataNexus layers Knowledge, Routing, Execution, and Verification with a curved Pull to Push promotion loop">
   <rect width="1200" height="630" fill="#1c1917"/>
-  <rect x="0" y="0" width="12" height="630" fill="#4fc3f7"/>
-  <g font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif">
-    <text x="72" y="76" font-size="23" fill="#4fc3f7" font-weight="700">DataNexus 구축기 / 000</text>
-    <text x="72" y="160" font-size="58" fill="#faf6f1" font-weight="700">DataNexus 아키텍처</text>
-    <text x="72" y="216" font-size="26" fill="#4fc3f7" font-weight="700">4개 레이어와 두 가지 워크플로우(Pull · Push)</text>
-    <rect x="72" y="304" width="230" height="140" rx="12" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
-    <text x="187.0" y="340" font-size="15" fill="#4fc3f7" text-anchor="middle" font-weight="700">01</text>
-    <text x="187.0" y="380" font-size="24" fill="#faf6f1" text-anchor="middle" font-weight="700">Knowledge</text>
-    <text x="187.0" y="414" font-size="15" fill="#a89f96" text-anchor="middle">Glossary · Graph · CQ</text>
-    <line x1="308" y1="374.0" x2="330" y2="374.0" stroke="#4fc3f7" stroke-width="3"/>
-    <polygon points="330,367.0 341,374.0 330,381.0" fill="#4fc3f7"/>
-    <rect x="347" y="304" width="230" height="140" rx="12" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
-    <text x="462.0" y="340" font-size="15" fill="#4fc3f7" text-anchor="middle" font-weight="700">02</text>
-    <text x="462.0" y="380" font-size="24" fill="#faf6f1" text-anchor="middle" font-weight="700">Routing</text>
-    <text x="462.0" y="414" font-size="15" fill="#a89f96" text-anchor="middle">Router · Sync Hub</text>
-    <line x1="583" y1="374.0" x2="605" y2="374.0" stroke="#4fc3f7" stroke-width="3"/>
-    <polygon points="605,367.0 616,374.0 605,381.0" fill="#4fc3f7"/>
-    <rect x="622" y="304" width="230" height="140" rx="12" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
-    <text x="737.0" y="340" font-size="15" fill="#4fc3f7" text-anchor="middle" font-weight="700">03</text>
-    <text x="737.0" y="380" font-size="24" fill="#faf6f1" text-anchor="middle" font-weight="700">Execution</text>
-    <text x="737.0" y="414" font-size="15" fill="#a89f96" text-anchor="middle">NL2SQL · Graph · Vector</text>
-    <line x1="858" y1="374.0" x2="880" y2="374.0" stroke="#4fc3f7" stroke-width="3"/>
-    <polygon points="880,367.0 891,374.0 880,381.0" fill="#4fc3f7"/>
-    <rect x="897" y="304" width="230" height="140" rx="12" fill="#4fc3f7" stroke="#4fc3f7" stroke-width="2"/>
-    <text x="1012.0" y="340" font-size="15" fill="#1c1917" text-anchor="middle" font-weight="700">04</text>
-    <text x="1012.0" y="380" font-size="24" fill="#1c1917" text-anchor="middle" font-weight="700">Verification</text>
-    <text x="1012.0" y="414" font-size="15" fill="#1c1917" text-anchor="middle">Enforcer · Supervisor</text>
-    <rect x="72" y="482" width="1056" height="52" rx="10" fill="none" stroke="#4fc3f7" stroke-width="2" stroke-dasharray="6 5"/>
-    <text x="600.0" y="514.3" font-size="18" fill="#bae6fd" text-anchor="middle" font-weight="600">두 가지 워크플로우: Pull (자연어 질의 응답)  ↔  Push (Dashboard Promotion 자동화)</text>
-    <text x="72" y="602" font-size="18" fill="#a89f96">온톨로지 기반 엔터프라이즈 데이터 에이전트 전체 설계</text>
-    <text x="1128" y="602" font-size="18" fill="#a89f96" text-anchor="end">DataNexus Architecture</text>
+  <g stroke="#4fc3f7" fill="#4fc3f7" opacity="0.14">
+    <path d="M72 110L168 70 M168 70L205 195 M72 110L96 285 M205 195L96 285 M96 285L175 420 M175 420L88 520 M175 420L210 565 M88 520L210 565 M168 70L360 58 M1120 95L1025 145 M1120 95L1105 250 M1025 145L1105 250 M1025 145L1010 365 M1105 250L1128 455 M1010 365L1128 455 M1010 365L1035 555 M1128 455L1035 555 M1035 555L955 585 M1025 145L850 56 M210 565L390 592 M955 585L810 596" fill="none" stroke-width="1.6"/>
+    <circle cx="72" cy="110" r="4"/><circle cx="168" cy="70" r="4"/><circle cx="205" cy="195" r="4"/><circle cx="96" cy="285" r="4"/><circle cx="175" cy="420" r="4"/><circle cx="88" cy="520" r="4"/><circle cx="210" cy="565" r="4"/><circle cx="1120" cy="95" r="4"/><circle cx="1025" cy="145" r="4"/><circle cx="1105" cy="250" r="4"/><circle cx="1010" cy="365" r="4"/><circle cx="1128" cy="455" r="4"/><circle cx="1035" cy="555" r="4"/><circle cx="955" cy="585" r="4"/><circle cx="360" cy="58" r="4"/><circle cx="850" cy="56" r="4"/><circle cx="390" cy="592" r="4"/><circle cx="810" cy="596" r="4"/>
+  </g>
+  <text x="236" y="88" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="25" font-weight="600" fill="#4fc3f7" letter-spacing="3">DATANEXUS · 000</text>
+  <g>
+    <rect x="242" y="166" width="474" height="72" rx="12" fill="#4fc3f7" stroke="#4fc3f7" stroke-width="3" opacity="1.0"/><text x="276" y="212" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="27" font-weight="800" fill="#1c1917">01 · KNOWLEDGE</text><rect x="242" y="262" width="474" height="72" rx="12" fill="#262220" stroke="#4fc3f7" stroke-width="3" opacity="0.78"/><text x="276" y="308" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="27" font-weight="800" fill="#f5efe8">02 · ROUTING</text><rect x="242" y="358" width="474" height="72" rx="12" fill="#262220" stroke="#4fc3f7" stroke-width="3" opacity="0.60"/><text x="276" y="404" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="27" font-weight="800" fill="#f5efe8">03 · EXECUTION</text><rect x="242" y="454" width="474" height="72" rx="12" fill="#262220" stroke="#4fc3f7" stroke-width="3" opacity="0.45"/><text x="276" y="500" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="27" font-weight="800" fill="#f5efe8">04 · VERIFICATION</text>
+    <path d="M740 490 C832 490, 832 202, 740 202" fill="none" stroke="#4fc3f7" stroke-width="6" stroke-linecap="round"/>
+    <path d="M758 186 L736 202 L758 218" fill="none" stroke="#4fc3f7" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="844" y="334" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="24" font-weight="700" fill="#4fc3f7" text-anchor="start">PULL</text>
+    <text x="844" y="370" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="24" font-weight="700" fill="#f5efe8" text-anchor="start">→ PUSH</text>
   </g>
 </svg>

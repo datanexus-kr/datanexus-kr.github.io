@@ -1,44 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d">
-  <title id="t">메달리온 아키텍처</title>
-  <desc id="d">데이터가 Bronze(원본 적재), Silver(정제·표준화), Gold(비즈니스 마트) 세 단계를 거쳐 정제되는 메달리온 아키텍처 커버</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Isometric Bronze, Silver, and Gold medallion architecture slabs with an upward refinement arrow">
   <rect width="1200" height="630" fill="#1c1917"/>
-  <rect x="0" y="0" width="12" height="630" fill="#4ade80"/>
-  <g font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif">
-    <text x="72" y="76" font-size="23" fill="#4ade80" font-weight="700">ETL 설계 / 001</text>
-    <text x="72" y="160" font-size="58" fill="#faf6f1" font-weight="700">메달리온 아키텍처</text>
-    <text x="72" y="216" font-size="26" fill="#4ade80" font-weight="700">데이터를 세 겹(Bronze · Silver · Gold)으로 쌓는 이유</text>
-    <rect x="72" y="330" width="316" height="210" rx="12" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
-    <rect x="96" y="354" width="118" height="32" rx="16" fill="#231f1c" stroke="#cd7f32" stroke-width="2"/>
-    <circle cx="116" cy="370" r="6" fill="#cd7f32"/>
-    <text x="130" y="376" font-size="15" fill="#cd7f32" font-weight="700">BRONZE</text>
-    <text x="96" y="432" font-size="26" fill="#faf6f1" font-weight="700">원본 그대로 적재</text>
-    <text x="96" y="468" font-size="16" fill="#a89f96">변환 금지 · 재처리 기준점</text>
-    <rect x="96" y="492" width="268" height="6" rx="3" fill="#cd7f32" fill-opacity="0.85"/>
-    <rect x="96" y="504" width="234" height="6" rx="3" fill="#cd7f32" fill-opacity="0.45"/>
-    <rect x="96" y="516" width="200" height="6" rx="3" fill="#cd7f32" fill-opacity="0.22"/>
-    <line x1="396" y1="426.0" x2="423" y2="426.0" stroke="#4ade80" stroke-width="3.5"/>
-    <polygon points="423,419.0 434,426.0 423,433.0" fill="#4ade80"/>
-    <rect x="442" y="312" width="316" height="210" rx="12" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
-    <rect x="466" y="336" width="118" height="32" rx="16" fill="#231f1c" stroke="#cbd5e1" stroke-width="2"/>
-    <circle cx="486" cy="352" r="6" fill="#cbd5e1"/>
-    <text x="500" y="358" font-size="15" fill="#cbd5e1" font-weight="700">SILVER</text>
-    <text x="466" y="414" font-size="26" fill="#faf6f1" font-weight="700">정제 · 표준화</text>
-    <text x="466" y="450" font-size="16" fill="#a89f96">타입 통일 · 중복 제거 (dbt)</text>
-    <rect x="466" y="474" width="268" height="6" rx="3" fill="#cbd5e1" fill-opacity="0.85"/>
-    <rect x="466" y="486" width="234" height="6" rx="3" fill="#cbd5e1" fill-opacity="0.45"/>
-    <rect x="466" y="498" width="200" height="6" rx="3" fill="#cbd5e1" fill-opacity="0.22"/>
-    <line x1="766" y1="408.0" x2="793" y2="408.0" stroke="#4ade80" stroke-width="3.5"/>
-    <polygon points="793,401.0 804,408.0 793,415.0" fill="#4ade80"/>
-    <rect x="812" y="294" width="316" height="210" rx="12" fill="#1c3326" stroke="#4ade80" stroke-width="2"/>
-    <rect x="836" y="318" width="118" height="32" rx="16" fill="#231f1c" stroke="#fbbf24" stroke-width="2"/>
-    <circle cx="856" cy="334" r="6" fill="#fbbf24"/>
-    <text x="870" y="340" font-size="15" fill="#fbbf24" font-weight="700">GOLD</text>
-    <text x="836" y="396" font-size="26" fill="#faf6f1" font-weight="700">비즈니스 마트</text>
-    <text x="836" y="432" font-size="16" fill="#86efac">집계 지표 · BI/분석 즉시 활용</text>
-    <rect x="836" y="456" width="268" height="6" rx="3" fill="#fbbf24" fill-opacity="0.85"/>
-    <rect x="836" y="468" width="234" height="6" rx="3" fill="#fbbf24" fill-opacity="0.45"/>
-    <rect x="836" y="480" width="200" height="6" rx="3" fill="#fbbf24" fill-opacity="0.22"/>
-    <text x="72" y="602" font-size="18" fill="#a89f96">DuckDB + dbt 실습 · 데이터 늪(Swamp) 방지 구조</text>
-    <text x="1128" y="602" font-size="18" fill="#a89f96" text-anchor="end">Medallion Architecture</text>
+  <g stroke="#4ade80" fill="none">
+    <path d="M0 60H1200 M0 96H1200 M0 132H1200 M0 168H1200 M0 204H1200 M0 240H1200 M0 276H1200 M0 312H1200 M0 348H1200 M0 384H1200 M0 420H1200 M0 456H1200 M0 492H1200 M0 528H1200 M0 564H1200 M0 600H1200" stroke-width="1.4" opacity="0.08"/>
+    <path d="M0 204H1200 M0 384H1200 M0 528H1200" stroke-width="2" opacity="0.13"/>
+  </g>
+  <text x="236" y="88" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="25" font-weight="600" fill="#4ade80" letter-spacing="3">ETL DESIGN · 001</text>
+  <g>
+    <polygon points="336,466 746,466 822,514 412,514" fill="#9a6a3a"/>
+    <polygon points="336,466 412,514 412,544 336,496" fill="#6e4b29"/>
+    <text x="842" y="518" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="24" fill="#c9945d">BRONZE</text>
+
+    <polygon points="374,364 784,364 860,412 450,412" fill="#a8b0b8"/>
+    <polygon points="374,364 450,412 450,442 374,394" fill="#7b838b"/>
+    <text x="878" y="416" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="24" fill="#cbd5e1">SILVER</text>
+
+    <polygon points="412,262 822,262 898,310 488,310" fill="#e2b23c"/>
+    <polygon points="412,262 488,310 488,340 412,292" fill="#a9822a"/>
+    <text x="488" y="238" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="26" font-weight="700" fill="#fbbf24">GOLD</text>
+
+    <path d="M262 522 C262 416, 284 334, 360 284" fill="none" stroke="#4ade80" stroke-width="6" stroke-linecap="round"/>
+    <path d="M346 276 L370 280 L360 302" fill="none" stroke="#4ade80" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
 </svg>

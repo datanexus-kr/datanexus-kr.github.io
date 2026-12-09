@@ -1,44 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d">
-  <title id="t">ERD 표기법: 같은 그림, 다른 해석</title>
-  <desc id="d">IE(ERwin)에서는 점선이 비식별 관계이고 Barker(DA#)에서는 선택 참여를 뜻하는 까마귀발 ERD 표기법 차이를 비교한 커버</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Magnified crow's foot ERD lines contrasting dashed and solid line meanings between IE and Barker notations">
   <rect width="1200" height="630" fill="#1c1917"/>
-  <rect x="0" y="0" width="12" height="630" fill="#c084fc"/>
-  <g font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif">
-    <text x="72" y="76" font-size="23" fill="#c084fc" font-weight="700">DW 모델링 / 003</text>
-    <text x="72" y="152" font-size="54" fill="#faf6f1" font-weight="700">ERD 표기법:</text>
-    <text x="72" y="218" font-size="54" fill="#faf6f1" font-weight="700">같은 그림, 다른 해석</text>
-    <text x="72" y="270" font-size="26" fill="#c084fc" font-weight="700">점선 하나도 툴마다 전혀 다른 뜻을 가진다</text>
-    <rect x="72" y="334" width="508" height="152" rx="12" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
-    <text x="98" y="368" font-size="19" fill="#c084fc" font-weight="700">IE / ERwin</text>
-    <rect x="98" y="394" width="64" height="28" rx="5" fill="#231f1c" stroke="#6b625a" stroke-width="1.5"/>
-    <line x1="162" y1="408" x2="262" y2="408" stroke="#e8e0d8" stroke-width="2.5"/>
-    <line x1="246" y1="408" x2="262" y2="399" stroke="#e8e0d8" stroke-width="2.5"/>
-    <line x1="246" y1="408" x2="262" y2="417" stroke="#e8e0d8" stroke-width="2.5"/>
-    <rect x="262" y="394" width="64" height="28" rx="5" fill="#231f1c" stroke="#6b625a" stroke-width="1.5"/>
-    <text x="342" y="414" font-size="17" fill="#e8e0d8">실선 = 식별 관계 (PK)</text>
-    <rect x="98" y="440" width="64" height="28" rx="5" fill="#231f1c" stroke="#6b625a" stroke-width="1.5"/>
-    <line x1="162" y1="454" x2="262" y2="454" stroke="#c084fc" stroke-width="2.5" stroke-dasharray="7 5"/>
-    <line x1="246" y1="454" x2="262" y2="445" stroke="#c084fc" stroke-width="2.5"/>
-    <line x1="246" y1="454" x2="262" y2="463" stroke="#c084fc" stroke-width="2.5"/>
-    <rect x="262" y="440" width="64" height="28" rx="5" fill="#231f1c" stroke="#c084fc" stroke-width="1.5"/>
-    <text x="342" y="460" font-size="17" fill="#e9d5ff" font-weight="600">점선 = 비식별 관계 (FK)</text>
-    <rect x="620" y="334" width="508" height="152" rx="12" fill="#2e2238" stroke="#c084fc" stroke-width="2"/>
-    <text x="646" y="368" font-size="19" fill="#e9d5ff" font-weight="700">Barker / DA#</text>
-    <rect x="646" y="394" width="64" height="28" rx="5" fill="#231f1c" stroke="#6b625a" stroke-width="1.5"/>
-    <line x1="710" y1="408" x2="810" y2="408" stroke="#e8e0d8" stroke-width="2.5"/>
-    <line x1="794" y1="408" x2="810" y2="399" stroke="#e8e0d8" stroke-width="2.5"/>
-    <line x1="794" y1="408" x2="810" y2="417" stroke="#e8e0d8" stroke-width="2.5"/>
-    <rect x="810" y="394" width="64" height="28" rx="5" fill="#231f1c" stroke="#6b625a" stroke-width="1.5"/>
-    <text x="890" y="414" font-size="17" fill="#e8e0d8">실선 = 필수 참여</text>
-    <rect x="646" y="440" width="64" height="28" rx="5" fill="#231f1c" stroke="#6b625a" stroke-width="1.5"/>
-    <line x1="710" y1="454" x2="810" y2="454" stroke="#c084fc" stroke-width="2.5" stroke-dasharray="7 5"/>
-    <line x1="794" y1="454" x2="810" y2="445" stroke="#c084fc" stroke-width="2.5"/>
-    <line x1="794" y1="454" x2="810" y2="463" stroke="#c084fc" stroke-width="2.5"/>
-    <rect x="810" y="440" width="64" height="28" rx="5" fill="#231f1c" stroke="#c084fc" stroke-width="1.5"/>
-    <text x="890" y="460" font-size="17" fill="#e9d5ff" font-weight="600">점선 = 선택 참여</text>
-    <rect x="72" y="506" width="1056" height="48" rx="10" fill="none" stroke="#c084fc" stroke-width="2" stroke-dasharray="6 5"/>
-    <text x="600.0" y="536.3" font-size="18" fill="#e9d5ff" text-anchor="middle" font-weight="600">프로젝트에서 모델을 공통 언어로 쓰려면 사용하는 도구의 표기법부터 맞춘다</text>
-    <text x="72" y="602" font-size="18" fill="#a89f96">ERwin(IE) · DA#(Barker) · 코드 기반 ERD</text>
-    <text x="1128" y="602" font-size="18" fill="#a89f96" text-anchor="end">ERD Notation Guide</text>
+  <g stroke="#c084fc" fill="none">
+    <path d="M0 90H1200 M0 180H1200 M0 270H1200 M0 360H1200 M0 450H1200 M0 540H1200 M120 0V630 M240 0V630 M360 0V630 M480 0V630 M600 0V630 M720 0V630 M840 0V630 M960 0V630 M1080 0V630" stroke-width="1" opacity="0.09"/>
+    <path d="M114 90H126M120 84V96 M234 90H246M240 84V96 M354 90H366M360 84V96 M474 90H486M480 84V96 M594 90H606M600 84V96 M714 90H726M720 84V96 M834 90H846M840 84V96 M954 90H966M960 84V96 M1074 90H1086M1080 84V96 M114 180H126M120 174V186 M234 180H246M240 174V186 M354 180H366M360 174V186 M474 180H486M480 174V186 M594 180H606M600 174V186 M714 180H726M720 174V186 M834 180H846M840 174V186 M954 180H966M960 174V186 M1074 180H1086M1080 174V186 M114 270H126M120 264V276 M234 270H246M240 264V276 M354 270H366M360 264V276 M474 270H486M480 264V276 M594 270H606M600 264V276 M714 270H726M720 264V276 M834 270H846M840 264V276 M954 270H966M960 264V276 M1074 270H1086M1080 264V276 M114 360H126M120 354V366 M234 360H246M240 354V366 M354 360H366M360 354V366 M474 360H486M480 354V366 M594 360H606M600 354V366 M714 360H726M720 354V366 M834 360H846M840 354V366 M954 360H966M960 354V366 M1074 360H1086M1080 354V366 M114 450H126M120 444V456 M234 450H246M240 444V456 M354 450H366M360 444V456 M474 450H486M480 444V456 M594 450H606M600 444V456 M714 450H726M720 444V456 M834 450H846M840 444V456 M954 450H966M960 444V456 M1074 450H1086M1080 444V456 M114 540H126M120 534V546 M234 540H246M240 534V546 M354 540H366M360 534V546 M474 540H486M480 534V546 M594 540H606M600 534V546 M714 540H726M720 534V546 M834 540H846M840 534V546 M954 540H966M960 534V546 M1074 540H1086M1080 534V546" stroke-width="1.5" opacity="0.14"/>
+  </g>
+  <text x="236" y="88" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="25" font-weight="600" fill="#c084fc" letter-spacing="3">DW MODELING · 003</text>
+  <g>
+    <line x1="260" y1="252" x2="620" y2="252" stroke="#c084fc" stroke-width="7" stroke-dasharray="22 16" stroke-linecap="round"/>
+    <line x1="298" y1="224" x2="298" y2="280" stroke="#c084fc" stroke-width="6"/>
+    <circle cx="566" cy="252" r="14" fill="#1c1917" stroke="#c084fc" stroke-width="6"/>
+    <path d="M620 220 L584 252 L620 284" fill="none" stroke="#c084fc" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="668" y="242" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="26" font-weight="700" fill="#f5efe8">IE: NON-IDENTIFYING</text>
+    <text x="668" y="280" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="24" fill="#c084fc">BARKER: OPTIONAL</text>
+
+    <line x1="242" y1="346" x2="958" y2="346" stroke="#57534e" stroke-width="2" opacity="0.5"/>
+
+    <line x1="260" y1="440" x2="620" y2="440" stroke="#f5efe8" stroke-width="7" stroke-linecap="round"/>
+    <line x1="298" y1="412" x2="298" y2="468" stroke="#f5efe8" stroke-width="6"/>
+    <line x1="572" y1="412" x2="572" y2="468" stroke="#f5efe8" stroke-width="6"/>
+    <path d="M620 408 L584 440 L620 472" fill="none" stroke="#f5efe8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="668" y="430" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="26" font-weight="700" fill="#f5efe8">IE: IDENTIFYING</text>
+    <text x="668" y="468" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="24" fill="#a8a29e">BARKER: MANDATORY</text>
   </g>
 </svg>

@@ -1,41 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d">
-  <title id="t">Spider 72%, 오답은 모델보다 데이터셋에서 갈렸다</title>
-  <desc id="d">BIRD(56%)와 Spider(72%)에서 COLUMN_BINDING, VALUE_BINDING, DERIVED_METRIC 오답 비중이 달라지는 비교 막대와 모델 교체 결과(56% vs 48%)를 담은 커버</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Donut chart showing 72% Spider benchmark accuracy representing 36 of 50 queries">
   <rect width="1200" height="630" fill="#1c1917"/>
-  <rect x="0" y="0" width="12" height="630" fill="#4fc3f7"/>
-  <g font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif">
-    <text x="72" y="76" font-size="23" fill="#4fc3f7" font-weight="700">DataNexus 구축기 / 010</text>
-    <text x="72" y="152" font-size="52" fill="#faf6f1" font-weight="700">Spider 72%, 오답은 모델보다</text>
-    <text x="72" y="216" font-size="52" fill="#faf6f1" font-weight="700">데이터셋에서 갈렸다</text>
-    <text x="72" y="268" font-size="26" fill="#4fc3f7" font-weight="700">BIRD(56%) vs Spider(72%) 오답 유형 분포 비교</text>
-    <rect x="330" y="328" width="16" height="16" rx="3" fill="#8e8b85"/>
-    <text x="354" y="342" font-size="15" fill="#a89f96" font-weight="600">BIRD (EX 56%)</text>
-    <rect x="500" y="328" width="16" height="16" rx="3" fill="#4fc3f7"/>
-    <text x="524" y="342" font-size="15" fill="#bae6fd" font-weight="600">Spider (EX 72%)</text>
-    <text x="72" y="396" font-size="17" fill="#faf6f1" font-weight="700">COLUMN_BINDING</text>
-    <rect x="292" y="370" width="195" height="18" rx="4" fill="#8e8b85"/>
-    <text x="497" y="385" font-size="15" fill="#a89f96" font-weight="700">31.6%</text>
-    <rect x="292" y="392" width="309" height="18" rx="4" fill="#4fc3f7"/>
-    <text x="611" y="407" font-size="15" fill="#4fc3f7" font-weight="700">50.0%</text>
-    <text x="72" y="460" font-size="17" fill="#faf6f1" font-weight="700">VALUE_BINDING</text>
-    <rect x="292" y="434" width="195" height="18" rx="4" fill="#8e8b85"/>
-    <text x="497" y="449" font-size="15" fill="#a89f96" font-weight="700">31.6%</text>
-    <rect x="292" y="456" width="4" height="18" rx="4" fill="#4fc3f7"/>
-    <text x="306" y="471" font-size="15" fill="#4fc3f7" font-weight="700">0.0%</text>
-    <text x="72" y="524" font-size="17" fill="#faf6f1" font-weight="700">DERIVED_METRIC</text>
-    <rect x="292" y="498" width="97" height="18" rx="4" fill="#8e8b85"/>
-    <text x="399" y="513" font-size="15" fill="#a89f96" font-weight="700">15.8%</text>
-    <rect x="292" y="520" width="265" height="18" rx="4" fill="#4fc3f7"/>
-    <text x="567" y="535" font-size="15" fill="#4fc3f7" font-weight="700">42.9%</text>
-    <rect x="766" y="336" width="362" height="216" rx="12" fill="#192f3b" stroke="#4fc3f7" stroke-width="2"/>
-    <text x="792" y="372" font-size="16" fill="#bae6fd" font-weight="700">BIRD 50문항 모델 교체 실험</text>
-    <text x="792" y="422" font-size="18" fill="#e8e0d8">flash-lite</text>
-    <text x="1100" y="422" font-size="24" fill="#4fc3f7" text-anchor="end" font-weight="700">56.0%</text>
-    <line x1="792" y1="440" x2="1100" y2="440" stroke="#4a433d" stroke-width="1.5"/>
-    <text x="792" y="476" font-size="18" fill="#e8e0d8">gemini-pro</text>
-    <text x="1100" y="476" font-size="24" fill="#f87171" text-anchor="end" font-weight="700">48.0% (-8%p)</text>
-    <text x="792" y="526" font-size="15" fill="#faf6f1" font-weight="600">→ 오답 분포는 데이터셋이 가른다</text>
-    <text x="72" y="602" font-size="18" fill="#a89f96">BIRD 50문항 · Spider 50문항 동일 파이프라인 검증</text>
-    <text x="1128" y="602" font-size="18" fill="#a89f96" text-anchor="end">Error Taxonomy · Spider</text>
+  <g stroke="#4fc3f7" fill="#4fc3f7" opacity="0.14">
+    <path d="M72 110L168 70 M168 70L205 195 M72 110L96 285 M205 195L96 285 M96 285L175 420 M175 420L88 520 M175 420L210 565 M88 520L210 565 M168 70L360 58 M1120 95L1025 145 M1120 95L1105 250 M1025 145L1105 250 M1025 145L1010 365 M1105 250L1128 455 M1010 365L1128 455 M1010 365L1035 555 M1128 455L1035 555 M1035 555L955 585 M1025 145L850 56 M210 565L390 592 M955 585L810 596" fill="none" stroke-width="1.6"/>
+    <circle cx="72" cy="110" r="4"/><circle cx="168" cy="70" r="4"/><circle cx="205" cy="195" r="4"/><circle cx="96" cy="285" r="4"/><circle cx="175" cy="420" r="4"/><circle cx="88" cy="520" r="4"/><circle cx="210" cy="565" r="4"/><circle cx="1120" cy="95" r="4"/><circle cx="1025" cy="145" r="4"/><circle cx="1105" cy="250" r="4"/><circle cx="1010" cy="365" r="4"/><circle cx="1128" cy="455" r="4"/><circle cx="1035" cy="555" r="4"/><circle cx="955" cy="585" r="4"/><circle cx="360" cy="58" r="4"/><circle cx="850" cy="56" r="4"/><circle cx="390" cy="592" r="4"/><circle cx="810" cy="596" r="4"/>
+  </g>
+  <text x="236" y="88" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="25" font-weight="600" fill="#4fc3f7" letter-spacing="3">DATANEXUS · 010</text>
+  <g>
+    <circle cx="600" cy="356" r="186" fill="none" stroke="#2e2a27" stroke-width="44"/>
+    <circle cx="600" cy="356" r="186" fill="none" stroke="#4fc3f7" stroke-width="44" stroke-dasharray="841.4 1168.7" transform="rotate(-90 600 356)"/>
+    <text x="600" y="392" font-family="system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="128" font-weight="800" fill="#f5efe8" text-anchor="middle">72%</text>
+    <text x="600" y="446" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="30" fill="#a8a29e" text-anchor="middle">Spider · 36/50</text>
   </g>
 </svg>
