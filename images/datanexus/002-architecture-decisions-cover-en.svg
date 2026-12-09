@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d">
+  <title id="t">How We Chose These 4 Open-Source Tools</title>
+  <desc id="d">Cover presenting the four selected open-source pillars of DataNexus: DataHub, Vanna, ApeRAG, and DozerDB</desc>
+  <rect width="1200" height="630" fill="#1c1917"/>
+  <rect x="0" y="0" width="12" height="630" fill="#4fc3f7"/>
+  <g font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif">
+    <text x="72" y="76" font-size="23" fill="#4fc3f7" font-weight="700">DataNexus Build Log / 002</text>
+    <text x="72" y="152" font-size="54" fill="#faf6f1" font-weight="700">How We Chose These</text>
+    <text x="72" y="218" font-size="54" fill="#faf6f1" font-weight="700">4 Open-Source Tools</text>
+    <text x="72" y="270" font-size="26" fill="#4fc3f7" font-weight="700">DataHub · Vanna · ApeRAG · DozerDB stack selection</text>
+    <rect x="72" y="340" width="246" height="206" rx="12" fill="#2a2522" stroke="#4fc3f7" stroke-width="2"/>
+    <rect x="92" y="360" width="124" height="28" rx="6" fill="#192f3b"/>
+    <text x="154" y="379" font-size="13" fill="#4fc3f7" text-anchor="middle" font-weight="700">01 CATALOG</text>
+    <text x="92" y="436" font-size="30" fill="#faf6f1" font-weight="700">DataHub</text>
+    <text x="92" y="476" font-size="16" fill="#bae6fd">Metadata · Glossary</text>
+    <line x1="92" y1="498" x2="298" y2="498" stroke="#4a433d" stroke-width="1.5"/>
+    <text x="92" y="524" font-size="14" fill="#a89f96">vs Amundsen · Atlas</text>
+    <rect x="342" y="340" width="246" height="206" rx="12" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
+    <rect x="362" y="360" width="124" height="28" rx="6" fill="#192f3b"/>
+    <text x="424" y="379" font-size="13" fill="#4fc3f7" text-anchor="middle" font-weight="700">02 NL2SQL</text>
+    <text x="362" y="436" font-size="30" fill="#faf6f1" font-weight="700">Vanna</text>
+    <text x="362" y="476" font-size="16" fill="#bae6fd">RAG-based NL2SQL</text>
+    <line x1="362" y1="498" x2="568" y2="498" stroke="#4a433d" stroke-width="1.5"/>
+    <text x="362" y="524" font-size="14" fill="#a89f96">Self-learning loop</text>
+    <rect x="612" y="340" width="246" height="206" rx="12" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
+    <rect x="632" y="360" width="124" height="28" rx="6" fill="#192f3b"/>
+    <text x="694" y="379" font-size="13" fill="#4fc3f7" text-anchor="middle" font-weight="700">03 DOC RAG</text>
+    <text x="632" y="436" font-size="30" fill="#faf6f1" font-weight="700">ApeRAG</text>
+    <text x="632" y="476" font-size="16" fill="#bae6fd">Document Knowledge</text>
+    <line x1="632" y1="498" x2="838" y2="498" stroke="#4a433d" stroke-width="1.5"/>
+    <text x="632" y="524" font-size="14" fill="#a89f96">Unstructured search</text>
+    <rect x="882" y="340" width="246" height="206" rx="12" fill="#2a2522" stroke="#4fc3f7" stroke-width="2"/>
+    <rect x="902" y="360" width="124" height="28" rx="6" fill="#192f3b"/>
+    <text x="964" y="379" font-size="13" fill="#4fc3f7" text-anchor="middle" font-weight="700">04 GRAPH DB</text>
+    <text x="902" y="436" font-size="30" fill="#faf6f1" font-weight="700">DozerDB</text>
+    <text x="902" y="476" font-size="16" fill="#bae6fd">Ontology Graph DB</text>
+    <line x1="902" y1="498" x2="1108" y2="498" stroke="#4a433d" stroke-width="1.5"/>
+    <text x="902" y="524" font-size="14" fill="#a89f96">Neo4j compat · Multi-DB</text>
+    <text x="72" y="602" font-size="18" fill="#a89f96">Catalog · NL2SQL · Document RAG · Graph DB trade-offs</text>
+    <text x="1128" y="602" font-size="18" fill="#a89f96" text-anchor="end">Architecture Decisions</text>
+  </g>
+</svg>

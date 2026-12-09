@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d">
+  <title id="t">Spider 72%: The Dataset Shapes the Error Profile</title>
+  <desc id="d">Grouped bar chart cover comparing COLUMN_BINDING, VALUE_BINDING, and DERIVED_METRIC error shares between BIRD (56%) and Spider (72%) alongside model swap results</desc>
+  <rect width="1200" height="630" fill="#1c1917"/>
+  <rect x="0" y="0" width="12" height="630" fill="#4fc3f7"/>
+  <g font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif">
+    <text x="72" y="76" font-size="23" fill="#4fc3f7" font-weight="700">DataNexus Build Log / 010</text>
+    <text x="72" y="152" font-size="52" fill="#faf6f1" font-weight="700">Spider 72%: The Dataset</text>
+    <text x="72" y="216" font-size="52" fill="#faf6f1" font-weight="700">Shapes the Error Profile</text>
+    <text x="72" y="268" font-size="26" fill="#4fc3f7" font-weight="700">Comparing error profiles on BIRD (56%) vs Spider (72%)</text>
+    <rect x="330" y="328" width="16" height="16" rx="3" fill="#8e8b85"/>
+    <text x="354" y="342" font-size="15" fill="#a89f96" font-weight="600">BIRD (EX 56%)</text>
+    <rect x="500" y="328" width="16" height="16" rx="3" fill="#4fc3f7"/>
+    <text x="524" y="342" font-size="15" fill="#bae6fd" font-weight="600">Spider (EX 72%)</text>
+    <text x="72" y="396" font-size="17" fill="#faf6f1" font-weight="700">COLUMN_BINDING</text>
+    <rect x="292" y="370" width="195" height="18" rx="4" fill="#8e8b85"/>
+    <text x="497" y="385" font-size="15" fill="#a89f96" font-weight="700">31.6%</text>
+    <rect x="292" y="392" width="309" height="18" rx="4" fill="#4fc3f7"/>
+    <text x="611" y="407" font-size="15" fill="#4fc3f7" font-weight="700">50.0%</text>
+    <text x="72" y="460" font-size="17" fill="#faf6f1" font-weight="700">VALUE_BINDING</text>
+    <rect x="292" y="434" width="195" height="18" rx="4" fill="#8e8b85"/>
+    <text x="497" y="449" font-size="15" fill="#a89f96" font-weight="700">31.6%</text>
+    <rect x="292" y="456" width="4" height="18" rx="4" fill="#4fc3f7"/>
+    <text x="306" y="471" font-size="15" fill="#4fc3f7" font-weight="700">0.0%</text>
+    <text x="72" y="524" font-size="17" fill="#faf6f1" font-weight="700">DERIVED_METRIC</text>
+    <rect x="292" y="498" width="97" height="18" rx="4" fill="#8e8b85"/>
+    <text x="399" y="513" font-size="15" fill="#a89f96" font-weight="700">15.8%</text>
+    <rect x="292" y="520" width="265" height="18" rx="4" fill="#4fc3f7"/>
+    <text x="567" y="535" font-size="15" fill="#4fc3f7" font-weight="700">42.9%</text>
+    <rect x="766" y="336" width="362" height="216" rx="12" fill="#192f3b" stroke="#4fc3f7" stroke-width="2"/>
+    <text x="792" y="372" font-size="16" fill="#bae6fd" font-weight="700">BIRD 50 Model Swap Test</text>
+    <text x="792" y="422" font-size="18" fill="#e8e0d8">flash-lite</text>
+    <text x="1100" y="422" font-size="24" fill="#4fc3f7" text-anchor="end" font-weight="700">56.0%</text>
+    <line x1="792" y1="440" x2="1100" y2="440" stroke="#4a433d" stroke-width="1.5"/>
+    <text x="792" y="476" font-size="18" fill="#e8e0d8">gemini-pro</text>
+    <text x="1100" y="476" font-size="24" fill="#f87171" text-anchor="end" font-weight="700">48.0% (-8%p)</text>
+    <text x="792" y="526" font-size="15" fill="#faf6f1" font-weight="600">→ Dataset shapes the error mix</text>
+    <text x="72" y="602" font-size="18" fill="#a89f96">Same pipeline tested on BIRD (50) and Spider (50)</text>
+    <text x="1128" y="602" font-size="18" fill="#a89f96" text-anchor="end">Error Taxonomy · Spider</text>
+  </g>
+</svg>

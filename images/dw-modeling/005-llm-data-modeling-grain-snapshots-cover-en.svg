@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d">
+  <title id="t">Data Modeling in the LLM Era</title>
+  <desc id="d">Cover summarizing Kimball&#x27;s grain and conformed dimensions alongside four production history patterns: SCD Type 2, daily snapshots, date-list rollups, and fact corrections</desc>
+  <rect width="1200" height="630" fill="#1c1917"/>
+  <rect x="0" y="0" width="12" height="630" fill="#c084fc"/>
+  <g font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif">
+    <text x="72" y="76" font-size="23" fill="#c084fc" font-weight="700">DW Modeling / 005</text>
+    <text x="72" y="160" font-size="54" fill="#faf6f1" font-weight="700">Data Modeling in the LLM Era</text>
+    <text x="72" y="216" font-size="26" fill="#c084fc" font-weight="700">Grain declaration, four history patterns, and org debt</text>
+    <rect x="72" y="276" width="370" height="276" rx="12" fill="#2e2238" stroke="#c084fc" stroke-width="2"/>
+    <text x="100" y="314" font-size="17" fill="#c084fc" font-weight="700">Two Enduring Principles</text>
+    <rect x="100" y="334" width="314" height="90" rx="8" fill="#231f1c" stroke="#6b625a" stroke-width="1.5"/>
+    <text x="122" y="368" font-size="21" fill="#faf6f1" font-weight="700">01 Grain Declaration</text>
+    <text x="122" y="400" font-size="15" fill="#a89f96">Define exactly what one row means</text>
+    <rect x="100" y="440" width="314" height="90" rx="8" fill="#231f1c" stroke="#6b625a" stroke-width="1.5"/>
+    <text x="122" y="474" font-size="21" fill="#faf6f1" font-weight="700">02 Conformed Dimensions</text>
+    <text x="122" y="506" font-size="15" fill="#a89f96">One shared definition across teams</text>
+    <line x1="454" y1="414" x2="491" y2="414" stroke="#c084fc" stroke-width="3"/>
+    <polygon points="491,407 502,414 491,421" fill="#c084fc"/>
+    <rect x="512" y="276" width="298" height="128" rx="10" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
+    <text x="534" y="312" font-size="14" fill="#c084fc" font-weight="700">01</text>
+    <text x="534" y="346" font-size="22" fill="#faf6f1" font-weight="700">SCD Type 2</text>
+    <text x="534" y="378" font-size="15" fill="#a89f96">BETWEEN date range</text>
+    <rect x="830" y="276" width="298" height="128" rx="10" fill="#312b27" stroke="#c084fc" stroke-width="2"/>
+    <text x="852" y="312" font-size="14" fill="#c084fc" font-weight="700">02</text>
+    <text x="852" y="346" font-size="22" fill="#faf6f1" font-weight="700">Daily Snapshots</text>
+    <text x="852" y="378" font-size="15" fill="#e9d5ff">WHERE dt = date (LLM-friendly)</text>
+    <rect x="512" y="424" width="298" height="128" rx="10" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
+    <text x="534" y="460" font-size="14" fill="#c084fc" font-weight="700">03</text>
+    <text x="534" y="494" font-size="22" fill="#faf6f1" font-weight="700">Date-List Rollup</text>
+    <text x="534" y="526" font-size="15" fill="#a89f96">Compact active-day arrays</text>
+    <rect x="830" y="424" width="298" height="128" rx="10" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
+    <text x="852" y="460" font-size="14" fill="#c084fc" font-weight="700">04</text>
+    <text x="852" y="494" font-size="22" fill="#faf6f1" font-weight="700">Fact Corrections</text>
+    <text x="852" y="526" font-size="15" fill="#a89f96">Reversals &amp; restatements</text>
+    <text x="72" y="602" font-size="18" fill="#a89f96">Modeling before code · Synthesizing 7 references</text>
+    <text x="1128" y="602" font-size="18" fill="#a89f96" text-anchor="end">Grain &amp; Snapshots</text>
+  </g>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d">
+  <title id="t">SCD: 고객 주소가 바뀌면 과거 배송지는 어떻게 남는가</title>
+  <desc id="d">고객 주소가 서울에서 부산으로 변경될 때 SCD Type 1(덮어쓰기), Type 2(행 이력 누적), Type 3(이전 값 컬럼)의 저장 방식 차이를 비교한 커버</desc>
+  <rect width="1200" height="630" fill="#1c1917"/>
+  <rect x="0" y="0" width="12" height="630" fill="#4ade80"/>
+  <g font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif">
+    <text x="72" y="76" font-size="23" fill="#4ade80" font-weight="700">ETL 설계 / 004</text>
+    <text x="72" y="152" font-size="52" fill="#faf6f1" font-weight="700">SCD: 고객 주소가 바뀌면</text>
+    <text x="72" y="216" font-size="52" fill="#faf6f1" font-weight="700">과거 배송지는 어떻게 남는가</text>
+    <text x="72" y="268" font-size="26" fill="#4ade80" font-weight="700">Type 1 · 2 · 3 비교와 dbt snapshot 자동화</text>
+    <rect x="72" y="336" width="332" height="214" rx="12" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
+    <text x="96" y="374" font-size="22" fill="#faf6f1" font-weight="700">SCD Type 1</text>
+    <text x="96" y="400" font-size="15" fill="#a89f96">덮어쓰기 (Overwrite)</text>
+    <rect x="96" y="418" width="284" height="34" rx="6" fill="#231f1c" stroke="#4a433d" stroke-width="1.5"/>
+    <text x="108" y="440" font-size="15" fill="#e8e0d8" font-weight="600">C01 | 부산</text>
+    <text x="96" y="532" font-size="15" fill="#a89f96" font-weight="600">과거 이력 소실 · 단순 수정</text>
+    <rect x="434" y="336" width="332" height="214" rx="12" fill="#1c3326" stroke="#4ade80" stroke-width="2"/>
+    <text x="458" y="374" font-size="22" fill="#4ade80" font-weight="700">SCD Type 2</text>
+    <text x="458" y="400" font-size="15" fill="#86efac">새 행으로 이력 누적</text>
+    <rect x="458" y="418" width="284" height="34" rx="6" fill="#231f1c" stroke="#4a433d" stroke-width="1.5"/>
+    <text x="470" y="440" font-size="15" fill="#e8e0d8" font-weight="600">C01 | 서울 | ~03-31</text>
+    <rect x="458" y="462" width="284" height="34" rx="6" fill="#4ade80" stroke="#4ade80" stroke-width="1.5"/>
+    <text x="470" y="484" font-size="15" fill="#1c1917" font-weight="600">C01 | 부산 | 04-01~</text>
+    <text x="458" y="532" font-size="15" fill="#86efac" font-weight="600">전체 시점 재현 · dbt snapshot</text>
+    <rect x="796" y="336" width="332" height="214" rx="12" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
+    <text x="820" y="374" font-size="22" fill="#faf6f1" font-weight="700">SCD Type 3</text>
+    <text x="820" y="400" font-size="15" fill="#a89f96">이전 값을 컬럼에 보관</text>
+    <rect x="820" y="418" width="284" height="34" rx="6" fill="#231f1c" stroke="#4a433d" stroke-width="1.5"/>
+    <text x="832" y="440" font-size="15" fill="#e8e0d8" font-weight="600">현재: 부산 | 이전: 서울</text>
+    <text x="820" y="532" font-size="15" fill="#a89f96" font-weight="600">직전 1건만 보관 · 구조 단순</text>
+    <text x="72" y="602" font-size="18" fill="#a89f96">차원 데이터 이력 관리 · SQL 구현 + dbt snapshot</text>
+    <text x="1128" y="602" font-size="18" fill="#a89f96" text-anchor="end">Slowly Changing Dimensions</text>
+  </g>
+</svg>

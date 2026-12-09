@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d">
+  <title id="t">클라우드 DW에서 Kimball은 여전히 유효한가</title>
+  <desc id="d">클라우드 DW 환경에서 Kimball Star Schema, Data Vault 2.0, One Big Table(OBT) 세 가지 모델링 선택지의 구조와 특징을 비교한 커버</desc>
+  <rect width="1200" height="630" fill="#1c1917"/>
+  <rect x="0" y="0" width="12" height="630" fill="#c084fc"/>
+  <g font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif">
+    <text x="72" y="76" font-size="23" fill="#c084fc" font-weight="700">DW 모델링 / 001</text>
+    <text x="72" y="152" font-size="54" fill="#faf6f1" font-weight="700">클라우드 DW에서 Kimball은</text>
+    <text x="72" y="218" font-size="54" fill="#faf6f1" font-weight="700">여전히 유효한가</text>
+    <text x="72" y="270" font-size="26" fill="#c084fc" font-weight="700">세 가지 모델링 선택지와 실무 판단 기준</text>
+    <rect x="72" y="336" width="332" height="210" rx="12" fill="#2e2238" stroke="#c084fc" stroke-width="2"/>
+    <line x1="238.0" y1="398" x2="182.0" y2="374" stroke="#c084fc" stroke-width="2.5"/>
+    <rect x="166.0" y="363" width="32" height="22" rx="4" fill="#231f1c" stroke="#e9d5ff" stroke-width="1.5"/>
+    <line x1="238.0" y1="398" x2="294.0" y2="374" stroke="#c084fc" stroke-width="2.5"/>
+    <rect x="278.0" y="363" width="32" height="22" rx="4" fill="#231f1c" stroke="#e9d5ff" stroke-width="1.5"/>
+    <line x1="238.0" y1="398" x2="182.0" y2="422" stroke="#c084fc" stroke-width="2.5"/>
+    <rect x="166.0" y="411" width="32" height="22" rx="4" fill="#231f1c" stroke="#e9d5ff" stroke-width="1.5"/>
+    <line x1="238.0" y1="398" x2="294.0" y2="422" stroke="#c084fc" stroke-width="2.5"/>
+    <rect x="278.0" y="411" width="32" height="22" rx="4" fill="#231f1c" stroke="#e9d5ff" stroke-width="1.5"/>
+    <rect x="216.0" y="383" width="44" height="30" rx="6" fill="#c084fc"/>
+    <text x="238.0" y="403" font-size="13" fill="#1c1917" text-anchor="middle" font-weight="700">FACT</text>
+    <text x="238.0" y="468" font-size="22" fill="#faf6f1" text-anchor="middle" font-weight="700">Kimball Star Schema</text>
+    <text x="238.0" y="500" font-size="16" fill="#c084fc" text-anchor="middle" font-weight="600">일관된 지표 · BI 표준</text>
+    <text x="238.0" y="526" font-size="15" fill="#a89f96" text-anchor="middle">Fact 중심 + Conformed Dim</text>
+    <rect x="434" y="336" width="332" height="210" rx="12" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
+    <line x1="542.0" y1="398" x2="658.0" y2="398" stroke="#6b625a" stroke-width="2.5"/>
+    <line x1="542.0" y1="398" x2="542.0" y2="370" stroke="#6b625a" stroke-width="2"/>
+    <line x1="658.0" y1="398" x2="658.0" y2="370" stroke="#6b625a" stroke-width="2"/>
+    <rect x="524.0" y="386" width="36" height="24" rx="5" fill="#231f1c" stroke="#c084fc" stroke-width="2"/>
+    <polygon points="600.0,382 620.0,398 600.0,414 580.0,398" fill="#231f1c" stroke="#e8e0d8" stroke-width="2"/>
+    <rect x="640.0" y="386" width="36" height="24" rx="5" fill="#231f1c" stroke="#c084fc" stroke-width="2"/>
+    <circle cx="542.0" cy="370" r="7" fill="#a89f96"/>
+    <circle cx="658.0" cy="370" r="7" fill="#a89f96"/>
+    <text x="600.0" y="468" font-size="22" fill="#faf6f1" text-anchor="middle" font-weight="700">Data Vault 2.0</text>
+    <text x="600.0" y="500" font-size="16" fill="#e8e0d8" text-anchor="middle" font-weight="600">감사 이력 · 다중 원천</text>
+    <text x="600.0" y="526" font-size="15" fill="#a89f96" text-anchor="middle">Hub · Link · Satellite 분리</text>
+    <rect x="796" y="336" width="332" height="210" rx="12" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
+    <rect x="876.0" y="372" width="172" height="52" rx="6" fill="#231f1c" stroke="#6b625a" stroke-width="2"/>
+    <rect x="876.0" y="372" width="172" height="16" rx="4" fill="#312b27"/>
+    <line x1="910.0" y1="372" x2="910.0" y2="424" stroke="#4a433d" stroke-width="1.5"/>
+    <line x1="944.0" y1="372" x2="944.0" y2="424" stroke="#4a433d" stroke-width="1.5"/>
+    <line x1="978.0" y1="372" x2="978.0" y2="424" stroke="#4a433d" stroke-width="1.5"/>
+    <line x1="1012.0" y1="372" x2="1012.0" y2="424" stroke="#4a433d" stroke-width="1.5"/>
+    <line x1="876.0" y1="406" x2="1048.0" y2="406" stroke="#4a433d" stroke-width="1.5"/>
+    <text x="962.0" y="468" font-size="22" fill="#faf6f1" text-anchor="middle" font-weight="700">One Big Table (OBT)</text>
+    <text x="962.0" y="500" font-size="16" fill="#e8e0d8" text-anchor="middle" font-weight="600">빠른 탐색 · 단일 마트</text>
+    <text x="962.0" y="526" font-size="15" fill="#a89f96" text-anchor="middle">조인 제거 · 컬럼 저장소 활용</text>
+    <text x="72" y="602" font-size="18" fill="#a89f96">Synapse · BigQuery · Redshift 환경 기준</text>
+    <text x="1128" y="602" font-size="18" fill="#a89f96" text-anchor="end">Cloud Era DW Modeling</text>
+  </g>
+</svg>

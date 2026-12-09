@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d">
+  <title id="t">Off-Site GEO: Winning AI That Ignores Official Sites</title>
+  <desc id="d">Cover pairing off-site citation channels for ChatGPT, Perplexity, and Google AIO with a robots.txt AI crawler diagnostic card</desc>
+  <rect width="1200" height="630" fill="#1c1917"/>
+  <rect x="0" y="0" width="12" height="630" fill="#f472b6"/>
+  <g font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif">
+    <text x="72" y="76" font-size="23" fill="#f472b6" font-weight="700">GEO Optimization / 004</text>
+    <text x="72" y="152" font-size="50" fill="#faf6f1" font-weight="700">Off-Site GEO: Winning AI</text>
+    <text x="72" y="214" font-size="50" fill="#faf6f1" font-weight="700">That Ignores Official Sites</text>
+    <text x="72" y="266" font-size="26" fill="#f472b6" font-weight="700">External channel strategy and robots.txt bot checks</text>
+    <rect x="72" y="336" width="618" height="62" rx="10" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
+    <text x="96" y="374" font-size="20" fill="#faf6f1" font-weight="700">ChatGPT</text>
+    <text x="232" y="375" font-size="22" fill="#f472b6" font-weight="700">49%</text>
+    <text x="314" y="374" font-size="16" fill="#a89f96">Directories &amp; Listings (Yelp, G2)</text>
+    <rect x="72" y="410" width="618" height="62" rx="10" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
+    <text x="96" y="448" font-size="20" fill="#faf6f1" font-weight="700">Perplexity</text>
+    <text x="232" y="449" font-size="22" fill="#f472b6" font-weight="700">31%</text>
+    <text x="314" y="448" font-size="16" fill="#a89f96">Reddit &amp; Community Threads</text>
+    <rect x="72" y="484" width="618" height="62" rx="10" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
+    <text x="96" y="522" font-size="20" fill="#faf6f1" font-weight="700">Google AIO</text>
+    <text x="232" y="523" font-size="22" fill="#f472b6" font-weight="700">#1</text>
+    <text x="314" y="522" font-size="16" fill="#a89f96">YouTube · Top Cited Domain</text>
+    <rect x="720" y="336" width="408" height="210" rx="12" fill="#231f1c" stroke="#f472b6" stroke-width="2"/>
+    <path d="M 732 337 H 1116 A 11 11 0 0 1 1127 348 V 376 H 721 V 348 A 11 11 0 0 1 732 337 Z" fill="#382030"/>
+    <line x1="720" y1="376" x2="1128" y2="376" stroke="#f472b6" stroke-opacity="0.45" stroke-width="1.5"/>
+    <text x="744" y="362" font-size="16" fill="#fbcfe8" font-weight="700">robots.txt · AI Bot Check</text>
+    <text x="744" y="406" font-size="16" fill="#e8e0d8" font-weight="600">GPTBot</text>
+    <text x="1104" y="406" font-size="15" fill="#f472b6" text-anchor="end" font-weight="700">Allow: /</text>
+    <text x="744" y="440" font-size="16" fill="#e8e0d8" font-weight="600">PerplexityBot</text>
+    <text x="1104" y="440" font-size="15" fill="#f472b6" text-anchor="end" font-weight="700">Allow: /</text>
+    <text x="744" y="474" font-size="16" fill="#e8e0d8" font-weight="600">ClaudeBot</text>
+    <text x="1104" y="474" font-size="15" fill="#f472b6" text-anchor="end" font-weight="700">Allow: /</text>
+    <text x="744" y="508" font-size="16" fill="#e8e0d8" font-weight="600">Google-Extended</text>
+    <text x="1104" y="508" font-size="15" fill="#a89f96" text-anchor="end" font-weight="700">Check policy</text>
+    <text x="72" y="602" font-size="18" fill="#a89f96">On-Site covers half — build your off-site citation footprint</text>
+    <text x="1128" y="602" font-size="18" fill="#a89f96" text-anchor="end">Off-Site GEO Strategy</text>
+  </g>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d">
+  <title id="t">AEO: Why Coding Agents Read Docs Differently</title>
+  <desc id="d">Cover contrasting GEO for consumer AI against AEO for coding agents with four essential files: llms.txt, skill.md, AGENTS.md, and short Markdown docs</desc>
+  <rect width="1200" height="630" fill="#1c1917"/>
+  <rect x="0" y="0" width="12" height="630" fill="#f472b6"/>
+  <g font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif">
+    <text x="72" y="76" font-size="23" fill="#f472b6" font-weight="700">GEO Optimization / 005</text>
+    <text x="72" y="152" font-size="52" fill="#faf6f1" font-weight="700">AEO: Why Coding Agents</text>
+    <text x="72" y="216" font-size="52" fill="#faf6f1" font-weight="700">Read Docs Differently</text>
+    <text x="72" y="268" font-size="26" fill="#f472b6" font-weight="700">From consumer AI (GEO) to coding agent optimization</text>
+    <rect x="72" y="336" width="374" height="214" rx="12" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
+    <rect x="96" y="358" width="326" height="74" rx="8" fill="#231f1c" stroke="#4a433d" stroke-width="1.5"/>
+    <text x="116" y="388" font-size="18" fill="#a89f96" font-weight="700">GEO</text>
+    <text x="176" y="388" font-size="17" fill="#e8e0d8">Consumer AI · Citations</text>
+    <text x="116" y="416" font-size="14" fill="#a89f96">JSON-LD · Schema.org · FAQ</text>
+    <rect x="96" y="452" width="326" height="78" rx="8" fill="#382030" stroke="#f472b6" stroke-width="2"/>
+    <text x="116" y="484" font-size="18" fill="#f472b6" font-weight="700">AEO</text>
+    <text x="176" y="484" font-size="17" fill="#faf6f1" font-weight="700">Coding Agents · Parsing</text>
+    <text x="116" y="512" font-size="14" fill="#fbcfe8">Markdown · Token Efficiency</text>
+    <line x1="456" y1="443" x2="491" y2="443" stroke="#f472b6" stroke-width="3"/>
+    <polygon points="491,436 502,443 491,450" fill="#f472b6"/>
+    <rect x="512" y="336" width="298" height="98" rx="10" fill="#2a2522" stroke="#f472b6" stroke-width="2"/>
+    <text x="534" y="378" font-size="22" fill="#f472b6" font-weight="700">llms.txt</text>
+    <text x="534" y="410" font-size="15" fill="#a89f96">Site-wide doc map &amp; index</text>
+    <rect x="830" y="336" width="298" height="98" rx="10" fill="#2a2522" stroke="#f472b6" stroke-width="2"/>
+    <text x="852" y="378" font-size="22" fill="#f472b6" font-weight="700">skill.md</text>
+    <text x="852" y="410" font-size="15" fill="#a89f96">Agent workflow &amp; rules</text>
+    <rect x="512" y="452" width="298" height="98" rx="10" fill="#2a2522" stroke="#f472b6" stroke-width="2"/>
+    <text x="534" y="494" font-size="22" fill="#f472b6" font-weight="700">AGENTS.md</text>
+    <text x="534" y="526" font-size="15" fill="#a89f96">Repo conventions &amp; context</text>
+    <rect x="830" y="452" width="298" height="98" rx="10" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
+    <text x="852" y="494" font-size="22" fill="#faf6f1" font-weight="700">Short MD</text>
+    <text x="852" y="526" font-size="15" fill="#a89f96">Concise chunks · Low tokens</text>
+    <text x="72" y="602" font-size="18" fill="#a89f96">How Claude Code, Cursor &amp; Cline fetch and parse docs</text>
+    <text x="1128" y="602" font-size="18" fill="#a89f96" text-anchor="end">Agent Engine Optimization</text>
+  </g>
+</svg>

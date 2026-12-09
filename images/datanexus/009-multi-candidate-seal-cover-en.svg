@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d">
+  <title id="t">BIRD 56%: Nine Experiments and What Got Ruled Out</title>
+  <desc id="d">Cover comparing 80% internal accuracy against 56% on BIRD alongside the three ruled-out multi-candidate hypotheses across nine failed experiments</desc>
+  <rect width="1200" height="630" fill="#1c1917"/>
+  <rect x="0" y="0" width="12" height="630" fill="#4fc3f7"/>
+  <g font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif">
+    <text x="72" y="76" font-size="23" fill="#4fc3f7" font-weight="700">DataNexus Build Log / 009</text>
+    <text x="72" y="152" font-size="50" fill="#faf6f1" font-weight="700">BIRD 56%: Nine Experiments</text>
+    <text x="72" y="214" font-size="50" fill="#faf6f1" font-weight="700">and What Got Ruled Out</text>
+    <text x="72" y="266" font-size="26" fill="#4fc3f7" font-weight="700">80% internal → 56% on BIRD; ruling out multi-candidate</text>
+    <line x1="72" y1="524" x2="480" y2="524" stroke="#6b625a" stroke-width="2"/>
+    <rect x="116" y="368" width="110" height="156" rx="6" fill="#57534e"/>
+    <text x="171" y="356" font-size="24" fill="#faf6f1" text-anchor="middle" font-weight="700">80%</text>
+    <text x="171" y="552" font-size="16" fill="#a89f96" text-anchor="middle">Internal 30</text>
+    <line x1="242" y1="402" x2="312" y2="428" stroke="#f87171" stroke-width="3"/>
+    <polygon points="304,418 316,429 300,432" fill="#f87171"/>
+    <text x="278" y="398" font-size="15" fill="#f87171" text-anchor="middle" font-weight="700">-24%p</text>
+    <rect x="326" y="415" width="110" height="109" rx="6" fill="#4fc3f7"/>
+    <text x="381" y="403" font-size="24" fill="#4fc3f7" text-anchor="middle" font-weight="700">56%</text>
+    <text x="381" y="552" font-size="16" fill="#bae6fd" text-anchor="middle" font-weight="700">BIRD (50)</text>
+    <rect x="526" y="342" width="602" height="56" rx="10" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
+    <text x="550" y="377" font-size="18" fill="#f87171" font-weight="700">× Try 1</text>
+    <text x="668" y="377" font-size="18" fill="#faf6f1" font-weight="700">More Hints</text>
+    <text x="1104" y="377" font-size="15" fill="#a89f96" text-anchor="end">No gain on BIRD</text>
+    <rect x="526" y="412" width="602" height="56" rx="10" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
+    <text x="550" y="447" font-size="18" fill="#f87171" font-weight="700">× Try 2</text>
+    <text x="668" y="447" font-size="18" fill="#faf6f1" font-weight="700">k=3 Selection</text>
+    <text x="1104" y="447" font-size="15" fill="#a89f96" text-anchor="end">92% identical · stuck at 56%</text>
+    <rect x="526" y="482" width="602" height="56" rx="10" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
+    <text x="550" y="517" font-size="18" fill="#f87171" font-weight="700">× Try 3</text>
+    <text x="668" y="517" font-size="18" fill="#faf6f1" font-weight="700">Forced Diversity</text>
+    <text x="1104" y="517" font-size="15" fill="#a89f96" text-anchor="end">Schema binding is the real fix</text>
+    <text x="72" y="602" font-size="18" fill="#a89f96">More SQL candidates didn&#x27;t help — schema binding is key</text>
+    <text x="1128" y="602" font-size="18" fill="#a89f96" text-anchor="end">BIRD 56% · Multi-Candidate</text>
+  </g>
+</svg>

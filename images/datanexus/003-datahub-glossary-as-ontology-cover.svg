@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d">
+  <title id="t">DataHub Glossary를 온톨로지로 쓸 수 있을까</title>
+  <desc id="d">DataHub의 모호한 RelatedTo 관계를 DozerDB의 MANUFACTURES와 STOCKS 같은 명시적 관계로 확장한 구조를 비교한 커버</desc>
+  <rect width="1200" height="630" fill="#1c1917"/>
+  <rect x="0" y="0" width="12" height="630" fill="#4fc3f7"/>
+  <g font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif">
+    <text x="72" y="76" font-size="23" fill="#4fc3f7" font-weight="700">DataNexus 구축기 / 003</text>
+    <text x="72" y="152" font-size="54" fill="#faf6f1" font-weight="700">DataHub Glossary를</text>
+    <text x="72" y="218" font-size="54" fill="#faf6f1" font-weight="700">온톨로지로 쓸 수 있을까</text>
+    <text x="72" y="270" font-size="26" fill="#4fc3f7" font-weight="700">기본 관계 4종의 한계와 DozerDB 우회 설계</text>
+    <rect x="72" y="336" width="484" height="214" rx="12" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
+    <text x="100" y="374" font-size="19" fill="#a89f96" font-weight="700">DataHub 기본 관계 4종의 한계</text>
+    <rect x="100" y="410" width="112" height="52" rx="8" fill="#231f1c" stroke="#6b625a" stroke-width="2"/>
+    <text x="156" y="442" font-size="19" fill="#e8e0d8" text-anchor="middle" font-weight="700">공장</text>
+    <line x1="216" y1="436" x2="401" y2="436" stroke="#f87171" stroke-width="2.5"/>
+    <polygon points="401,429 412,436 401,443" fill="#f87171"/>
+    <rect x="248" y="404" width="130" height="28" rx="6" fill="#231f1c"/>
+    <text x="313" y="423" font-size="15" fill="#f87171" text-anchor="middle" font-weight="700">RelatedTo ?</text>
+    <rect x="416" y="410" width="112" height="52" rx="8" fill="#231f1c" stroke="#6b625a" stroke-width="2"/>
+    <text x="472" y="442" font-size="19" fill="#e8e0d8" text-anchor="middle" font-weight="700">제품</text>
+    <text x="100" y="504" font-size="16" fill="#a89f96">생산(production)인지 재고(inventory)인지 불명확</text>
+    <text x="100" y="530" font-size="15" fill="#f87171">→ 잘못된 JOIN · 관계 속성 저장 불가</text>
+    <line x1="566" y1="443.0" x2="605" y2="443.0" stroke="#4fc3f7" stroke-width="3"/>
+    <polygon points="605,436.0 616,443.0 605,450.0" fill="#4fc3f7"/>
+    <rect x="624" y="336" width="504" height="214" rx="12" fill="#192f3b" stroke="#4fc3f7" stroke-width="2"/>
+    <text x="652" y="374" font-size="19" fill="#4fc3f7" font-weight="700">DozerDB 커스텀 관계 확장</text>
+    <rect x="652" y="422" width="110" height="54" rx="8" fill="#231f1c" stroke="#4fc3f7" stroke-width="2"/>
+    <text x="707" y="455" font-size="19" fill="#faf6f1" text-anchor="middle" font-weight="700">공장</text>
+    <line x1="766" y1="432" x2="977" y2="432" stroke="#4fc3f7" stroke-width="2.5"/>
+    <polygon points="977,425 988,432 977,439" fill="#4fc3f7"/>
+    <text x="874" y="422" font-size="14" fill="#bae6fd" text-anchor="middle" font-weight="700">MANUFACTURES</text>
+    <line x1="766" y1="468" x2="977" y2="468" stroke="#4fc3f7" stroke-width="2.5"/>
+    <polygon points="977,461 988,468 977,475" fill="#4fc3f7"/>
+    <text x="874" y="490" font-size="14" fill="#bae6fd" text-anchor="middle" font-weight="700">STOCKS</text>
+    <rect x="992" y="422" width="110" height="54" rx="8" fill="#231f1c" stroke="#4fc3f7" stroke-width="2"/>
+    <text x="1047" y="455" font-size="19" fill="#faf6f1" text-anchor="middle" font-weight="700">제품</text>
+    <text x="652" y="530" font-size="15" fill="#faf6f1">✓ 용어는 DataHub 관리 · 세분화 관계는 그래프 동기화</text>
+    <text x="72" y="602" font-size="18" fill="#a89f96">IsA · HasA · Values · RelatedTo 확장 전략</text>
+    <text x="1128" y="602" font-size="18" fill="#a89f96" text-anchor="end">Glossary as Ontology</text>
+  </g>
+</svg>

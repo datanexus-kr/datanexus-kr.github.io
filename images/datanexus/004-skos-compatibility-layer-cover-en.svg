@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d">
+  <title id="t">Why We Added a SKOS Compatibility Layer</title>
+  <desc id="d">Bridge diagram cover connecting internal DozerDB LPG graphs with external W3C RDF standards through a bidirectional SKOS layer</desc>
+  <rect width="1200" height="630" fill="#1c1917"/>
+  <rect x="0" y="0" width="12" height="630" fill="#4fc3f7"/>
+  <g font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif">
+    <text x="72" y="76" font-size="23" fill="#4fc3f7" font-weight="700">DataNexus Build Log / 004</text>
+    <text x="72" y="152" font-size="52" fill="#faf6f1" font-weight="700">Why We Added a SKOS</text>
+    <text x="72" y="216" font-size="52" fill="#faf6f1" font-weight="700">Compatibility Layer</text>
+    <text x="72" y="268" font-size="26" fill="#4fc3f7" font-weight="700">Bridging LPG (DozerDB) and W3C RDF graph standards</text>
+    <rect x="72" y="336" width="300" height="146" rx="12" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
+    <text x="222" y="372" font-size="15" fill="#a89f96" text-anchor="middle" font-weight="700">Internal · LPG</text>
+    <text x="222" y="414" font-size="28" fill="#faf6f1" text-anchor="middle" font-weight="700">DozerDB</text>
+    <text x="222" y="450" font-size="15" fill="#a89f96" text-anchor="middle">Cypher · Property Graph</text>
+    <line x1="391" y1="409.0" x2="423" y2="409.0" stroke="#4fc3f7" stroke-width="3"/>
+    <polygon points="391,402.0 380,409.0 391,416.0" fill="#4fc3f7"/>
+    <polygon points="423,402.0 434,409.0 423,416.0" fill="#4fc3f7"/>
+    <rect x="442" y="336" width="316" height="146" rx="12" fill="#192f3b" stroke="#4fc3f7" stroke-width="2.5"/>
+    <text x="600" y="372" font-size="15" fill="#4fc3f7" text-anchor="middle" font-weight="700">Bridge · Import / Export</text>
+    <text x="600" y="414" font-size="30" fill="#faf6f1" text-anchor="middle" font-weight="700">SKOS Layer</text>
+    <text x="600" y="450" font-size="15" fill="#bae6fd" text-anchor="middle">broader · narrower · altLabel</text>
+    <line x1="777" y1="409.0" x2="809" y2="409.0" stroke="#4fc3f7" stroke-width="3"/>
+    <polygon points="777,402.0 766,409.0 777,416.0" fill="#4fc3f7"/>
+    <polygon points="809,402.0 820,409.0 809,416.0" fill="#4fc3f7"/>
+    <rect x="828" y="336" width="300" height="146" rx="12" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
+    <text x="978" y="372" font-size="15" fill="#a89f96" text-anchor="middle" font-weight="700">External · RDF</text>
+    <text x="978" y="414" font-size="28" fill="#faf6f1" text-anchor="middle" font-weight="700">W3C RDF</text>
+    <text x="978" y="450" font-size="15" fill="#a89f96" text-anchor="middle">Turtle · JSON-LD · URI</text>
+    <rect x="72" y="506" width="1056" height="48" rx="10" fill="none" stroke="#4fc3f7" stroke-width="2" stroke-dasharray="6 5"/>
+    <text x="600.0" y="536.3" font-size="18" fill="#bae6fd" text-anchor="middle" font-weight="600">OWL is too heavy, RDFS too light — SKOS bridges graph speed with open standards</text>
+    <text x="72" y="602" font-size="18" fill="#a89f96">Balancing internal graph speed with external interoperability</text>
+    <text x="1128" y="602" font-size="18" fill="#a89f96" text-anchor="end">SKOS Compatibility Layer</text>
+  </g>
+</svg>

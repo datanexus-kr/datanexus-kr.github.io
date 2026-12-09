@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d">
+  <title id="t">Medallion Architecture</title>
+  <desc id="d">Cover illustrating the three-tier Medallion Architecture progressing from raw Bronze to cleansed Silver to business-ready Gold marts</desc>
+  <rect width="1200" height="630" fill="#1c1917"/>
+  <rect x="0" y="0" width="12" height="630" fill="#4ade80"/>
+  <g font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif">
+    <text x="72" y="76" font-size="23" fill="#4ade80" font-weight="700">ETL Design / 001</text>
+    <text x="72" y="160" font-size="58" fill="#faf6f1" font-weight="700">Medallion Architecture</text>
+    <text x="72" y="216" font-size="26" fill="#4ade80" font-weight="700">Why we stack data in Bronze, Silver, and Gold layers</text>
+    <rect x="72" y="330" width="316" height="210" rx="12" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
+    <rect x="96" y="354" width="118" height="32" rx="16" fill="#231f1c" stroke="#cd7f32" stroke-width="2"/>
+    <circle cx="116" cy="370" r="6" fill="#cd7f32"/>
+    <text x="130" y="376" font-size="15" fill="#cd7f32" font-weight="700">BRONZE</text>
+    <text x="96" y="432" font-size="26" fill="#faf6f1" font-weight="700">Raw · As-Is Load</text>
+    <text x="96" y="468" font-size="16" fill="#a89f96">Untouched · Replayable base</text>
+    <rect x="96" y="492" width="268" height="6" rx="3" fill="#cd7f32" fill-opacity="0.85"/>
+    <rect x="96" y="504" width="234" height="6" rx="3" fill="#cd7f32" fill-opacity="0.45"/>
+    <rect x="96" y="516" width="200" height="6" rx="3" fill="#cd7f32" fill-opacity="0.22"/>
+    <line x1="396" y1="426.0" x2="423" y2="426.0" stroke="#4ade80" stroke-width="3.5"/>
+    <polygon points="423,419.0 434,426.0 423,433.0" fill="#4ade80"/>
+    <rect x="442" y="312" width="316" height="210" rx="12" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
+    <rect x="466" y="336" width="118" height="32" rx="16" fill="#231f1c" stroke="#cbd5e1" stroke-width="2"/>
+    <circle cx="486" cy="352" r="6" fill="#cbd5e1"/>
+    <text x="500" y="358" font-size="15" fill="#cbd5e1" font-weight="700">SILVER</text>
+    <text x="466" y="414" font-size="26" fill="#faf6f1" font-weight="700">Cleansed &amp; Typed</text>
+    <text x="466" y="450" font-size="16" fill="#a89f96">Cast · Dedup · dbt Staging</text>
+    <rect x="466" y="474" width="268" height="6" rx="3" fill="#cbd5e1" fill-opacity="0.85"/>
+    <rect x="466" y="486" width="234" height="6" rx="3" fill="#cbd5e1" fill-opacity="0.45"/>
+    <rect x="466" y="498" width="200" height="6" rx="3" fill="#cbd5e1" fill-opacity="0.22"/>
+    <line x1="766" y1="408.0" x2="793" y2="408.0" stroke="#4ade80" stroke-width="3.5"/>
+    <polygon points="793,401.0 804,408.0 793,415.0" fill="#4ade80"/>
+    <rect x="812" y="294" width="316" height="210" rx="12" fill="#1c3326" stroke="#4ade80" stroke-width="2"/>
+    <rect x="836" y="318" width="118" height="32" rx="16" fill="#231f1c" stroke="#fbbf24" stroke-width="2"/>
+    <circle cx="856" cy="334" r="6" fill="#fbbf24"/>
+    <text x="870" y="340" font-size="15" fill="#fbbf24" font-weight="700">GOLD</text>
+    <text x="836" y="396" font-size="26" fill="#faf6f1" font-weight="700">Business Marts</text>
+    <text x="836" y="432" font-size="16" fill="#86efac">KPI aggregates · Ready for BI</text>
+    <rect x="836" y="456" width="268" height="6" rx="3" fill="#fbbf24" fill-opacity="0.85"/>
+    <rect x="836" y="468" width="234" height="6" rx="3" fill="#fbbf24" fill-opacity="0.45"/>
+    <rect x="836" y="480" width="200" height="6" rx="3" fill="#fbbf24" fill-opacity="0.22"/>
+    <text x="72" y="602" font-size="18" fill="#a89f96">Hands-on with DuckDB + dbt · Preventing data swamps</text>
+    <text x="1128" y="602" font-size="18" fill="#a89f96" text-anchor="end">Medallion Architecture</text>
+  </g>
+</svg>

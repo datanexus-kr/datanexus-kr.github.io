@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d">
+  <title id="t">LLM 시대의 데이터 모델링</title>
+  <desc id="d">그레인 선언과 컨폼드 디멘션 두 원칙, 그리고 SCD Type 2, 일별 스냅샷, date-list 집계, 팩트 정정 네 가지 구현 방식을 정리한 커버</desc>
+  <rect width="1200" height="630" fill="#1c1917"/>
+  <rect x="0" y="0" width="12" height="630" fill="#c084fc"/>
+  <g font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif">
+    <text x="72" y="76" font-size="23" fill="#c084fc" font-weight="700">DW 모델링 / 005</text>
+    <text x="72" y="160" font-size="56" fill="#faf6f1" font-weight="700">LLM 시대의 데이터 모델링</text>
+    <text x="72" y="216" font-size="26" fill="#c084fc" font-weight="700">그레인 선언, 이력 구현 4가지, 그리고 조직 부채</text>
+    <rect x="72" y="276" width="370" height="276" rx="12" fill="#2e2238" stroke="#c084fc" stroke-width="2"/>
+    <text x="100" y="314" font-size="17" fill="#c084fc" font-weight="700">변하지 않는 두 원칙</text>
+    <rect x="100" y="334" width="314" height="90" rx="8" fill="#231f1c" stroke="#6b625a" stroke-width="1.5"/>
+    <text x="122" y="368" font-size="21" fill="#faf6f1" font-weight="700">01 그레인 선언</text>
+    <text x="122" y="400" font-size="15" fill="#a89f96">한 행이 무엇을 뜻하는지 고정</text>
+    <rect x="100" y="440" width="314" height="90" rx="8" fill="#231f1c" stroke="#6b625a" stroke-width="1.5"/>
+    <text x="122" y="474" font-size="21" fill="#faf6f1" font-weight="700">02 컨폼드 디멘션</text>
+    <text x="122" y="506" font-size="15" fill="#a89f96">팀이 달라도 같은 기준으로 집계</text>
+    <line x1="454" y1="414" x2="491" y2="414" stroke="#c084fc" stroke-width="3"/>
+    <polygon points="491,407 502,414 491,421" fill="#c084fc"/>
+    <rect x="512" y="276" width="298" height="128" rx="10" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
+    <text x="534" y="312" font-size="14" fill="#c084fc" font-weight="700">01</text>
+    <text x="534" y="346" font-size="22" fill="#faf6f1" font-weight="700">SCD Type 2</text>
+    <text x="534" y="378" font-size="15" fill="#a89f96">BETWEEN 구간 조회</text>
+    <rect x="830" y="276" width="298" height="128" rx="10" fill="#312b27" stroke="#c084fc" stroke-width="2"/>
+    <text x="852" y="312" font-size="14" fill="#c084fc" font-weight="700">02</text>
+    <text x="852" y="346" font-size="22" fill="#faf6f1" font-weight="700">일별 스냅샷</text>
+    <text x="852" y="378" font-size="15" fill="#e9d5ff">WHERE dt = 기준일 (LLM 친화)</text>
+    <rect x="512" y="424" width="298" height="128" rx="10" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
+    <text x="534" y="460" font-size="14" fill="#c084fc" font-weight="700">03</text>
+    <text x="534" y="494" font-size="22" fill="#faf6f1" font-weight="700">date-list 집계</text>
+    <text x="534" y="526" font-size="15" fill="#a89f96">활성일 배열로 압축 집계</text>
+    <rect x="830" y="424" width="298" height="128" rx="10" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
+    <text x="852" y="460" font-size="14" fill="#c084fc" font-weight="700">04</text>
+    <text x="852" y="494" font-size="22" fill="#faf6f1" font-weight="700">팩트 정정 처리</text>
+    <text x="852" y="526" font-size="15" fill="#a89f96">역분개 · 재적재 전략</text>
+    <text x="72" y="602" font-size="18" fill="#a89f96">코드보다 모델링이 먼저 · 참고자료 7편 핵심 정리</text>
+    <text x="1128" y="602" font-size="18" fill="#a89f96" text-anchor="end">Grain &amp; Snapshots</text>
+  </g>
+</svg>

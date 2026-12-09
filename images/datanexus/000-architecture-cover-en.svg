@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d">
+  <title id="t">DataNexus Architecture</title>
+  <desc id="d">Architecture cover showing the four DataNexus layers (Knowledge, Routing, Execution, Verification) plus Pull Q&amp;A and Push Dashboard Promotion flows</desc>
+  <rect width="1200" height="630" fill="#1c1917"/>
+  <rect x="0" y="0" width="12" height="630" fill="#4fc3f7"/>
+  <g font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif">
+    <text x="72" y="76" font-size="23" fill="#4fc3f7" font-weight="700">DataNexus Build Log / 000</text>
+    <text x="72" y="160" font-size="58" fill="#faf6f1" font-weight="700">DataNexus Architecture</text>
+    <text x="72" y="216" font-size="26" fill="#4fc3f7" font-weight="700">Four layers and two core workflows (Pull · Push)</text>
+    <rect x="72" y="304" width="230" height="140" rx="12" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
+    <text x="187.0" y="340" font-size="15" fill="#4fc3f7" text-anchor="middle" font-weight="700">01</text>
+    <text x="187.0" y="380" font-size="24" fill="#faf6f1" text-anchor="middle" font-weight="700">Knowledge</text>
+    <text x="187.0" y="414" font-size="15" fill="#a89f96" text-anchor="middle">Glossary · Graph · CQ</text>
+    <line x1="308" y1="374.0" x2="330" y2="374.0" stroke="#4fc3f7" stroke-width="3"/>
+    <polygon points="330,367.0 341,374.0 330,381.0" fill="#4fc3f7"/>
+    <rect x="347" y="304" width="230" height="140" rx="12" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
+    <text x="462.0" y="340" font-size="15" fill="#4fc3f7" text-anchor="middle" font-weight="700">02</text>
+    <text x="462.0" y="380" font-size="24" fill="#faf6f1" text-anchor="middle" font-weight="700">Routing</text>
+    <text x="462.0" y="414" font-size="15" fill="#a89f96" text-anchor="middle">Router · Sync Hub</text>
+    <line x1="583" y1="374.0" x2="605" y2="374.0" stroke="#4fc3f7" stroke-width="3"/>
+    <polygon points="605,367.0 616,374.0 605,381.0" fill="#4fc3f7"/>
+    <rect x="622" y="304" width="230" height="140" rx="12" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
+    <text x="737.0" y="340" font-size="15" fill="#4fc3f7" text-anchor="middle" font-weight="700">03</text>
+    <text x="737.0" y="380" font-size="24" fill="#faf6f1" text-anchor="middle" font-weight="700">Execution</text>
+    <text x="737.0" y="414" font-size="15" fill="#a89f96" text-anchor="middle">NL2SQL · Graph · Vector</text>
+    <line x1="858" y1="374.0" x2="880" y2="374.0" stroke="#4fc3f7" stroke-width="3"/>
+    <polygon points="880,367.0 891,374.0 880,381.0" fill="#4fc3f7"/>
+    <rect x="897" y="304" width="230" height="140" rx="12" fill="#4fc3f7" stroke="#4fc3f7" stroke-width="2"/>
+    <text x="1012.0" y="340" font-size="15" fill="#1c1917" text-anchor="middle" font-weight="700">04</text>
+    <text x="1012.0" y="380" font-size="24" fill="#1c1917" text-anchor="middle" font-weight="700">Verification</text>
+    <text x="1012.0" y="414" font-size="15" fill="#1c1917" text-anchor="middle">Enforcer · Supervisor</text>
+    <rect x="72" y="482" width="1056" height="52" rx="10" fill="none" stroke="#4fc3f7" stroke-width="2" stroke-dasharray="6 5"/>
+    <text x="600.0" y="514.3" font-size="18" fill="#bae6fd" text-anchor="middle" font-weight="600">Two Flows: Pull (Natural Language Q&amp;A)  ↔  Push (Automated Dashboard Promotion)</text>
+    <text x="72" y="602" font-size="18" fill="#a89f96">End-to-end ontology-grounded data agent design</text>
+    <text x="1128" y="602" font-size="18" fill="#a89f96" text-anchor="end">DataNexus Architecture</text>
+  </g>
+</svg>

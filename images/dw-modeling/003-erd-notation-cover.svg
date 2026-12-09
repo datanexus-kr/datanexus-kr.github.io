@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="t d">
+  <title id="t">ERD 표기법: 같은 그림, 다른 해석</title>
+  <desc id="d">IE(ERwin)에서는 점선이 비식별 관계이고 Barker(DA#)에서는 선택 참여를 뜻하는 까마귀발 ERD 표기법 차이를 비교한 커버</desc>
+  <rect width="1200" height="630" fill="#1c1917"/>
+  <rect x="0" y="0" width="12" height="630" fill="#c084fc"/>
+  <g font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif">
+    <text x="72" y="76" font-size="23" fill="#c084fc" font-weight="700">DW 모델링 / 003</text>
+    <text x="72" y="152" font-size="54" fill="#faf6f1" font-weight="700">ERD 표기법:</text>
+    <text x="72" y="218" font-size="54" fill="#faf6f1" font-weight="700">같은 그림, 다른 해석</text>
+    <text x="72" y="270" font-size="26" fill="#c084fc" font-weight="700">점선 하나도 툴마다 전혀 다른 뜻을 가진다</text>
+    <rect x="72" y="334" width="508" height="152" rx="12" fill="#2a2522" stroke="#6b625a" stroke-width="2"/>
+    <text x="98" y="368" font-size="19" fill="#c084fc" font-weight="700">IE / ERwin</text>
+    <rect x="98" y="394" width="64" height="28" rx="5" fill="#231f1c" stroke="#6b625a" stroke-width="1.5"/>
+    <line x1="162" y1="408" x2="262" y2="408" stroke="#e8e0d8" stroke-width="2.5"/>
+    <line x1="246" y1="408" x2="262" y2="399" stroke="#e8e0d8" stroke-width="2.5"/>
+    <line x1="246" y1="408" x2="262" y2="417" stroke="#e8e0d8" stroke-width="2.5"/>
+    <rect x="262" y="394" width="64" height="28" rx="5" fill="#231f1c" stroke="#6b625a" stroke-width="1.5"/>
+    <text x="342" y="414" font-size="17" fill="#e8e0d8">실선 = 식별 관계 (PK)</text>
+    <rect x="98" y="440" width="64" height="28" rx="5" fill="#231f1c" stroke="#6b625a" stroke-width="1.5"/>
+    <line x1="162" y1="454" x2="262" y2="454" stroke="#c084fc" stroke-width="2.5" stroke-dasharray="7 5"/>
+    <line x1="246" y1="454" x2="262" y2="445" stroke="#c084fc" stroke-width="2.5"/>
+    <line x1="246" y1="454" x2="262" y2="463" stroke="#c084fc" stroke-width="2.5"/>
+    <rect x="262" y="440" width="64" height="28" rx="5" fill="#231f1c" stroke="#c084fc" stroke-width="1.5"/>
+    <text x="342" y="460" font-size="17" fill="#e9d5ff" font-weight="600">점선 = 비식별 관계 (FK)</text>
+    <rect x="620" y="334" width="508" height="152" rx="12" fill="#2e2238" stroke="#c084fc" stroke-width="2"/>
+    <text x="646" y="368" font-size="19" fill="#e9d5ff" font-weight="700">Barker / DA#</text>
+    <rect x="646" y="394" width="64" height="28" rx="5" fill="#231f1c" stroke="#6b625a" stroke-width="1.5"/>
+    <line x1="710" y1="408" x2="810" y2="408" stroke="#e8e0d8" stroke-width="2.5"/>
+    <line x1="794" y1="408" x2="810" y2="399" stroke="#e8e0d8" stroke-width="2.5"/>
+    <line x1="794" y1="408" x2="810" y2="417" stroke="#e8e0d8" stroke-width="2.5"/>
+    <rect x="810" y="394" width="64" height="28" rx="5" fill="#231f1c" stroke="#6b625a" stroke-width="1.5"/>
+    <text x="890" y="414" font-size="17" fill="#e8e0d8">실선 = 필수 참여</text>
+    <rect x="646" y="440" width="64" height="28" rx="5" fill="#231f1c" stroke="#6b625a" stroke-width="1.5"/>
+    <line x1="710" y1="454" x2="810" y2="454" stroke="#c084fc" stroke-width="2.5" stroke-dasharray="7 5"/>
+    <line x1="794" y1="454" x2="810" y2="445" stroke="#c084fc" stroke-width="2.5"/>
+    <line x1="794" y1="454" x2="810" y2="463" stroke="#c084fc" stroke-width="2.5"/>
+    <rect x="810" y="440" width="64" height="28" rx="5" fill="#231f1c" stroke="#c084fc" stroke-width="1.5"/>
+    <text x="890" y="460" font-size="17" fill="#e9d5ff" font-weight="600">점선 = 선택 참여</text>
+    <rect x="72" y="506" width="1056" height="48" rx="10" fill="none" stroke="#c084fc" stroke-width="2" stroke-dasharray="6 5"/>
+    <text x="600.0" y="536.3" font-size="18" fill="#e9d5ff" text-anchor="middle" font-weight="600">프로젝트에서 모델을 공통 언어로 쓰려면 사용하는 도구의 표기법부터 맞춘다</text>
+    <text x="72" y="602" font-size="18" fill="#a89f96">ERwin(IE) · DA#(Barker) · 코드 기반 ERD</text>
+    <text x="1128" y="602" font-size="18" fill="#a89f96" text-anchor="end">ERD Notation Guide</text>
+  </g>
+</svg>
