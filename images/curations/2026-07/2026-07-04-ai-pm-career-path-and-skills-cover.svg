@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Right-skewed probability distribution curve contrasting a dashed MEAN line against an ember-highlighted P95 5% tail region, above three capability pills: AI LITERACY, P95 METRICS, and FAILURE DESIGN">
+  <rect width="1200" height="630" fill="#1c1917"/>
+  <defs>
+    <pattern id="cur-dots" width="56" height="56" patternUnits="userSpaceOnUse">
+      <circle cx="28" cy="28" r="2.6" fill="#d97757" opacity="0.11"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#cur-dots)"/>
+
+  <text x="236" y="88" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="25" font-weight="600" fill="#d97757" letter-spacing="3">CURATION · 2026-07</text>
+
+  <g>
+    <!-- P95 tail highlight column -->
+    <rect x="720" y="160" width="232" height="274" fill="#d97757" opacity="0.09"/>
+
+    <!-- Area fills under bulk (95%) and tail (5%) -->
+    <path d="M248.0 432.6 C272.7 430.6, 297.4 426.3, 322.1 396.8 C345.0 369.3, 368.0 313.8, 391.0 264.4 C414.6 213.5, 438.2 182.0, 461.9 182.0 C479.1 182.0, 496.3 194.6, 513.5 210.2 C533.0 227.7, 552.4 249.1, 571.9 269.5 C594.8 293.5, 617.8 316.6, 640.8 336.2 C667.2 358.7, 693.6 376.6, 720.0 389.9 L720.0 434.0 L248.0 434.0 Z" fill="#a8a29e" opacity="0.10"/>
+    <path d="M720.0 389.9 C745.3 402.5, 770.5 411.1, 795.8 417.1 C847.9 429.4, 899.9 431.5, 952.0 432.7 L952.0 434.0 L720.0 434.0 Z" fill="#d97757" opacity="0.45"/>
+
+    <!-- Baseline axis -->
+    <line x1="244" y1="434" x2="956" y2="434" stroke="#57534e" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Dashed MEAN reference line -->
+    <line x1="513.5" y1="160" x2="513.5" y2="434" stroke="#a8a29e" stroke-width="2.5" stroke-dasharray="8 8"/>
+    <text x="513.5" y="146" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="22" font-weight="600" fill="#a8a29e" letter-spacing="2" text-anchor="middle">MEAN</text>
+
+    <!-- Solid P95 threshold line -->
+    <line x1="720" y1="160" x2="720" y2="434" stroke="#d97757" stroke-width="3"/>
+
+    <!-- Distribution curve strokes (seamless join at P95 knot 720.0, 389.9) -->
+    <path d="M248.0 432.6 C272.7 430.6, 297.4 426.3, 322.1 396.8 C345.0 369.3, 368.0 313.8, 391.0 264.4 C414.6 213.5, 438.2 182.0, 461.9 182.0 C479.1 182.0, 496.3 194.6, 513.5 210.2 C533.0 227.7, 552.4 249.1, 571.9 269.5 C594.8 293.5, 617.8 316.6, 640.8 336.2 C667.2 358.7, 693.6 376.6, 720.0 389.9" fill="none" stroke="#d6d3d1" stroke-width="5.5" stroke-linecap="round"/>
+    <path d="M720.0 389.9 C745.3 402.5, 770.5 411.1, 795.8 417.1 C847.9 429.4, 899.9 431.5, 952.0 432.7" fill="none" stroke="#d97757" stroke-width="6.5" stroke-linecap="round"/>
+
+    <!-- Curve intersection markers -->
+    <circle cx="513.5" cy="210.2" r="7" fill="#1c1917" stroke="#a8a29e" stroke-width="3.5"/>
+    <circle cx="720.0" cy="389.9" r="9.5" fill="#d97757" stroke="#1c1917" stroke-width="3"/>
+
+    <!-- P95 / 5% TAIL hero callout -->
+    <text x="836" y="268" font-family="system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="76" font-weight="800" fill="#fafaf9" text-anchor="middle">P95</text>
+    <text x="836" y="310" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="25" font-weight="700" fill="#d97757" letter-spacing="2" text-anchor="middle">5% TAIL</text>
+
+    <!-- Three balanced minimal AI PM capability pills -->
+    <rect x="244" y="482" width="224" height="54" rx="27" fill="#262220" stroke="#57534e" stroke-width="2"/>
+    <text x="356" y="516" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="19" font-weight="600" fill="#fafaf9" letter-spacing="1" text-anchor="middle">AI LITERACY</text>
+
+    <rect x="488" y="482" width="224" height="54" rx="27" fill="#262220" stroke="#57534e" stroke-width="2"/>
+    <text x="600" y="516" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="19" font-weight="600" fill="#fafaf9" letter-spacing="1" text-anchor="middle">P95 METRICS</text>
+
+    <rect x="732" y="482" width="224" height="54" rx="27" fill="#262220" stroke="#57534e" stroke-width="2"/>
+    <text x="844" y="516" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="19" font-weight="600" fill="#fafaf9" letter-spacing="1" text-anchor="middle">FAILURE DESIGN</text>
+  </g>
+</svg>
