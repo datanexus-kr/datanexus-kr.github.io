@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Traffic routing diagram from Claude Code on the left through ccmproxy local CA and internal DNS in the center to three upstream destinations on the right: Anthropic pass-through, OpenAI Responses OAuth, and OpenRouter with data collection denied">
+  <rect width="1200" height="630" fill="#1c1917"/>
+  <defs>
+    <pattern id="cur-dots-ccmproxy" width="56" height="56" patternUnits="userSpaceOnUse">
+      <circle cx="28" cy="28" r="2.6" fill="#d97757" opacity="0.11"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#cur-dots-ccmproxy)"/>
+
+  <text x="236" y="88" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="25" font-weight="600" fill="#d97757" letter-spacing="3">CURATION · 2026-12</text>
+
+  <g>
+    <!-- Left node: Claude Code -->
+    <rect x="236" y="252" width="174" height="126" rx="14" fill="#262220" stroke="#a8a29e" stroke-width="2.5"/>
+    <text x="323" y="298" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="18" font-weight="700" fill="#f5efe8" text-anchor="middle">CLAUDE</text>
+    <text x="323" y="324" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="18" font-weight="700" fill="#f5efe8" text-anchor="middle">CODE</text>
+    <text x="323" y="356" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="13" fill="#a8a29e" text-anchor="middle">/model · /effort</text>
+
+    <!-- Arrow left to center -->
+    <path d="M410 315 H456 M448 307 L456 315 L448 323" fill="none" stroke="#d97757" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Center hub: ccmproxy -->
+    <rect x="464" y="218" width="212" height="194" rx="16" fill="#262220" stroke="#d97757" stroke-width="3.5"/>
+    <text x="570" y="258" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="22" font-weight="800" fill="#d97757" text-anchor="middle">ccmproxy</text>
+    <line x1="488" y1="274" x2="652" y2="274" stroke="#44403c" stroke-width="2"/>
+    <rect x="486" y="290" width="168" height="30" rx="8" fill="#1c1917" stroke="#57534e" stroke-width="1.5"/>
+    <text x="570" y="310" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="13" fill="#f5efe8" text-anchor="middle">P-256 LOCAL CA</text>
+    <rect x="486" y="330" width="168" height="30" rx="8" fill="#1c1917" stroke="#57534e" stroke-width="1.5"/>
+    <text x="570" y="350" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="13" fill="#d6d3d1" text-anchor="middle">INTERNAL DNS</text>
+    <text x="570" y="392" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12" font-weight="700" fill="#a8a29e" text-anchor="middle">ZERO ROOT KEY DISK</text>
+
+    <!-- Branching paths to 3 right targets -->
+    <path d="M676 266 H706 V192 H738 M730 185 L738 192 L730 199" fill="none" stroke="#a8a29e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M676 315 H738 M730 307 L738 315 L730 323" fill="none" stroke="#d97757" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M676 364 H706 V438 H738 M730 431 L738 438 L730 445" fill="none" stroke="#a8a29e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Top Right: Anthropic pass-through -->
+    <rect x="746" y="148" width="218" height="88" rx="12" fill="#262220" stroke="#78716c" stroke-width="2"/>
+    <text x="855" y="184" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="16" font-weight="700" fill="#f5efe8" text-anchor="middle">ANTHROPIC API</text>
+    <text x="855" y="212" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="13" fill="#a8a29e" text-anchor="middle">VERBATIM PASS-THROUGH</text>
+
+    <!-- Middle Right: OpenAI Responses (Codex OAuth) -->
+    <rect x="746" y="266" width="218" height="98" rx="12" fill="#d97757"/>
+    <text x="855" y="302" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="16" font-weight="800" fill="#1c1917" text-anchor="middle">CODEX · OAUTH</text>
+    <text x="855" y="328" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="13" font-weight="700" fill="#262220" text-anchor="middle">RESPONSES API</text>
+    <text x="855" y="349" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12" font-weight="600" fill="#262220" text-anchor="middle">ASTRA · SOL · 6 MODELS</text>
+
+    <!-- Bottom Right: OpenRouter -->
+    <rect x="746" y="394" width="218" height="88" rx="12" fill="#262220" stroke="#78716c" stroke-width="2"/>
+    <text x="855" y="430" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="16" font-weight="700" fill="#f5efe8" text-anchor="middle">OPENROUTER</text>
+    <text x="855" y="458" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="13" fill="#d97757" text-anchor="middle">DATA_COLLECTION: DENY</text>
+
+    <!-- Footer -->
+    <text x="600" y="548" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="21" fill="#a8a29e" letter-spacing="1.4" text-anchor="middle">LOCAL CA · ZERO ROOT KEY · MULTI-MODEL ROUTER</text>
+  </g>
+</svg>

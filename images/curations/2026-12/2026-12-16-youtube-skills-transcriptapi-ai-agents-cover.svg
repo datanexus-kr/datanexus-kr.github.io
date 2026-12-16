@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Hub-and-spoke diagram with a central 12 SKILLS YouTube core linked to four endpoint cards: Transcript (1 credit), Search (50 per page), Channels (free resolve and latest), and Playlist (bulk extract)">
+  <rect width="1200" height="630" fill="#1c1917"/>
+  <defs>
+    <pattern id="cur-dots-yt" width="56" height="56" patternUnits="userSpaceOnUse">
+      <circle cx="28" cy="28" r="2.6" fill="#d97757" opacity="0.11"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#cur-dots-yt)"/>
+
+  <text x="236" y="88" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="25" font-weight="600" fill="#d97757" letter-spacing="3">CURATION · 2026-12</text>
+
+  <g>
+    <!-- Connector spokes from center hub to 4 outer cards -->
+    <path d="M510 278 L452 232" stroke="#d97757" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+    <path d="M690 278 L748 232" stroke="#d97757" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+    <path d="M510 356 L452 402" stroke="#d97757" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+    <path d="M690 356 L748 402" stroke="#d97757" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+
+    <!-- Top-Left Card: TRANSCRIPT -->
+    <rect x="236" y="156" width="224" height="122" rx="14" fill="#262220" stroke="#a8a29e" stroke-width="2.2"/>
+    <text x="258" y="196" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="19" font-weight="700" fill="#f5efe8">TRANSCRIPT</text>
+    <text x="258" y="226" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="14" fill="#a8a29e">TIMESTAMPS · JSON</text>
+    <rect x="258" y="240" width="98" height="24" rx="12" fill="#1c1917" stroke="#d97757" stroke-width="1.5"/>
+    <text x="307" y="256" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12" font-weight="700" fill="#d97757" text-anchor="middle">1 CREDIT</text>
+
+    <!-- Top-Right Card: SEARCH -->
+    <rect x="740" y="156" width="224" height="122" rx="14" fill="#262220" stroke="#a8a29e" stroke-width="2.2"/>
+    <text x="762" y="196" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="19" font-weight="700" fill="#f5efe8">SEARCH</text>
+    <text x="762" y="226" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="14" fill="#a8a29e">UP TO 50 / PAGE</text>
+    <rect x="762" y="240" width="98" height="24" rx="12" fill="#1c1917" stroke="#d97757" stroke-width="1.5"/>
+    <text x="811" y="256" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12" font-weight="700" fill="#d97757" text-anchor="middle">1 CREDIT</text>
+
+    <!-- Bottom-Left Card: CHANNELS -->
+    <rect x="236" y="356" width="224" height="122" rx="14" fill="#262220" stroke="#d97757" stroke-width="2.5"/>
+    <text x="258" y="396" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="19" font-weight="700" fill="#f5efe8">CHANNELS</text>
+    <text x="258" y="426" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="14" fill="#a8a29e">RESOLVE · LATEST 15</text>
+    <rect x="258" y="440" width="84" height="24" rx="12" fill="#d97757"/>
+    <text x="300" y="456" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12" font-weight="800" fill="#1c1917" text-anchor="middle">FREE</text>
+
+    <!-- Bottom-Right Card: PLAYLIST -->
+    <rect x="740" y="356" width="224" height="122" rx="14" fill="#262220" stroke="#a8a29e" stroke-width="2.2"/>
+    <text x="762" y="396" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="19" font-weight="700" fill="#f5efe8">PLAYLIST</text>
+    <text x="762" y="426" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="14" fill="#a8a29e">BATCH PIPELINE</text>
+    <rect x="762" y="440" width="98" height="24" rx="12" fill="#1c1917" stroke="#d97757" stroke-width="1.5"/>
+    <text x="811" y="456" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12" font-weight="700" fill="#d97757" text-anchor="middle">1 CREDIT</text>
+
+    <!-- Center Hub -->
+    <circle cx="600" cy="317" r="98" fill="#d97757" opacity="0.14"/>
+    <rect x="506" y="242" width="188" height="150" rx="22" fill="#262220" stroke="#d97757" stroke-width="3.5"/>
+    <!-- Play icon -->
+    <rect x="564" y="264" width="72" height="46" rx="12" fill="#d97757"/>
+    <polygon points="593,276 593,298 614,287" fill="#1c1917"/>
+    <text x="600" y="344" font-family="system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="28" font-weight="800" fill="#f5efe8" text-anchor="middle">12 SKILLS</text>
+    <text x="600" y="372" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="14" font-weight="700" fill="#d97757" text-anchor="middle">100 FREE CR</text>
+
+    <!-- Footer -->
+    <text x="600" y="548" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="21" fill="#a8a29e" letter-spacing="1.4" text-anchor="middle">AGENT SKILLS · TRANSCRIPTAPI · 300 REQ/MIN</text>
+  </g>
+</svg>

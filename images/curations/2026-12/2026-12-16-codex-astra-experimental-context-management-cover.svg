@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Two-track architecture diagram contrasting lossy Compaction summaries on top with Codex experimental context management below: Token Budget, Notes and History, new_context rollover, and runtime eligibility gate">
+  <rect width="1200" height="630" fill="#1c1917"/>
+  <defs>
+    <pattern id="cur-dots-codex-ctx" width="56" height="56" patternUnits="userSpaceOnUse">
+      <circle cx="28" cy="28" r="2.6" fill="#d97757" opacity="0.11"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#cur-dots-codex-ctx)"/>
+
+  <text x="236" y="88" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="25" font-weight="600" fill="#d97757" letter-spacing="3">CURATION · 2026-12</text>
+
+  <g>
+    <!-- Top muted track: Traditional Compaction -->
+    <rect x="236" y="148" width="728" height="118" rx="14" fill="#262220" stroke="#44403c" stroke-width="2"/>
+    <text x="262" y="182" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="16" font-weight="600" fill="#78716c" letter-spacing="1.4">LEGACY · COMPACTION</text>
+
+    <rect x="262" y="200" width="186" height="44" rx="8" fill="#1c1917" stroke="#57534e" stroke-width="2"/>
+    <text x="355" y="228" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="16" fill="#a8a29e" text-anchor="middle">FULL HISTORY</text>
+
+    <path d="M458 222 H494 M486 215 L494 222 L486 229" fill="none" stroke="#57534e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="504" y="204" width="150" height="36" rx="8" fill="#1c1917" stroke="#57534e" stroke-width="1.8" opacity="0.8"/>
+    <text x="579" y="227" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="15" fill="#78716c" text-anchor="middle">SUMMARY v1</text>
+
+    <path d="M664 222 H700 M692 215 L700 222 L692 229" fill="none" stroke="#57534e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="710" y="208" width="112" height="28" rx="6" fill="#1c1917" stroke="#57534e" stroke-width="1.5" stroke-dasharray="5 5" opacity="0.65"/>
+    <text x="766" y="227" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="14" fill="#78716c" text-anchor="middle">LOSSY v2</text>
+
+    <text x="938" y="227" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="15" fill="#78716c" text-anchor="end">DRIFT</text>
+
+    <!-- Bottom accent track: Experimental Context Management -->
+    <rect x="236" y="294" width="728" height="196" rx="16" fill="#262220" stroke="#d97757" stroke-width="3"/>
+    <text x="262" y="330" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="17" font-weight="700" fill="#d97757" letter-spacing="1.4">EXPERIMENTAL · CONTEXT MANAGEMENT</text>
+
+    <!-- Runtime gate pill in upper right of card -->
+    <rect x="748" y="309" width="192" height="30" rx="15" fill="#1c1917" stroke="#d97757" stroke-width="1.8"/>
+    <text x="844" y="329" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="13" font-weight="600" fill="#f5efe8" text-anchor="middle">RUNTIME GATE</text>
+
+    <!-- Step 1: Token Budget -->
+    <rect x="262" y="360" width="184" height="62" rx="10" fill="#1c1917" stroke="#a8a29e" stroke-width="2.2"/>
+    <text x="354" y="387" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="16" font-weight="700" fill="#f5efe8" text-anchor="middle">TOKEN BUDGET</text>
+    <text x="354" y="409" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="13" fill="#a8a29e" text-anchor="middle">272K ACTIVE</text>
+
+    <path d="M454 391 H492 M484 383 L492 391 L484 399" fill="none" stroke="#d97757" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Step 2: Notes + History -->
+    <rect x="500" y="360" width="204" height="62" rx="10" fill="#d97757"/>
+    <text x="602" y="387" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="16" font-weight="800" fill="#1c1917" text-anchor="middle">NOTES + HISTORY</text>
+    <text x="602" y="409" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="13" font-weight="600" fill="#262220" text-anchor="middle">SAVE &amp; RETRIEVE</text>
+
+    <path d="M712 391 H750 M742 383 L750 391 L742 399" fill="none" stroke="#d97757" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Step 3: new_context -->
+    <rect x="758" y="360" width="182" height="62" rx="10" fill="#1c1917" stroke="#d97757" stroke-width="2.5"/>
+    <text x="849" y="387" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="16" font-weight="700" fill="#f5efe8" text-anchor="middle">new_context</text>
+    <text x="849" y="409" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="13" fill="#d97757" text-anchor="middle">FRESH WINDOW</text>
+
+    <!-- Return retrieval loop -->
+    <path d="M849 422 V458 H602 V430 M595 438 L602 430 L609 438" fill="none" stroke="#a8a29e" stroke-width="2.2" stroke-dasharray="6 5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="726" y="476" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="14" fill="#a8a29e" text-anchor="middle">ON-DEMAND RECALL</text>
+
+    <!-- Footer -->
+    <text x="600" y="548" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="21" fill="#a8a29e" letter-spacing="1.4" text-anchor="middle">TOKEN BUDGET · NOTES · NEW_CONTEXT · GATE</text>
+  </g>
+</svg>

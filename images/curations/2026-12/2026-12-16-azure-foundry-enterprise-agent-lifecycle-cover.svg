@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Three-stage Azure Foundry enterprise agent lifecycle diagram: Build with three isolated department lanes (DEV, HR, MKT each bound to Shared KB plus Department KB), Evaluate gate requiring 0.70 pass rate across 4 metrics, and Operate via Application Insights and trace_eval">
+  <rect width="1200" height="630" fill="#1c1917"/>
+  <defs>
+    <pattern id="cur-dots-foundry" width="56" height="56" patternUnits="userSpaceOnUse">
+      <circle cx="28" cy="28" r="2.6" fill="#d97757" opacity="0.11"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#cur-dots-foundry)"/>
+
+  <text x="236" y="88" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="25" font-weight="600" fill="#d97757" letter-spacing="3">CURATION · 2026-12</text>
+
+  <g>
+    <!-- Stage 1: BUILD + 3 Isolated Department Swimlanes -->
+    <rect x="236" y="148" width="248" height="332" rx="14" fill="#262220" stroke="#78716c" stroke-width="2.2"/>
+    <text x="360" y="182" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="16" font-weight="700" fill="#d6d3d1" letter-spacing="1.4" text-anchor="middle">1 · BUILD (BICEP)</text>
+
+    <!-- Swimlane 1: DEV -->
+    <rect x="256" y="204" width="208" height="68" rx="10" fill="#1c1917" stroke="#a8a29e" stroke-width="1.8"/>
+    <text x="272" y="232" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="15" font-weight="700" fill="#f5efe8">DEV AGENT</text>
+    <text x="272" y="256" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12" fill="#a8a29e">SHARED + DEV KB</text>
+
+    <!-- Swimlane 2: HR -->
+    <rect x="256" y="288" width="208" height="68" rx="10" fill="#1c1917" stroke="#a8a29e" stroke-width="1.8"/>
+    <text x="272" y="316" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="15" font-weight="700" fill="#f5efe8">HR AGENT</text>
+    <text x="272" y="340" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12" fill="#a8a29e">SHARED + HR KB</text>
+
+    <!-- Swimlane 3: MKT -->
+    <rect x="256" y="372" width="208" height="68" rx="10" fill="#1c1917" stroke="#a8a29e" stroke-width="1.8"/>
+    <text x="272" y="400" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="15" font-weight="700" fill="#f5efe8">MKT AGENT</text>
+    <text x="272" y="424" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12" fill="#a8a29e">SHARED + MKT KB</text>
+
+    <text x="360" y="466" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12" fill="#78716c" text-anchor="middle">AGENTIC IDENTITY · RBAC</text>
+
+    <!-- Arrow Build -> Gate -->
+    <path d="M484 314 H516 M508 306 L516 314 L508 322" fill="none" stroke="#d97757" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Stage 2: EVALUATE GATE (Center Hero) -->
+    <rect x="524" y="148" width="204" height="332" rx="16" fill="#262220" stroke="#d97757" stroke-width="3.5"/>
+    <text x="626" y="182" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="16" font-weight="700" fill="#d97757" letter-spacing="1.4" text-anchor="middle">2 · EVAL GATE</text>
+
+    <text x="626" y="264" font-family="system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="66" font-weight="800" fill="#f5efe8" text-anchor="middle">0.70</text>
+    <text x="626" y="294" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="13" font-weight="700" fill="#d97757" text-anchor="middle">MIN PASS RATE</text>
+
+    <line x1="550" y1="316" x2="702" y2="316" stroke="#44403c" stroke-width="2"/>
+
+    <text x="626" y="346" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="13" fill="#d6d3d1" text-anchor="middle">INTENT</text>
+    <text x="626" y="372" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="13" fill="#d6d3d1" text-anchor="middle">ADHERENCE</text>
+    <text x="626" y="398" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="13" fill="#d6d3d1" text-anchor="middle">RELEVANCE</text>
+    <text x="626" y="424" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="13" fill="#d6d3d1" text-anchor="middle">GROUNDEDNESS</text>
+
+    <rect x="556" y="442" width="140" height="24" rx="12" fill="#d97757"/>
+    <text x="626" y="458" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12" font-weight="800" fill="#1c1917" text-anchor="middle">BLOCK ON ERR</text>
+
+    <!-- Arrow Gate -> Operate -->
+    <path d="M728 314 H760 M752 306 L760 314 L752 322" fill="none" stroke="#d97757" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Stage 3: OPERATE -->
+    <rect x="768" y="148" width="196" height="332" rx="14" fill="#262220" stroke="#78716c" stroke-width="2.2"/>
+    <text x="866" y="182" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="16" font-weight="700" fill="#d6d3d1" letter-spacing="1.4" text-anchor="middle">3 · OPERATE</text>
+
+    <rect x="786" y="208" width="160" height="68" rx="10" fill="#1c1917" stroke="#d97757" stroke-width="2"/>
+    <text x="866" y="237" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="14" font-weight="700" fill="#f5efe8" text-anchor="middle">TRACE_EVAL</text>
+    <text x="866" y="260" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12" fill="#d97757" text-anchor="middle">LIVE SIGNAL</text>
+
+    <rect x="786" y="294" width="160" height="68" rx="10" fill="#1c1917" stroke="#57534e" stroke-width="1.8"/>
+    <text x="866" y="323" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="14" font-weight="700" fill="#f5efe8" text-anchor="middle">APP INSIGHTS</text>
+    <text x="866" y="346" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12" fill="#a8a29e" text-anchor="middle">OTEL SPANS</text>
+
+    <rect x="786" y="380" width="160" height="68" rx="10" fill="#1c1917" stroke="#57534e" stroke-width="1.8"/>
+    <text x="866" y="409" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="14" font-weight="700" fill="#f5efe8" text-anchor="middle">REGRESSION</text>
+    <text x="866" y="432" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12" fill="#a8a29e" text-anchor="middle">FEEDBACK LOOP</text>
+
+    <!-- Dashed feedback loop from Operate back to Eval Gate -->
+    <path d="M866 480 V504 H626 V488 M619 496 L626 488 L633 496" fill="none" stroke="#a8a29e" stroke-width="2" stroke-dasharray="6 5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Footer -->
+    <text x="600" y="548" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="21" fill="#a8a29e" letter-spacing="1.4" text-anchor="middle">BUILD · EVAL GATE 0.70 · ISOLATED KB · OPERATE</text>
+  </g>
+</svg>

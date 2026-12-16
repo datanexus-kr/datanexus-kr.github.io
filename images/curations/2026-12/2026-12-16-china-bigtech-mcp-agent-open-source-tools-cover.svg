@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Ecosystem stack diagram showing seven Chinese Big Tech open-source AI agent and MCP tools connected to a central MCP AAIF standard bus: dsh, Qwen-Agent, Eino, agentUniverse on top; XiYan NL2SQL, Chart MCP 26+, and Awesome-MCP-ZH below">
+  <rect width="1200" height="630" fill="#1c1917"/>
+  <defs>
+    <pattern id="cur-dots-cn-mcp" width="56" height="56" patternUnits="userSpaceOnUse">
+      <circle cx="28" cy="28" r="2.6" fill="#d97757" opacity="0.11"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#cur-dots-cn-mcp)"/>
+
+  <text x="236" y="88" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="25" font-weight="600" fill="#d97757" letter-spacing="3">CURATION · 2026-12</text>
+
+  <g>
+    <!-- Top row: 4 Harness / Agent Frameworks -->
+    <!-- Card 1: dsh -->
+    <rect x="236" y="148" width="170" height="106" rx="12" fill="#262220" stroke="#d97757" stroke-width="2.5"/>
+    <text x="321" y="184" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="18" font-weight="800" fill="#f5efe8" text-anchor="middle">dsh</text>
+    <text x="321" y="210" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="13" fill="#d97757" font-weight="700" text-anchor="middle">295K STARS</text>
+    <text x="321" y="234" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12" fill="#a8a29e" text-anchor="middle">PLUGINS · TS</text>
+
+    <!-- Card 2: Qwen-Agent -->
+    <rect x="422" y="148" width="170" height="106" rx="12" fill="#262220" stroke="#78716c" stroke-width="2"/>
+    <text x="507" y="184" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="17" font-weight="700" fill="#f5efe8" text-anchor="middle">Qwen-Agent</text>
+    <text x="507" y="210" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="13" fill="#d6d3d1" text-anchor="middle">17.3K STARS</text>
+    <text x="507" y="234" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12" fill="#a8a29e" text-anchor="middle">PYTHON · RAG</text>
+
+    <!-- Card 3: Eino -->
+    <rect x="608" y="148" width="170" height="106" rx="12" fill="#262220" stroke="#78716c" stroke-width="2"/>
+    <text x="693" y="184" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="18" font-weight="700" fill="#f5efe8" text-anchor="middle">Eino</text>
+    <text x="693" y="210" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="13" fill="#d6d3d1" text-anchor="middle">13.8K STARS</text>
+    <text x="693" y="234" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12" fill="#a8a29e" text-anchor="middle">GO · ADK</text>
+
+    <!-- Card 4: agentUniverse -->
+    <rect x="794" y="148" width="170" height="106" rx="12" fill="#262220" stroke="#78716c" stroke-width="2"/>
+    <text x="879" y="184" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="15" font-weight="700" fill="#f5efe8" text-anchor="middle">agentUniverse</text>
+    <text x="879" y="210" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="13" fill="#d6d3d1" text-anchor="middle">PEER · DOE</text>
+    <text x="879" y="234" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12" fill="#a8a29e" text-anchor="middle">OTEL TRACE</text>
+
+    <!-- Connectors top row to bus -->
+    <line x1="321" y1="254" x2="321" y2="294" stroke="#d97757" stroke-width="2.5"/>
+    <line x1="507" y1="254" x2="507" y2="294" stroke="#78716c" stroke-width="2"/>
+    <line x1="693" y1="254" x2="693" y2="294" stroke="#78716c" stroke-width="2"/>
+    <line x1="879" y1="254" x2="879" y2="294" stroke="#78716c" stroke-width="2"/>
+
+    <!-- Center Protocol Bus: MCP AAIF STANDARD -->
+    <rect x="236" y="294" width="728" height="58" rx="12" fill="#d97757"/>
+    <text x="600" y="330" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="22" font-weight="800" fill="#1c1917" letter-spacing="2" text-anchor="middle">MCP STANDARD BUS · LINUX FOUNDATION AAIF</text>
+
+    <!-- Connectors bus to bottom row -->
+    <line x1="352" y1="352" x2="352" y2="392" stroke="#d97757" stroke-width="2.5"/>
+    <line x1="600" y1="352" x2="600" y2="392" stroke="#d97757" stroke-width="2.5"/>
+    <line x1="848" y1="352" x2="848" y2="392" stroke="#78716c" stroke-width="2"/>
+
+    <!-- Bottom row: 3 Data MCP Servers & Directory -->
+    <!-- Card 5: XiYan MCP -->
+    <rect x="236" y="392" width="232" height="102" rx="12" fill="#262220" stroke="#a8a29e" stroke-width="2.2"/>
+    <text x="352" y="427" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="18" font-weight="700" fill="#f5efe8" text-anchor="middle">XiYan MCP</text>
+    <text x="352" y="453" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="13" fill="#d97757" font-weight="700" text-anchor="middle">NL2SQL · LOCAL MODE</text>
+    <text x="352" y="476" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12" fill="#a8a29e" text-anchor="middle">MYSQL · POSTGRESQL</text>
+
+    <!-- Card 6: MCP Server Chart -->
+    <rect x="484" y="392" width="232" height="102" rx="12" fill="#262220" stroke="#a8a29e" stroke-width="2.2"/>
+    <text x="600" y="427" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="18" font-weight="700" fill="#f5efe8" text-anchor="middle">Chart MCP</text>
+    <text x="600" y="453" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="13" fill="#d97757" font-weight="700" text-anchor="middle">ANTV · 26+ CHARTS</text>
+    <text x="600" y="476" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12" fill="#a8a29e" text-anchor="middle">STDIO · SSE · STREAM</text>
+
+    <!-- Card 7: Awesome-MCP-ZH -->
+    <rect x="732" y="392" width="232" height="102" rx="12" fill="#262220" stroke="#78716c" stroke-width="2"/>
+    <text x="848" y="427" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="17" font-weight="700" fill="#f5efe8" text-anchor="middle">Awesome-MCP-ZH</text>
+    <text x="848" y="453" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="13" fill="#d6d3d1" text-anchor="middle">7.9K STARS</text>
+    <text x="848" y="476" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12" fill="#a8a29e" text-anchor="middle">LIVE DIRECTORY</text>
+
+    <!-- Footer -->
+    <text x="600" y="548" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="21" fill="#a8a29e" letter-spacing="1.4" text-anchor="middle">7 OPEN-SOURCE PROJECTS · UNIFIED MCP BUS</text>
+  </g>
+</svg>
