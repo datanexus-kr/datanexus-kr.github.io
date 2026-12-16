@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Comparison contrasting crossed-out screenshot pixel matching on the left against a structured OS accessibility tree with ref ID @s8f3k2p9:e8 on the right, over AX API, UI AUTOMATION, AT-SPI, and MCP">
+  <rect width="1200" height="630" fill="#1c1917"/>
+  <defs>
+    <pattern id="cur-dots-desktop" width="56" height="56" patternUnits="userSpaceOnUse">
+      <circle cx="28" cy="28" r="2.6" fill="#d97757" opacity="0.11"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#cur-dots-desktop)"/>
+
+  <text x="236" y="88" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="25" font-weight="600" fill="#d97757" letter-spacing="3">CURATION · 2026-12</text>
+
+  <g>
+    <!-- Left card: Screenshot / pixel matching (crossed out) -->
+    <rect x="242" y="168" width="244" height="288" rx="16" fill="#262220" stroke="#57534e" stroke-width="2.5"/>
+    <text x="364" y="218" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="21" font-weight="600" fill="#78716c" letter-spacing="1.2" text-anchor="middle">SCREENSHOT</text>
+
+    <!-- Muted pixel grid symbol with bold ember cross-out -->
+    <rect x="304" y="256" width="120" height="92" rx="8" fill="#1c1917" stroke="#44403c" stroke-width="2"/>
+    <line x1="344" y1="256" x2="344" y2="348" stroke="#3a3531" stroke-width="1.5"/>
+    <line x1="384" y1="256" x2="384" y2="348" stroke="#3a3531" stroke-width="1.5"/>
+    <line x1="304" y1="286" x2="424" y2="286" stroke="#3a3531" stroke-width="1.5"/>
+    <line x1="304" y1="318" x2="424" y2="318" stroke="#3a3531" stroke-width="1.5"/>
+    <line x1="298" y1="354" x2="430" y2="250" stroke="#d97757" stroke-width="5.5" stroke-linecap="round"/>
+
+    <text x="364" y="402" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="18" fill="#78716c" text-anchor="middle">PIXELS · CURSOR</text>
+
+    <!-- Right card: OS Accessibility Tree + snapshot ref_id -->
+    <rect x="518" y="168" width="440" height="288" rx="16" fill="#262220" stroke="#d97757" stroke-width="3.5"/>
+    <text x="738" y="218" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="21" font-weight="700" fill="#d97757" letter-spacing="1.2" text-anchor="middle">ACCESSIBILITY TREE</text>
+
+    <!-- Tree hierarchy nodes -->
+    <!-- Node 1: window -->
+    <rect x="556" y="246" width="164" height="40" rx="8" fill="#1c1917" stroke="#78716c" stroke-width="2"/>
+    <text x="638" y="272" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="17" fill="#d6d3d1" text-anchor="middle">window</text>
+
+    <!-- Tree branch connectors -->
+    <path d="M590 286 V362 H618 M590 318 H618" fill="none" stroke="#78716c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Node 2: treeitem -->
+    <rect x="618" y="298" width="184" height="40" rx="8" fill="#1c1917" stroke="#a8a29e" stroke-width="2"/>
+    <text x="710" y="324" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="17" fill="#f5efe8" text-anchor="middle">treeitem</text>
+
+    <!-- Node 3: hero ref_id badge -->
+    <rect x="618" y="348" width="212" height="44" rx="8" fill="#d97757"/>
+    <text x="724" y="376" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="19" font-weight="800" fill="#1c1917" text-anchor="middle">@s8f3k2p9:e8</text>
+
+    <!-- Action indicator beside ref -->
+    <path d="M838 370 H860 M852 362 L860 370 L852 378" fill="none" stroke="#d97757" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="870" y="376" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="18" font-weight="700" fill="#f5efe8">click</text>
+
+    <text x="738" y="428" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="18" fill="#a8a29e" text-anchor="middle">HEADLESS · 57 COMMANDS</text>
+
+    <!-- Single crisp footer line -->
+    <text x="600" y="544" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="22" fill="#a8a29e" letter-spacing="1.4" text-anchor="middle">AX API · UI AUTOMATION · AT-SPI · MCP</text>
+  </g>
+</svg>

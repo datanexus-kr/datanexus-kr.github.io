@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Four rising ambition bars for 2x, 5x, 10x, and 100x paired with large 100x typography and bottleneck shift indicators from tools and process to checks and taste">
+  <rect width="1200" height="630" fill="#1c1917"/>
+  <defs>
+    <pattern id="cur-dots-ambition" width="56" height="56" patternUnits="userSpaceOnUse">
+      <circle cx="28" cy="28" r="2.6" fill="#d97757" opacity="0.11"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#cur-dots-ambition)"/>
+
+  <text x="236" y="88" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="25" font-weight="600" fill="#d97757" letter-spacing="3">CURATION · 2026-12</text>
+
+  <g>
+    <!-- Four exponentially rising bars on left -->
+    <rect x="250" y="406" width="76" height="50" rx="6" fill="none" stroke="#d97757" stroke-width="3.5" opacity="0.48"/>
+    <text x="288" y="392" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="21" font-weight="600" fill="#78716c" text-anchor="middle">2×</text>
+
+    <rect x="350" y="352" width="76" height="104" rx="6" fill="none" stroke="#d97757" stroke-width="3.5" opacity="0.68"/>
+    <text x="388" y="338" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="21" font-weight="600" fill="#a8a29e" text-anchor="middle">5×</text>
+
+    <rect x="450" y="266" width="76" height="190" rx="6" fill="none" stroke="#d97757" stroke-width="3.5" opacity="0.90"/>
+    <text x="488" y="252" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="22" font-weight="700" fill="#d6d3d1" text-anchor="middle">10×</text>
+
+    <rect x="550" y="168" width="76" height="288" rx="6" fill="#d97757"/>
+    <text x="588" y="152" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="22" font-weight="700" fill="#f5efe8" text-anchor="middle">100×</text>
+
+    <!-- Baseline under bars -->
+    <line x1="236" y1="456" x2="642" y2="456" stroke="#57534e" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Bold editorial hero callout on right -->
+    <text x="676" y="302" font-family="system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="122" font-weight="800" fill="#f5efe8">100×</text>
+    <text x="682" y="350" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="21" font-weight="700" fill="#d97757" letter-spacing="1.4">÷ 30 BOTTLENECK</text>
+
+    <line x1="682" y1="382" x2="956" y2="382" stroke="#44403c" stroke-width="2"/>
+    <text x="682" y="422" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="23" font-weight="600" fill="#d6d3d1" letter-spacing="1.2">VERIFY · DECIDE · KILL</text>
+
+    <!-- Single crisp footer line (Addy's 4-stage 'What has to change' progression) -->
+    <text x="600" y="544" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="22" fill="#a8a29e" letter-spacing="1.6" text-anchor="middle">TOOLS · PROCESS · CHECKS · TASTE</text>
+  </g>
+</svg>
